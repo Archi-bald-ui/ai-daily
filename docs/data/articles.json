@@ -1,6 +1,84 @@
 {
-  "lastUpdated": "2026-11-28T15:33:50.009660+08:00",
+  "lastUpdated": "2026-11-29T15:08:04.533618+08:00",
   "articles": [
+    {
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-11-28",
+      "score": 9
+    },
+    {
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-11-28",
+      "score": 9
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-11-28",
+      "score": 8,
+      "titleCn": "OpenAI提起反诉，指控Apple“非法施压供应商”"
+    },
+    {
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-11-28",
+      "score": 8
+    },
+    {
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-11-28",
+      "score": 7,
+      "titleCn": "Gemini应用现已支持内存更小的Android设备"
+    },
+    {
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-11-28",
+      "score": 7,
+      "titleCn": "推出面向AMD Ryzen与Radeon的llama.cpp基准测试仪表板"
+    },
+    {
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-11-28",
+      "score": 7,
+      "titleCn": "OpenAI称，随着Chat与Work合并，重度ChatGPT用户可能更早触及使用上限"
+    },
+    {
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-11-28",
+      "score": 6,
+      "titleCn": "Richpanel帮助企业30天内自动化50%的客户支持"
+    },
+    {
+      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-11-28",
+      "score": 6,
+      "titleCn": "Google定制AI视频流的专利描绘了娱乐业的 bleak 前景"
+    },
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "url": "https://huggingface.co/blog/video-trainium3",
@@ -2660,84 +2738,6 @@
       "category": "中文资讯",
       "date": "2026-10-30",
       "score": 6
-    },
-    {
-      "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-      "url": "https://huggingface.co/blog/mistral-large4",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-10-29",
-      "score": 9,
-      "titleCn": "欢迎 Le Chonk：Mistral Large 4 上线 Hugging Face"
-    },
-    {
-      "title": "Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity",
-      "url": "https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-10-29",
-      "score": 9,
-      "titleCn": "Mistral 发布万亿参数 AI 模型权重，瞄准网络安全"
-    },
-    {
-      "title": "An updated Model Spec for more capable and beneficial AI",
-      "url": "https://openai.com/index/updated-model-spec",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-10-29",
-      "score": 8,
-      "titleCn": "更新模型规范，打造更强大且更有益的 AI"
-    },
-    {
-      "title": "How we detect frontier model misalignment",
-      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-10-29",
-      "score": 8,
-      "titleCn": "我们如何检测前沿模型失准"
-    },
-    {
-      "title": "You can generate and edit Google Docs files directly in Gemini chats now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-10-29",
-      "score": 8,
-      "titleCn": "现可在 Gemini 对话中直接生成和编辑 Google Docs 文件"
-    },
-    {
-      "title": "OpenAI-backed Thrive Holdings acquires ADT",
-      "url": "https://techcrunch.com/2026/10/29/openai-backed-thrive-holdings-acquires-adt/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-10-29",
-      "score": 8,
-      "titleCn": "OpenAI 支持的 Thrive Holdings 收购 ADT"
-    },
-    {
-      "title": "物理学也要被AI攻陷了？5道20多年量子公开问题被突破",
-      "url": "https://www.qbitai.com/2026/10/506477.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-10-29",
-      "score": 8
-    },
-    {
-      "title": "从学习人类到学习机器人同伴，清华大学联合无问芯穹、智元提出具身智能规模化落地新路径",
-      "url": "https://www.qbitai.com/2026/10/506662.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-10-29",
-      "score": 7
-    },
-    {
-      "title": "买车送终身AI？智己LS8纯电版25万起！全系线控底盘宁德时代标配",
-      "url": "https://www.qbitai.com/2026/10/506569.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-10-29",
-      "score": 7
     }
   ]
 }
