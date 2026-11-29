@@ -1,0 +1,26 @@
+{
+  "titleCn": "AMD 锐龙与 Radeon 平台上的 llama.cpp 基准测试仪表板",
+  "overview": "Hugging Face 推出面向 AMD Ryzen 处理器与 Radeon 显卡的 llama.cpp 基准测试仪表板，用于集中展示本地大语言模型推理性能。该工具可帮助开发者比较不同硬件组合的运行表现，并为设备选型、模型部署及推理优化提供参考。",
+  "sections": [
+    {
+      "heading": "集中呈现测试结果",
+      "summary": "仪表板汇总 llama.cpp 在 AMD Ryzen 与 Radeon 平台上的基准测试结果，便于直观比较不同处理器、显卡及系统配置的推理表现。"
+    },
+    {
+      "heading": "支持本地模型评估",
+      "summary": "用户可借助相关数据了解硬件运行本地大语言模型的效率与差异，为选择设备、确定部署方案和进行推理优化提供依据。"
+    },
+    {
+      "heading": "面向硬件选型优化",
+      "summary": "该仪表板将 llama.cpp 的性能信息结构化呈现，为开发者评估 AMD 平台潜力及配置本地 AI 工作站提供参考。"
+    }
+  ],
+  "id": "llamacpp-amd-bench",
+  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+  "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-11-28",
+  "hasFullText": false,
+  "generatedAt": "2026-11-29T15:08:42.171697+08:00"
+}
