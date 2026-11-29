@@ -1,0 +1,26 @@
+{
+  "titleCn": "Gemini 应用现已支持内存较小的 Android 设备",
+  "overview": "Google AI 宣布，Gemini 应用现已向配备较低内存的 Android 设备开放。这意味着硬件门槛进一步下探，厂商可以在入门级和中低端机型上预装或提供这一 AI 助手，让更多用户无需高端设备即可使用 Gemini 的功能。看点在于 AI 能力向大众市场普及的速度，以及低配设备上的体验表现。",
+  "sections": [
+    {
+      "heading": "支持范围扩大",
+      "summary": "Gemini 应用此前主要面向内存充足的旗舰与中高端机型，如今已扩展到内存更小的 Android 设备，覆盖更多入门级硬件用户。"
+    },
+    {
+      "heading": "降低使用门槛",
+      "summary": "低内存设备也能获得官方 AI 助手能力，用户无需购买高性能手机即可使用 Gemini，有望推动 AI 功能在大众市场加速普及。"
+    },
+    {
+      "heading": "体验成关键",
+      "summary": "在资源受限设备上，Gemini 的响应速度、功能完整度与流畅度将更受关注，实际体验取决于厂商的适配与系统优化。"
+    }
+  ],
+  "id": "gemini-lower-memory-devices",
+  "title": "The Gemini app is now available on lower-memory Android devices.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-11-28",
+  "hasFullText": false,
+  "generatedAt": "2026-11-29T15:08:30.449372+08:00"
+}
