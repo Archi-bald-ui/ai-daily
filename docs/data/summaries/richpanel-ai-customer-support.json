@@ -1,0 +1,26 @@
+{
+  "titleCn": "Richpanel帮助企业在30天内自动化50%的支持工作",
+  "overview": "文章介绍Richpanel如何帮助企业加速客服支持自动化，并结合实际应用场景说明其核心价值。重点在于，平台有望在部署后的短时间内承担大量重复性咨询，缩短响应时间、降低运营压力，同时为企业释放更多人力，用于处理复杂问题和提升客户体验。",
+  "sections": [
+    {
+      "heading": "快速落地自动化",
+      "summary": "Richpanel主打快速部署与工作流整合，帮助企业将常见咨询转化为自动应答，减少人工重复处理，并缩短客服响应周期。"
+    },
+    {
+      "heading": "释放团队产能",
+      "summary": "通过将部分日常支持交给系统处理，企业可以把客服人员集中到复杂问题和关键客户沟通上，从而提升团队效率与服务体验。"
+    },
+    {
+      "heading": "企业应用价值",
+      "summary": "文章强调该工具适用于希望降低支持成本、提高服务覆盖范围的团队，并展示其在实际业务中实现支持自动化的潜力。"
+    }
+  ],
+  "id": "richpanel-ai-customer-support",
+  "title": "Richpanel helps companies automate 50% of support in 30 days",
+  "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-11-28",
+  "hasFullText": false,
+  "generatedAt": "2026-11-29T15:08:56.035877+08:00"
+}
