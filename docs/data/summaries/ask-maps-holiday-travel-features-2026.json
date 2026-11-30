@@ -1,0 +1,26 @@
+{
+  "titleCn": "Ask Maps 新增功能，助你规划节日出行与准备工作",
+  "overview": "Google AI 宣布为 Ask Maps 推出一系列新功能，重点围绕节假日期间的出行规划与行前准备展开。这些更新把地图问答能力与季节性需求结合，帮助用户在高峰时段更从容地安排路线、了解路况与周边信息，并在出行前做好目的地与行程功课。整体看点在于，让地图从单纯导航转向更主动的出行助手角色。",
+  "sections": [
+    {
+      "heading": "面向节日高峰的出行规划",
+      "summary": "新功能针对节假日交通拥堵与出行需求集中的场景，帮助用户更合理地安排出发时间、路线与到达计划，降低高峰期临时决策的负担。"
+    },
+    {
+      "heading": "行前准备与目的地信息",
+      "summary": "Ask Maps 可在出发前汇总目的地相关提示与准备事项，包括路况、热门区域与出行注意事项，让用户在启程前就掌握关键信息。"
+    },
+    {
+      "heading": "地图问答能力升级",
+      "summary": "此次更新延续 Ask Maps 以自然语言交互获取地图信息的方向，让用户直接提问即可获得出行建议，进一步强化地图作为智能出行助手的定位。"
+    }
+  ],
+  "id": "ask-maps-holiday-travel-features-2026",
+  "title": "New Ask Maps features to help with holiday travel and prep",
+  "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-11-29",
+  "hasFullText": false,
+  "generatedAt": "2026-11-30T15:58:40.873380+08:00"
+}
