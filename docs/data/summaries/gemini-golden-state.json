@@ -1,0 +1,26 @@
+{
+  "titleCn": "Gemini 如何改变金州球队与球迷的体验",
+  "overview": "文章聚焦谷歌 Gemini 如何进入金州球队的组织运营与球迷互动，通过人工智能辅助内容创作、数据分析和沟通体验，展示 AI 在职业体育商业与现场文化中的新角色。看点在于，传统体育组织如何把生成式 AI 转化为更贴近球迷、也更具效率的创新应用。",
+  "sections": [
+    {
+      "heading": "赋能球队运营",
+      "summary": "从组织层面看，Gemini 可用于辅助信息整理、创意协作与日常运营，让团队更快速地产出和处理与球队相关的内容与方案。"
+    },
+    {
+      "heading": "升级球迷体验",
+      "summary": "从球迷层面看，生成式 AI 有望支持问答、内容推荐和个性化互动，增强球迷获取球队资讯、参与社区及体验赛事的便利性。"
+    },
+    {
+      "heading": "重塑体育智能化",
+      "summary": "文章更大的看点，是 AI 不再只是独立工具，而开始融入球队与球迷之间的内容和服务链条，推动职业体育迈向更智能的数字生态。"
+    }
+  ],
+  "id": "gemini-golden-state",
+  "title": "How Gemini is changing the game for Golden State's organization and fans.",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-11-29",
+  "hasFullText": false,
+  "generatedAt": "2026-11-30T15:58:27.258141+08:00"
+}
