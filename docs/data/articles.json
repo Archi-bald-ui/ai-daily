@@ -1,6 +1,102 @@
 {
-  "lastUpdated": "2026-11-29T15:08:04.533618+08:00",
+  "lastUpdated": "2026-11-30T15:57:19.499037+08:00",
   "articles": [
+    {
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "url": "https://www.qbitai.com/2026/11/513824.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-11-29",
+      "score": 8
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-11-29",
+      "score": 7,
+      "titleCn": "黄仁勋本周将赴国会作证"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-11-29",
+      "score": 7,
+      "titleCn": "Anthropic否认Claude被“训练以破坏工作”"
+    },
+    {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-11-29",
+      "score": 7,
+      "titleCn": "迈向社会世界模型：涌现式故事与可玩的电影世界"
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-11-29",
+      "score": 7,
+      "titleCn": "Trident：保障动态智能体AI系统安全的三LLM架构"
+    },
+    {
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "url": "https://arxiv.org/abs/2611.35158",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-11-29",
+      "score": 7,
+      "titleCn": "大语言模型中的字母序列类比推理"
+    },
+    {
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "url": "https://www.qbitai.com/2026/11/513820.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-11-29",
+      "score": 7
+    },
+    {
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-11-29",
+      "score": 7
+    },
+    {
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-11-29",
+      "score": 6,
+      "titleCn": "Gemini如何改变金州勇士队与球迷的格局"
+    },
+    {
+      "title": "New Ask Maps features to help with holiday travel and prep",
+      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-11-29",
+      "score": 6,
+      "titleCn": "Ask Maps新增功能，助你规划假日出行与做好准备"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-11-29",
+      "score": 6,
+      "titleCn": "Sakana AI首席执行官称，其自主研发模型的意义不止于日本国家安全"
+    },
     {
       "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
       "url": "https://www.qbitai.com/2026/11/513555.html",
@@ -2633,111 +2729,6 @@
       "category": "中文资讯",
       "date": "2026-10-31",
       "score": 7
-    },
-    {
-      "title": "nemotron-halloween",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-halloween",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-10-30",
-      "score": 8,
-      "titleCn": "Nemotron 万圣节"
-    },
-    {
-      "title": "Apple Intelligence is finally coming to China with iOS 27.3",
-      "url": "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-10-30",
-      "score": 8,
-      "titleCn": "Apple Intelligence 终于将随 iOS 27.3 登陆中国"
-    },
-    {
-      "title": "Cracks are emerging in the AI spending boom",
-      "url": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-10-30",
-      "score": 8,
-      "titleCn": "AI 支出热潮正出现裂痕"
-    },
-    {
-      "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
-      "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-      "source": "Ars Technica",
-      "category": "新闻资讯",
-      "date": "2026-10-30",
-      "score": 8,
-      "titleCn": "Anthropic 的 VS Code 扩展在 Cursor 上遭植入后门近 12 小时"
-    },
-    {
-      "title": "英伟达团队基于 MiniMax H3 开源视频增强方案，最高支持 4K 重生成",
-      "url": "https://www.qbitai.com/2026/10/506743.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-10-30",
-      "score": 8
-    },
-    {
-      "title": "Making it easier for websites to express AI training preferences",
-      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-10-30",
-      "score": 7,
-      "titleCn": "让网站更容易表达 AI 训练偏好"
-    },
-    {
-      "title": "Community safety report and new protections for teens",
-      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-10-30",
-      "score": 7,
-      "titleCn": "社区安全报告及面向青少年的新保护措施"
-    },
-    {
-      "title": "LRMoE: Demand-Side Load Re-Calibration for Efficient MoE Training on Memory-Constrained Nodes",
-      "url": "https://arxiv.org/abs/2610.37720",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-10-30",
-      "score": 7,
-      "titleCn": "LRMoE：面向内存受限节点的高效 MoE 训练需求侧负载再校准"
-    },
-    {
-      "title": "OpenFrontiers: A Collection of Open Research Problems and a Benchmark for Scientific Rediscovery",
-      "url": "https://arxiv.org/abs/2610.37739",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-10-30",
-      "score": 7,
-      "titleCn": "OpenFrontiers：开放研究问题集与科学重现基准"
-    },
-    {
-      "title": "WebAnything: From the Wild Web to Scalable Agent Environments",
-      "url": "https://arxiv.org/abs/2610.37786",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-10-30",
-      "score": 7,
-      "titleCn": "WebAnything：从真实网络到可扩展智能体环境"
-    },
-    {
-      "title": "Claude新模型曝光：新Fable，新Opus…",
-      "url": "https://www.qbitai.com/2026/10/506674.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-10-30",
-      "score": 7
-    },
-    {
-      "title": "RSI立大功！国产开源登顶全球第一，1.3B OXR重塑OCR",
-      "url": "https://www.qbitai.com/2026/10/506686.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-10-30",
-      "score": 6
     }
   ]
 }
