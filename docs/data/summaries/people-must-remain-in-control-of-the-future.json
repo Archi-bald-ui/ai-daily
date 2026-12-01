@@ -1,0 +1,26 @@
+{
+  "titleCn": "人们必须掌控未来",
+  "overview": "文章强调，随着人工智能能力不断提升，人类必须对技术发展、应用边界和最终结果保持主动权，不能把未来交给不可控的自动化系统。内容将聚焦人类如何通过治理、协作和责任机制，确保技术服务于人的目标与价值观。",
+  "sections": [
+    {
+      "heading": "人类保持主导",
+      "summary": "面对人工智能日益增强的自主能力，社会需要确保关键决策权仍由人类掌握，并以清晰责任和有效监督降低失控风险。"
+    },
+    {
+      "heading": "治理与责任",
+      "summary": "技术进步不能脱离规则与责任框架。通过透明设计、审慎评估和持续监督，才能让发展方向与公共利益保持一致。"
+    },
+    {
+      "heading": "面向共同未来",
+      "summary": "未来的关键不只是创造更强大的智能，更在于由人类决定如何使用它、解决什么问题，并让技术成果惠及更广泛的人群。"
+    }
+  ],
+  "id": "people-must-remain-in-control-of-the-future",
+  "title": "People must remain in control of the future",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-11-30",
+  "hasFullText": false,
+  "generatedAt": "2026-12-01T23:53:56.505775+08:00"
+}
