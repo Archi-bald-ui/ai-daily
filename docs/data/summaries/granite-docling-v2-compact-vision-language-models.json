@@ -1,0 +1,26 @@
+{
+  "titleCn": "Granite Docling V2：用于端到端文档转换的紧凑型视觉语言模型",
+  "overview": "HuggingFace 介绍 Granite Docling V2，聚焦将视觉语言模型用于端到端文档转换。文章预计涵盖模型设计、文档理解与结构化输出能力，并强调紧凑模型在效率、易部署和实际文档处理流程中的应用价值。",
+  "sections": [
+    {
+      "heading": "紧凑模型定位",
+      "summary": "Granite Docling V2 将视觉语言能力与文档转换结合，重点解决复杂版面、内容识别和结构化输出等一体化处理需求。"
+    },
+    {
+      "heading": "端到端转换能力",
+      "summary": "该方案面向从文档图像或页面到可编辑、可检索结果的完整流程，减少多阶段工具拼接带来的复杂度。"
+    },
+    {
+      "heading": "部署与应用价值",
+      "summary": "紧凑型设计有助于控制计算资源和部署门槛，为企业文档处理、信息提取及数字化工作流提供更易落地的选择。"
+    }
+  ],
+  "id": "granite-docling-v2-compact-vision-language-models",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-11-30",
+  "hasFullText": false,
+  "generatedAt": "2026-12-01T23:53:23.592192+08:00"
+}
