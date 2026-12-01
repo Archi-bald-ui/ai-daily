@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-11-30T15:57:19.499037+08:00",
+  "lastUpdated": "2026-12-01T23:52:51.383143+08:00",
   "articles": [
+    {
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-11-30",
+      "score": 9
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-11-30",
+      "score": 8,
+      "titleCn": "Granite Docling V2：用于端到端文档转换的紧凑型视觉语言模型"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-11-30",
+      "score": 8,
+      "titleCn": "OpenAI反诉苹果，指控其窃取商业机密"
+    },
+    {
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-11-30",
+      "score": 8,
+      "titleCn": "黄仁勋为中国芯片战略辩护，否认违反国家安全规定"
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-11-30",
+      "score": 8,
+      "titleCn": "AI驱动的化学新发现开启“外星科学”大门"
+    },
+    {
+      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+      "url": "https://arxiv.org/abs/2611.38108",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-11-30",
+      "score": 8,
+      "titleCn": "StateForge：通过状态变化监督合成可验证的长程工具使用智能体数据"
+    },
+    {
+      "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+      "url": "https://arxiv.org/abs/2611.38050",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "date": "2026-11-30",
+      "score": 8,
+      "titleCn": "NL2Repo-Pro：逐项评测多语言生产级库开发能力"
+    },
+    {
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-11-30",
+      "score": 8
+    },
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-11-30",
+      "score": 8
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-11-30",
+      "score": 7,
+      "titleCn": "人类必须掌控未来"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-11-30",
+      "score": 7,
+      "titleCn": "我们正在为“搜索服务历史记录”推出新的模型训练控制功能"
+    },
+    {
+      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+      "url": "https://arxiv.org/abs/2611.38066",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-11-30",
+      "score": 7,
+      "titleCn": "TextCanvasBench：复杂长文本图像生成的综合基准"
+    },
     {
       "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
       "url": "https://www.qbitai.com/2026/11/513824.html",
@@ -2651,84 +2756,6 @@
       "date": "2026-11-01",
       "score": 6,
       "titleCn": "用户分享对话时，Meta Muse 会暴露其个人及商业秘密"
-    },
-    {
-      "title": "OpenAI reportedly lowers funding target for new round",
-      "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-10-31",
-      "score": 8,
-      "titleCn": "OpenAI据报道下调新一轮融资目标"
-    },
-    {
-      "title": "世界模型首次指导设计芯片！超大核NPU700TOPS，99%算力可用",
-      "url": "https://www.qbitai.com/2026/10/506866.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-10-31",
-      "score": 8
-    },
-    {
-      "title": "AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！",
-      "url": "https://www.qbitai.com/2026/10/506785.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-10-31",
-      "score": 8
-    },
-    {
-      "title": "Granite Switch 4.1.1 — Update models like you update software",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-10-31",
-      "score": 7,
-      "titleCn": "Granite Switch 4.1.1：像更新软件一样更新模型"
-    },
-    {
-      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-      "url": "https://huggingface.co/blog/announcing-project-protostar",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-10-31",
-      "score": 7,
-      "titleCn": "Project ProtoStar发布：让公共资助的科学研究具备AI应用能力"
-    },
-    {
-      "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-      "url": "https://huggingface.co/blog/anydecisionmodel",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-10-31",
-      "score": 7,
-      "titleCn": "AnySpeechRecognizer与AnyDecisionModel：面向苹果平台的语音与决策开放模型"
-    },
-    {
-      "title": "The biggest names in AI are backing a new way to opt out of scraping",
-      "url": "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-10-31",
-      "score": 7,
-      "titleCn": "AI巨头支持拒绝被抓取的新机制"
-    },
-    {
-      "title": "Google’s satellite AI server transmits its first response to Earth",
-      "url": "https://www.theverge.com/tech/1023528/google-project-suncatcher-ai-satellite-transmission",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-10-31",
-      "score": 7,
-      "titleCn": "谷歌卫星AI服务器首次向地球传输响应"
-    },
-    {
-      "title": "百度 APP 发布四大 AI 升级，搜索已实现递归自我进化",
-      "url": "https://www.qbitai.com/2026/10/506771.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-10-31",
-      "score": 7
     }
   ]
 }
