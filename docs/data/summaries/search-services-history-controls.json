@@ -1,0 +1,26 @@
+{
+  "titleCn": "Google 推出“搜索服务历史”模型训练新控制项",
+  "overview": "Google AI 宣布为“搜索服务历史”推出新的模型训练控制机制，使相关使用者能够更清晰地管理搜索记录是否可用于模型训练。此次更新的看点在于模型训练的数据选择与搜索服务历史进一步衔接，有助于提升控制设置的可见性，并让隐私与 AI 训练决策更易理解。",
+  "sections": [
+    {
+      "heading": "模型训练控制",
+      "summary": "新控制项聚焦搜索服务历史与模型训练之间的数据使用关系，帮助相关使用者明确决定相关记录是否可用于训练。"
+    },
+    {
+      "heading": "数据使用更透明",
+      "summary": "控制机制将模型训练选择直接呈现在搜索服务历史场景中，有助于提升设置可见性，并方便用户理解和作出选择。"
+    },
+    {
+      "heading": "逐步上线",
+      "summary": "该控制项正在推出，实际可用范围、默认状态及具体生效方式，仍需以 Google 后续发布的说明为准。"
+    }
+  ],
+  "id": "search-services-history-controls",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-11-30",
+  "hasFullText": false,
+  "generatedAt": "2026-12-01T23:54:04.811628+08:00"
+}
