@@ -1,0 +1,26 @@
+{
+  "titleCn": "推出 MolmoWeb 2：通过强化学习推进开放式视觉网页智能体",
+  "overview": "Hugging Face 发布 MolmoWeb 2，聚焦能够理解网页视觉内容并执行交互任务的开放式视觉网页智能体。文章重点介绍如何借助强化学习提升智能体的网页感知、决策与操作能力，推动开放网页环境中视觉智能体的研究与应用。",
+  "sections": [
+    {
+      "heading": "强化学习训练",
+      "summary": "介绍将强化学习用于视觉网页智能体训练，使模型能够依据网页反馈持续优化行为与任务策略。"
+    },
+    {
+      "heading": "开放式视觉网页能力",
+      "summary": "聚焦让智能体同时理解网页中的图像、文字与界面布局，并在开放网页环境中完成复杂操作。"
+    },
+    {
+      "heading": "开源生态支持",
+      "summary": "依托 Hugging Face 的模型与工具生态推出 MolmoWeb 2，为相关研究提供可扩展的实验与开发基础。"
+    }
+  ],
+  "id": "molmoweb2",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-02",
+  "hasFullText": false,
+  "generatedAt": "2026-12-03T05:24:05.613551+08:00"
+}
