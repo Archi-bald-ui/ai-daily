@@ -1,0 +1,22 @@
+{
+  "titleCn": "前沿智能的需求",
+  "overview": "文章聚焦“前沿智能”正成为AI产业与科研竞争的重要方向：用户和组织期待模型具备更强的推理、创造及自主完成任务能力。文章讨论提升智能水平所需的算力、数据、人才和基础设施投入，同时关注安全治理、可靠性与社会影响，看点在于解释能力升级为何持续受到重视，以及从技术突破走向广泛应用需要满足哪些条件。",
+  "sections": [
+    {
+      "heading": "能力突破需要支撑",
+      "summary": "更强的智能并非孤立取得，而有赖算力、数据、算法、人才及基础设施协同发展；技术进步也必须与评测方法和工程能力同步推进。"
+    },
+    {
+      "heading": "增长必须伴随责任",
+      "summary": "提升能力的同时，还需重视可靠性、安全边界、治理机制和社会影响，确保前沿智能的发展能够被负责任地应用，并惠及更广泛用户。"
+    }
+  ],
+  "id": "the-demand-for-frontier-intelligence",
+  "title": "The demand for frontier intelligence",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-02",
+  "hasFullText": false,
+  "generatedAt": "2026-12-03T05:24:59.468298+08:00"
+}
