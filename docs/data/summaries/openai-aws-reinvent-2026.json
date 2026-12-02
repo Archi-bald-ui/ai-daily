@@ -1,0 +1,26 @@
+{
+  "titleCn": "OpenAI与AWS在re:Invent大会上扩大合作伙伴关系",
+  "overview": "OpenAI在AWS re:Invent大会上宣布扩大与AWS的合作，进一步整合生成式AI模型、云基础设施及企业服务。此举将帮助企业更便捷地采用OpenAI技术、构建AI应用，也体现双方在智能计算与开发者生态上的协同深化。",
+  "sections": [
+    {
+      "heading": "合作范围扩大",
+      "summary": "双方在re:Invent期间扩大伙伴关系，进一步连接OpenAI模型与AWS云基础设施和企业服务，帮助组织更顺畅地部署生成式AI应用。"
+    },
+    {
+      "heading": "企业应用提速",
+      "summary": "合作将推动模型能力、云资源与开发工具协同，提升AI应用的构建、部署和运营效率，并拓展企业采用生成式AI的路径。"
+    },
+    {
+      "heading": "生态协同深化",
+      "summary": "AWS re:Invent成为双方展示合作成果的重要平台，体现云服务厂商与AI企业联合服务开发者及客户的生态协同趋势。"
+    }
+  ],
+  "id": "openai-aws-reinvent-2026",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-02",
+  "hasFullText": false,
+  "generatedAt": "2026-12-03T05:23:58.743955+08:00"
+}
