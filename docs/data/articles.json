@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-03T05:23:30.221689+08:00",
+  "lastUpdated": "2026-12-04T08:57:10.893241+08:00",
   "articles": [
+    {
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "url": "https://www.qbitai.com/2026/12/514860.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-03",
+      "score": 9
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-03",
+      "score": 8,
+      "titleCn": "OpenAI与Salesforce扩大合作，将Salesforce工作流接入ChatGPT和dots"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-03",
+      "score": 8,
+      "titleCn": "Molmo 3：让开放视觉语言模型具备3D理解与定位能力"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-03",
+      "score": 8,
+      "titleCn": "英伟达CEO黄仁勋在参议院遭遇信誉质疑"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-03",
+      "score": 8,
+      "titleCn": "英伟达CEO黄仁勋将芯片走私归咎于供应链“泄漏”"
+    },
+    {
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "url": "https://arxiv.org/abs/2612.02821",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "date": "2026-12-03",
+      "score": 8,
+      "titleCn": "DR Tulu 2：为深度研究智能体扩展模拟环境"
+    },
+    {
+      "title": "A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes",
+      "url": "https://arxiv.org/abs/2612.02867",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "date": "2026-12-03",
+      "score": 8,
+      "titleCn": "简短写入诱导持续推理：通过雅可比引导推理模式"
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-03",
+      "score": 7,
+      "titleCn": "我们如何衡量对齐"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-03",
+      "score": 7,
+      "titleCn": "氛围编程初创企业寻求广告增长，但垃圾信息风险隐现"
+    },
+    {
+      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "url": "https://arxiv.org/abs/2612.02471",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-03",
+      "score": 7,
+      "titleCn": "语言模型在虚假Lean 4报告下的表现：初步决策与最终证明"
+    },
+    {
+      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "url": "https://www.qbitai.com/2026/12/514773.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-03",
+      "score": 7
+    },
+    {
+      "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
+      "url": "https://www.qbitai.com/2026/12/514731.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-03",
+      "score": 7
+    },
     {
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
       "url": "https://www.qbitai.com/2026/12/514404.html",
@@ -2581,103 +2686,6 @@
       "date": "2026-11-04",
       "score": 7,
       "titleCn": "面向智能体AI系统的不确定性感知资源编排"
-    },
-    {
-      "title": "AI inference startup Fal doubles its valuation to $16B as demand surges",
-      "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-03",
-      "score": 8,
-      "titleCn": "AI 推理初创公司 Fal 估值翻倍至 160 亿美元，需求激增"
-    },
-    {
-      "title": "Anthropic is still grappling with the economics of compute",
-      "url": "https://techcrunch.com/2026/11/03/anthropic-is-still-grappling-with-the-economics-of-compute/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-03",
-      "score": 8,
-      "titleCn": "Anthropic 仍在应对算力经济性难题"
-    },
-    {
-      "title": "Training LLM Agents to Automate LLM Post-Training with RSI-Dojo",
-      "url": "https://arxiv.org/abs/2611.03698",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-03",
-      "score": 8,
-      "titleCn": "利用 RSI-Dojo 训练 LLM 智能体，实现 LLM 后训练自动化"
-    },
-    {
-      "title": "Accelerating engineering for the physical world",
-      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-03",
-      "score": 7,
-      "titleCn": "加速实体世界的工程开发"
-    },
-    {
-      "title": "StateBench: Testing how language models track state changes over long documents",
-      "url": "https://huggingface.co/blog/allenai/statebench",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-03",
-      "score": 7,
-      "titleCn": "StateBench：测试语言模型在长文档中跟踪状态变化的能力"
-    },
-    {
-      "title": "CWE-bench v2: More coverage, quality, and transparency",
-      "url": "https://huggingface.co/blog/cwe-bench",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-03",
-      "score": 7,
-      "titleCn": "CWE-bench v2：提升覆盖率、质量与透明度"
-    },
-    {
-      "title": "Apple starts giving Siri AI access to third-party apps",
-      "url": "https://www.theverge.com/tech/1025694/apple-siri-ai-third-party-apps",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-03",
-      "score": 7,
-      "titleCn": "Apple 开始允许 Siri AI 访问第三方应用"
-    },
-    {
-      "title": "Alignment Faking Depends on the Value, Not Just the Model",
-      "url": "https://arxiv.org/abs/2611.03650",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-03",
-      "score": 7,
-      "titleCn": "对齐伪装取决于价值观，而非仅仅取决于模型"
-    },
-    {
-      "title": "MCPGuard: Finding Conformance Gaps in MCP SDKs via Dual-Track Analysis and Dynamic Adjudication",
-      "url": "https://arxiv.org/abs/2611.03662",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-03",
-      "score": 7,
-      "titleCn": "MCPGuard：通过双轨分析与动态裁决发现 MCP SDK 的符合性缺口"
-    },
-    {
-      "title": "纯语音Personal Agent来了！或许，这就是乔布斯心中的Siri",
-      "url": "https://www.qbitai.com/2026/11/507419.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-03",
-      "score": 7
-    },
-    {
-      "title": "小米斩获乌镇峰会双料大奖：小米集团获“杰出贡献奖”，小米具身基座模型获“领先科技奖”",
-      "url": "https://www.qbitai.com/2026/11/507396.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-03",
-      "score": 6
     }
   ]
 }
