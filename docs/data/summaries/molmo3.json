@@ -1,0 +1,26 @@
+{
+  "titleCn": "Molmo 3：将三维理解与定位能力带入开放视觉语言模型",
+  "overview": "Molmo 3 是 Hugging Face 推出的开放视觉语言模型升级，重点将三维理解与视觉定位能力引入其中。文章关注模型如何从图像中识别物体、理解空间关系，并把语言描述与具体对象或区域对应。其看点在于以开放模型路线推进更贴近现实世界的多模态推理与交互。",
+  "sections": [
+    {
+      "heading": "增强三维理解",
+      "summary": "模型不仅处理常规二维视觉内容，还尝试理解物体在场景中的形态、位置及相互关系，从而提升复杂空间环境的识别能力。"
+    },
+    {
+      "heading": "强化视觉定位",
+      "summary": "通过将语言描述与图像中的具体对象或区域建立联系，Molmo 3 让模型更准确地理解用户所指，为交互和后续推理提供基础。"
+    },
+    {
+      "heading": "坚持开放路线",
+      "summary": "这项工作将三维感知与定位能力引入开放视觉语言模型，为研究者和开发者提供进一步探索现实世界多模态应用的基础。"
+    }
+  ],
+  "id": "molmo3",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-03",
+  "hasFullText": false,
+  "generatedAt": "2026-12-04T09:13:23.094189+08:00"
+}
