@@ -1,0 +1,26 @@
+{
+  "titleCn": "我们如何衡量对齐",
+  "overview": "文章讨论 OpenAI 如何衡量模型与人类意图及价值观的一致性，介绍对齐评估的思路、主要维度和实践挑战。重点在于说明为何需要超越单一基准，并关注评估方法的可靠性、可解释性及其随模型能力变化而持续改进的意义。",
+  "sections": [
+    {
+      "heading": "对齐为何重要",
+      "summary": "对齐衡量用于判断模型是否遵循用户意图、遵守预期行为边界，并避免在追求任务完成度时产生不可接受或偏离目标的输出。"
+    },
+    {
+      "heading": "评估维度与方法",
+      "summary": "文章从行为表现、意图理解和价值取向等方面梳理评估方式，强调结合多种测试场景与评价标准，减少单一指标造成的误判。"
+    },
+    {
+      "heading": "持续评估的必要性",
+      "summary": "随着模型能力和使用场景变化，对齐评估也需要持续更新，通过更稳健的测试、审查与反馈机制识别新风险并提升判断可信度。"
+    }
+  ],
+  "id": "how-we-measure-alignment",
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-03",
+  "hasFullText": false,
+  "generatedAt": "2026-12-04T09:14:05.918954+08:00"
+}
