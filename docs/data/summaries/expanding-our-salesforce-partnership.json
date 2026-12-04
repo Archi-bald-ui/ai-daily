@@ -1,0 +1,26 @@
+{
+  "titleCn": "OpenAI 与 Salesforce 扩大合作，将 Salesforce 工作流引入 ChatGPT 和 dots",
+  "overview": "OpenAI 与 Salesforce 宣布扩大合作，将更多 Salesforce 工作流接入 ChatGPT，并延伸至 dots。此举有望让用户在对话式 AI 中调用 CRM、销售及业务自动化能力，推动企业 AI 应用与现有软件生态更紧密连接。",
+  "sections": [
+    {
+      "heading": "工作流进入 ChatGPT",
+      "summary": "Salesforce 工作流将更直接地出现在 ChatGPT 中，用户可通过自然语言调用销售、CRM 及相关业务操作，减少跨工具切换。"
+    },
+    {
+      "heading": "拓展 dots 场景",
+      "summary": "借助 dots，双方可将 Salesforce 的流程能力连接到更适合任务执行与协作的交互入口，探索从问答到实际业务行动的闭环。"
+    },
+    {
+      "heading": "强化企业生态协同",
+      "summary": "合作重点不只是模型接入软件，而是将 AI 对话、业务数据与自动化流程结合，提升企业客户部署 AI 应用的便利性。"
+    }
+  ],
+  "id": "expanding-our-salesforce-partnership",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-03",
+  "hasFullText": false,
+  "generatedAt": "2026-12-04T09:13:14.795851+08:00"
+}
