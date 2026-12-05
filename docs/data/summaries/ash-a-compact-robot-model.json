@@ -1,0 +1,26 @@
+{
+  "titleCn": "Ash：面向边缘端打造的领先物理 AI 模型",
+  "overview": "Hugging Face 介绍了物理 AI 模型 Ash，聚焦将感知、理解与决策能力部署到资源受限的边缘设备。文章预计会讨论其边缘端设计思路、技术特点及实际应用潜力，展现小型化、实时化 AI 在真实物理环境中的发展方向。",
+  "sections": [
+    {
+      "heading": "面向边缘设备设计",
+      "summary": "Ash 的核心定位是面向边缘计算环境构建，突出在本地设备上运行物理 AI 的需求，兼顾实际部署中的效率与实时响应能力。"
+    },
+    {
+      "heading": "物理智能能力",
+      "summary": "该模型旨在让 AI 更好地理解并 interacting 真实物理环境，可能覆盖场景感知、状态判断与行为决策等关键环节。"
+    },
+    {
+      "heading": "应用价值与方向",
+      "summary": "边缘端物理 AI 可降低对云端算力的依赖，并在机器人、智能设备等场景中实现更快速、稳定的自主响应。"
+    }
+  ],
+  "id": "ash-a-compact-robot-model",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-04",
+  "hasFullText": false,
+  "generatedAt": "2026-12-05T15:29:22.614504+08:00"
+}
