@@ -1,0 +1,22 @@
+{
+  "titleCn": "在 Gemini API 中推出对话中途指令",
+  "overview": "Google AI 宣布为 Gemini API 引入对话中途指令，使开发者能够在交互过程中动态补充要求、调整方向或纠偏模型输出。这一能力有望提升多轮对话的灵活性，适合处理需求变化、补充约束以及根据实时结果继续引导模型。",
+  "sections": [
+    {
+      "heading": "强化流程控制",
+      "summary": "该功能可用于追加输出要求、明确限制条件或纠正生成方向，从而更精细地控制复杂任务的执行流程。"
+    },
+    {
+      "heading": "适配多轮场景",
+      "summary": "对于需求逐步明确、上下文持续变化的应用，对话中途指令能减少重复沟通，并提升交互的连续性与响应效率。"
+    }
+  ],
+  "id": "gemini-api-mid-conversation-updates",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-04",
+  "hasFullText": false,
+  "generatedAt": "2026-12-05T15:29:29.091884+08:00"
+}
