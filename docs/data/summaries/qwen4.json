@@ -1,0 +1,26 @@
+{
+  "titleCn": "欢迎 Qwen 4：引领端侧前沿智能",
+  "overview": "文章介绍了 Qwen 4，主打在设备端运行的前沿人工智能能力，重点关注模型能力与端侧部署的结合。文章将帮助读者了解 Qwen 4 如何面向本地设备提供智能体验，并讨论端侧应用在效率、隐私与实际使用方面的潜在价值。",
+  "sections": [
+    {
+      "heading": "端侧智能新进展",
+      "summary": "文章聚焦 Qwen 4 将先进人工智能能力带到设备端，呈现其围绕本地运行与实际应用进行优化的方向。"
+    },
+    {
+      "heading": "本地部署价值",
+      "summary": "内容强调端侧运行在响应速度、隐私保护和离线使用方面的潜力，让智能功能不必完全依赖云端服务。"
+    },
+    {
+      "heading": "应用场景展望",
+      "summary": "文章从开发者与用户视角梳理 Qwen 4 的可能使用场景，展望其在移动设备和本地智能应用中的拓展空间。"
+    }
+  ],
+  "id": "qwen4",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "url": "https://huggingface.co/blog/qwen4",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-04",
+  "hasFullText": false,
+  "generatedAt": "2026-12-05T15:29:15.580843+08:00"
+}
