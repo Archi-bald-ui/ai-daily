@@ -1,6 +1,84 @@
 {
-  "lastUpdated": "2026-12-04T08:57:10.893241+08:00",
+  "lastUpdated": "2026-12-05T15:28:38.157554+08:00",
   "articles": [
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-04",
+      "score": 9,
+      "titleCn": "欢迎 Qwen 4：端侧前沿智能"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-04",
+      "score": 8,
+      "titleCn": "Ash：专为端侧打造的领先 Physical AI 模型"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-04",
+      "score": 8,
+      "titleCn": "芯片需求旺盛，台积电向亚利桑那州工厂追加1000亿美元"
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica",
+      "category": "新闻资讯",
+      "date": "2026-12-04",
+      "score": 8,
+      "titleCn": "别夸大其词：Anthropic 加密论文的真正含义"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "source": "Ars Technica",
+      "category": "新闻资讯",
+      "date": "2026-12-04",
+      "score": 8,
+      "titleCn": "亚马逊再次进军生产力软件，这次押注 AI 智能体"
+    },
+    {
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "url": "https://www.qbitai.com/2026/12/514888.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-04",
+      "score": 8
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-04",
+      "score": 7,
+      "titleCn": "Gemini API 引入对话中指令功能"
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-04",
+      "score": 7
+    },
+    {
+      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+      "url": "https://www.qbitai.com/2026/12/514935.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-04",
+      "score": 7
+    },
     {
       "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
       "url": "https://www.qbitai.com/2026/12/514860.html",
@@ -2581,111 +2659,6 @@
       "date": "2026-11-05",
       "score": 7,
       "titleCn": "AI 时代的逆问题形式化：可能性、陷阱与邀请"
-    },
-    {
-      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-      "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-04",
-      "score": 8,
-      "titleCn": "OpenAI将收购Pierre Computer Company, Inc."
-    },
-    {
-      "title": "A thousand fewer paths to root",
-      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-04",
-      "score": 8,
-      "titleCn": "通往root权限的路径少了一千条"
-    },
-    {
-      "title": "Qualcomm is betting big on data centers as smartphone sales sink",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1026867/qualcomm-earnings-data-centers",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-04",
-      "score": 8,
-      "titleCn": "智能手机销量下滑，高通重注数据中心"
-    },
-    {
-      "title": "Open source AI is booming. Hugging Face explains who profits.",
-      "url": "https://techcrunch.com/video/open-source-ai-is-booming-hugging-face-explains-who-profits/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-04",
-      "score": 8,
-      "titleCn": "开源AI蓬勃发展，Hugging Face解析谁将获利"
-    },
-    {
-      "title": "GPT-Image-2.6全量上线！直出GIF和SVG，6.2 Astra也现身了",
-      "url": "https://www.qbitai.com/2026/11/507707.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-04",
-      "score": 8
-    },
-    {
-      "title": "Linux内核被挖出948个漏洞！OpenAI花120万美元找到的",
-      "url": "https://www.qbitai.com/2026/11/507697.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-04",
-      "score": 8
-    },
-    {
-      "title": "不靠堆砌数据，让机器人看懂真实物理世界 | 招商局狮子山实验室发布「驭物™ Lion-ER-35B-A3B」具身推理模型",
-      "url": "https://www.qbitai.com/2026/11/507586.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-04",
-      "score": 8
-    },
-    {
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-04",
-      "score": 7,
-      "titleCn": "Daybreak Red现已上线AWS GovCloud（美国东部）"
-    },
-    {
-      "title": "Data centers lost the midterms",
-      "url": "https://www.theverge.com/policy/1026365/data-centers-midterms-results",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-04",
-      "score": 7,
-      "titleCn": "数据中心在中期选举中败北"
-    },
-    {
-      "title": "Who May Overrule the Agent? Evidence-Gated Authority in LLM Review Institutions",
-      "url": "https://arxiv.org/abs/2611.05390",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-04",
-      "score": 7,
-      "titleCn": "谁能否决智能体？LLM审查机构中的证据门控授权机制"
-    },
-    {
-      "title": "Agent Harness Awareness: Turning Verified Telemetry into Operational Control for Tool-Using Agents",
-      "url": "https://arxiv.org/abs/2611.05391",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-04",
-      "score": 7,
-      "titleCn": "智能体Harness感知：将验证后的遥测数据转化为工具型智能体的运营管控"
-    },
-    {
-      "title": "Uncertainty-Aware Resource Orchestration for Agentic AI Systems",
-      "url": "https://arxiv.org/abs/2611.05392",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-04",
-      "score": 7,
-      "titleCn": "面向智能体AI系统的不确定性感知资源编排"
     }
   ]
 }
