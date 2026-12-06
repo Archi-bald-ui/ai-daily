@@ -1,0 +1,26 @@
+{
+  "titleCn": "智能体如何重塑软件工程",
+  "overview": "文章探讨人工智能智能体正在如何改变软件工程的工作方式，重点关注从需求理解、代码编写到测试、调试和协作的潜在影响。文章强调，智能体并非简单的自动化工具，而是可能成为开发流程中的主动参与者，带来新的开发模式、效率提升与团队协作方式。",
+  "sections": [
+    {
+      "heading": "从辅助编码走向主动协作",
+      "summary": "文章讨论智能体如何参与需求分析、方案设计、代码实现与问题排查，超越传统代码补全工具的辅助范围，成为更主动的开发协作者。"
+    },
+    {
+      "heading": "重塑开发流程",
+      "summary": "当智能体能够理解上下文并执行多步骤任务，软件开发的组织方式可能发生变化，测试、验证、文档生成及持续迭代的衔接方式也将随之调整。"
+    },
+    {
+      "heading": "效率与质量的再平衡",
+      "summary": "文章关注智能体带来的效率收益，同时提示开发者需要审视可靠性、可控性、权限边界和结果审核，避免对自动化能力产生不当依赖。"
+    }
+  ],
+  "id": "google-antigravity-varun-mohan",
+  "title": "How agents are reshaping software engineering",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-05",
+  "hasFullText": false,
+  "generatedAt": "2026-12-06T15:15:54.804704+08:00"
+}
