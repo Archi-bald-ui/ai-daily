@@ -1,0 +1,26 @@
+{
+  "titleCn": "OpenAI与Anthropic关于近期密码学进展的联合声明",
+  "overview": "OpenAI与Anthropic联合发布关于近期密码学进展的声明，旨在通报双方在相关研究与安全议题上的共同立场。文章看点在于两家头部AI公司罕见协同，关注AI对密码学、隐私保护及网络安全的影响，并为行业理解前沿能力带来的机会与风险提供参考。",
+  "sections": [
+    {
+      "heading": "联合表态",
+      "summary": "两家机构以联合形式介绍近期密码学进展，反映头部AI企业正加强在安全与前沿研究领域的沟通协作。"
+    },
+    {
+      "heading": "核心议题",
+      "summary": "声明预计聚焦密码学进展与AI安全的关联，涉及隐私保护、网络安全以及新技术可能带来的风险与治理挑战。"
+    },
+    {
+      "heading": "行业意义",
+      "summary": "联合表态具有行业信号意义，有助于外界判断AI在密码学应用中的方向，并推动安全研究、规则讨论与跨机构协作。"
+    }
+  ],
+  "id": "joint-statement-recent-advances-cryptography",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-05",
+  "hasFullText": false,
+  "generatedAt": "2026-12-06T15:15:47.758557+08:00"
+}
