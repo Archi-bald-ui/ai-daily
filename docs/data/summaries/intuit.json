@@ -1,0 +1,26 @@
+{
+  "titleCn": "Intuit与OpenAI打造NightFalcon，强化复杂工作流安全性",
+  "overview": "据标题，Intuit与OpenAI联合打造了NightFalcon，聚焦如何为复杂工作流提供安全保障。文章看点在于把人工智能能力与企业级流程结合起来，可能涉及多步骤、多系统协作场景中的风险控制与防护机制，但正文未披露具体实现细节。",
+  "sections": [
+    {
+      "heading": "联合项目定位",
+      "summary": "NightFalcon是Intuit与OpenAI合作推出的项目，核心方向是提升复杂工作流的安全性，关注企业在自动化执行、多环节协作中面临的潜在风险。"
+    },
+    {
+      "heading": "安全防护重点",
+      "summary": "项目预计围绕复杂流程的身份、权限、监控与异常处理展开，帮助组织降低自动化任务中的误操作、越权和数据暴露风险。"
+    },
+    {
+      "heading": "技术与业务价值",
+      "summary": "其技术看点在于将OpenAI的模型能力与Intuit的业务场景结合，探索在保持工作流效率的同时建立更可靠、可控的AI执行环境。"
+    }
+  ],
+  "id": "intuit",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-05",
+  "hasFullText": false,
+  "generatedAt": "2026-12-06T15:16:05.083165+08:00"
+}
