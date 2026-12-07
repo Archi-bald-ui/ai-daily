@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-06T15:15:25.099460+08:00",
+  "lastUpdated": "2026-12-07T15:50:27.981113+08:00",
   "articles": [
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-06",
+      "score": 8,
+      "titleCn": "Apple或将打造AI智能体应用商店"
+    },
+    {
+      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+      "url": "https://www.qbitai.com/2026/12/515669.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-06",
+      "score": 8
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-06",
+      "score": 7,
+      "titleCn": "VisionPsy2：推动端侧VLM迈向十亿参数以下"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-06",
+      "score": 7,
+      "titleCn": "EVA-Bench支持多语言：英语得分无法揭示的问题"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-06",
+      "score": 7,
+      "titleCn": "Voice Code Bench加入开放ASR排行榜"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-06",
+      "score": 7,
+      "titleCn": "YouTube正降低AI音乐的变现收益"
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-06",
+      "score": 7,
+      "titleCn": "AI视频如今可重构画面，真假更难分辨"
+    },
+    {
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-06",
+      "score": 7,
+      "titleCn": "个性化LLM智能体为何无法更新隐含偏好"
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-06",
+      "score": 7,
+      "titleCn": "SWO：面向自我改进AI智能体的结构化工作流优化"
+    },
+    {
+      "title": "OwnPI: Your Own Principal Investigator",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-06",
+      "score": 7,
+      "titleCn": "OwnPI：你的专属首席研究员"
+    },
+    {
+      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+      "url": "https://www.qbitai.com/2026/12/515661.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-06",
+      "score": 7
+    },
+    {
+      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+      "url": "https://www.qbitai.com/2026/12/515631.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-06",
+      "score": 7
+    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -2570,84 +2675,6 @@
       "date": "2026-11-07",
       "score": 6,
       "titleCn": "Merge 利用 OpenAI 技术打造产品与商业工具"
-    },
-    {
-      "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-      "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-06",
-      "score": 9,
-      "titleCn": "据报OpenAI额外融资110亿美元，估值达1.25万亿美元"
-    },
-    {
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-06",
-      "score": 8,
-      "titleCn": "衡量AI智能体处理日常湿实验室工作的能力"
-    },
-    {
-      "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-06",
-      "score": 8,
-      "titleCn": "OpenAI估值达1.25万亿美元，竞争对手Anthropic逼近IPO"
-    },
-    {
-      "title": "腾讯 Hy4 调用激增已十倍扩容，Agent 能力开源模型第一",
-      "url": "https://www.qbitai.com/2026/11/507967.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-06",
-      "score": 8
-    },
-    {
-      "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-      "url": "https://openai.com/index/partnering-with-hacktron",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-06",
-      "score": 7,
-      "titleCn": "与Hacktron合作发现OpenAI系统中的漏洞"
-    },
-    {
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-06",
-      "score": 7,
-      "titleCn": "为负责任的AI基础设施树立新标准"
-    },
-    {
-      "title": "China reportedly recruited AI exec to spy on Jensen Huang",
-      "url": "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-06",
-      "score": 7,
-      "titleCn": "据报中国招募AI高管刺探黄仁勋动向"
-    },
-    {
-      "title": "DeepSeek带火稀疏计算，国产芯片公司加速突围：这家公司又融近10亿",
-      "url": "https://www.qbitai.com/2026/11/508155.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-06",
-      "score": 7
-    },
-    {
-      "title": "99.4%登顶全球第一！这个中国AI师承世界冠军",
-      "url": "https://www.qbitai.com/2026/11/508107.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-06",
-      "score": 7
     }
   ]
 }
