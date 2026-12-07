@@ -1,0 +1,26 @@
+{
+  "titleCn": "Voice Code Bench 加入开放 ASR 排行榜",
+  "overview": "Voice Code Bench 现已加入 Hugging Face 的 Open ASR Leaderboard，用于评估语音识别系统在编程语音场景中的表现。该基准关注代码术语、指令及自然口述内容的转写能力，为开发者比较不同开放 ASR 模型、识别语音编程场景的短板与适用性提供统一入口。",
+  "sections": [
+    {
+      "heading": "聚焦语音编程",
+      "summary": "该基准聚焦“用语音写代码”场景，重点考察模型对编程术语、代码片段和开发指令的听写与转写准确性。"
+    },
+    {
+      "heading": "统一模型比较",
+      "summary": "接入 Open ASR Leaderboard 后，各模型可在统一榜单中展示成绩，便于开发者直观比较不同开放语音识别方案。"
+    },
+    {
+      "heading": "垂直评测价值",
+      "summary": "其价值在于补足通用 ASR 评测对垂直场景关注不足的问题，为语音编程工具和模型选型提供更具针对性的参考。"
+    }
+  ],
+  "id": "voice-code-bench",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-06",
+  "hasFullText": false,
+  "generatedAt": "2026-12-07T15:51:19.000311+08:00"
+}
