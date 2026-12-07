@@ -1,0 +1,26 @@
+{
+  "titleCn": "VisionPsy2：推动十亿参数以下端侧视觉语言模型的发展边界",
+  "overview": "文章聚焦 VisionPsy2，一款面向设备端运行的十亿参数以下视觉语言模型，主要讨论模型轻量化、视觉与语言能力平衡，以及端侧部署中的算力、内存和功耗限制。其看点在于探索如何在有限资源下保留多模态理解与交互能力，为移动设备、边缘计算及隐私敏感场景提供应用思路。",
+  "sections": [
+    {
+      "heading": "模型轻量化",
+      "summary": "VisionPsy2 定位于十亿参数以下的端侧视觉语言模型，目标是降低模型对硬件资源的需求，让视觉理解与语言生成能力更适合在本地设备上运行。"
+    },
+    {
+      "heading": "多模态能力平衡",
+      "summary": "文章重点关注参数压缩后视觉感知与语言推理能力的协调，强调模型不仅要规模更小，还需在图像理解、指令跟随和多轮交互方面保持实用表现。"
+    },
+    {
+      "heading": "端侧部署价值",
+      "summary": "该工作展示了小型视觉语言模型在移动终端和边缘设备上的部署潜力，有助于减少云端依赖，并在响应速度、隐私保护和使用成本之间取得更好平衡。"
+    }
+  ],
+  "id": "visionpsy2-blog",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-06",
+  "hasFullText": false,
+  "generatedAt": "2026-12-07T15:50:59.730637+08:00"
+}
