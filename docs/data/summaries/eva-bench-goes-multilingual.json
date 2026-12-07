@@ -1,0 +1,26 @@
+{
+  "titleCn": "EVA-Bench支持多语言：英语得分未告诉你的事",
+  "overview": "文章介绍EVA-Bench的多语言评测扩展，重点讨论仅看英语成绩可能掩盖模型在不同语言上的能力差异。通过跨语言比较，读者可了解模型在不同语言和任务中的表现、迁移能力及评测公平性，从而更准确地判断模型是否具备真正的多语言能力。",
+  "sections": [
+    {
+      "heading": "多语言评测为何必要",
+      "summary": "英语是许多基准的主要语言，单一英文成绩难以反映模型在其他语言上的理解、推理与生成表现。EVA-Bench的扩展为跨语言比较提供了更完整的观察视角。"
+    },
+    {
+      "heading": "英语高分背后的盲点",
+      "summary": "模型在英语上表现突出，并不代表其能力能稳定迁移到其他语言；语言之间的数据质量、词法差异和任务适配，都可能造成成绩与实际可用性之间的偏差。"
+    },
+    {
+      "heading": "如何解读跨语言结果",
+      "summary": "评测结果应结合具体语言、任务类型和语言群体进行解读，而不是只看总体平均分。比较各语言表现，有助于识别模型的强项、短板以及评测覆盖是否充分。"
+    }
+  ],
+  "id": "eva-bench-goes-multilingual",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-06",
+  "hasFullText": false,
+  "generatedAt": "2026-12-07T15:51:09.917227+08:00"
+}
