@@ -1,0 +1,26 @@
+{
+  "titleCn": "加入 Google 与 Kaggle 新推出的 AI 评估强化课程",
+  "overview": "Google 与 Kaggle 联合推出 AI 评估强化课程，面向希望提升模型评测能力的开发者与团队。内容聚焦 AI 系统评估方法、实践流程与工具使用，帮助学习者建立更系统、可复现的测试思路。看点在于将评估理念转化为可操作的学习路径，适合关注模型可靠性与应用验证的人群。",
+  "sections": [
+    {
+      "heading": "课程定位",
+      "summary": "这是一项面向 AI 从业者与学习者的专项强化课程，重点补足模型评估、测试设计与结果分析等关键能力。"
+    },
+    {
+      "heading": "核心内容",
+      "summary": "课程预计围绕评估方法、实践任务与工具使用展开，帮助参与者掌握从测试设计到结果解读的完整流程。"
+    },
+    {
+      "heading": "参与价值",
+      "summary": "借助 Google 与 Kaggle 的联合资源，学习者可提升验证 AI 系统质量、稳定性和可信度的实际能力。"
+    }
+  ],
+  "id": "kaggle-ai-evaluation-intensive-course-january-2027",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-07",
+  "hasFullText": false,
+  "generatedAt": "2026-12-08T18:49:32.451798+08:00"
+}
