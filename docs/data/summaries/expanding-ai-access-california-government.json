@@ -1,0 +1,18 @@
+{
+  "titleCn": "扩大加州公共服务人员对人工智能的使用",
+  "overview": "OpenAI介绍如何扩大加州公共服务人员获取和使用人工智能的机会，重点关注政府工作人员在日常办公、公共服务及政策执行中的应用。文章或涉及工具、培训与使用规范，旨在帮助公共部门更安全、有效地采用AI，提升工作效率与服务质量。",
+  "sections": [
+    {
+      "heading": "安全负责任使用",
+      "summary": "公共部门采用AI需要重视数据安全、隐私和结果可靠性。文章或说明如何在扩大使用范围的同时，建立审慎、透明且负责任的治理方式。"
+    }
+  ],
+  "id": "expanding-ai-access-california-government",
+  "title": "Expanding AI access for California’s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-07",
+  "hasFullText": false,
+  "generatedAt": "2026-12-08T18:49:21.358772+08:00"
+}
