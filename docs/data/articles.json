@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-07T15:50:27.981113+08:00",
+  "lastUpdated": "2026-12-08T18:48:09.706668+08:00",
   "articles": [
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-07",
+      "score": 8,
+      "titleCn": "Nvidia、Microsoft 与 OpenAI 联手推动 AI 智能体互联互通"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-07",
+      "score": 8,
+      "titleCn": "Nvidia 与北京监管机构的秘密协议助力中国 AI 实验室追赶"
+    },
+    {
+      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+      "url": "https://arxiv.org/abs/2612.08167",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "date": "2026-12-07",
+      "score": 8,
+      "titleCn": "通过结构化审议与归因学习语言模型的集合值生成"
+    },
+    {
+      "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.08318",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "date": "2026-12-07",
+      "score": 8,
+      "titleCn": "智能体需要优化技能吗？简单改写胜过编程智能体优化器"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-07",
+      "score": 7,
+      "titleCn": "为加州公职人员拓宽 AI 使用渠道"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-07",
+      "score": 7,
+      "titleCn": "加入 Google 与 Kaggle 全新 AI 评估强化营"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-07",
+      "score": 7,
+      "titleCn": "立即为所有人提供 Harness Adapters！"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-07",
+      "score": 7,
+      "titleCn": "Suno 推出新品牌，欲重新定义 AI 生成音乐"
+    },
+    {
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-07",
+      "score": 7,
+      "titleCn": "TraceGate：面向本地智能体的跨运行时追踪规范化与分层质量门控"
+    },
+    {
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-07",
+      "score": 7
+    },
+    {
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-07",
+      "score": 7
+    },
+    {
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-07",
+      "score": 7
+    },
     {
       "title": "Apple could build an App Store for AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
@@ -2597,84 +2702,6 @@
       "date": "2026-11-08",
       "score": 6,
       "titleCn": "澳大利亚大学正在培养 AI 原生毕业生"
-    },
-    {
-      "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-      "url": "https://huggingface.co/blog/phonon-tts",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-07",
-      "score": 8,
-      "titleCn": "深入 Phonon TTS：推出登顶基准的高质量端侧语音"
-    },
-    {
-      "title": "Why a new report on Anthropic automating AI development is alarming researchers",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-07",
-      "score": 8,
-      "titleCn": "Anthropic 自动化 AI 开发报告为何令研究人员不安"
-    },
-    {
-      "title": "OpenAI新融资到账110亿美元，不及原计划一半",
-      "url": "https://www.qbitai.com/2026/11/508344.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-07",
-      "score": 8
-    },
-    {
-      "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-      "url": "https://huggingface.co/blog/allenai/toyblocks",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-07",
-      "score": 7,
-      "titleCn": "ToyBlocks：用于机器人学习与评估的受控世界"
-    },
-    {
-      "title": "The US let Nvidia sell chips to an empty office in China",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-07",
-      "score": 7,
-      "titleCn": "美国允许 Nvidia 向中国一家空壳公司出售芯片"
-    },
-    {
-      "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-      "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-07",
-      "score": 7,
-      "titleCn": "Meta 推出 Spaces：与 Muse 智能体协作的新方式"
-    },
-    {
-      "title": "GitHub不堪重负！OpenAI收购替代品，A社原地自研，马斯克也要搞",
-      "url": "https://www.qbitai.com/2026/11/508449.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-07",
-      "score": 7
-    },
-    {
-      "title": "抢跑DeepSeek！硅谷华人把下一代Agent Harness造出来了！？",
-      "url": "https://www.qbitai.com/2026/11/508264.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-07",
-      "score": 7
-    },
-    {
-      "title": "Merge builds product and business tools with OpenAI technology",
-      "url": "https://openai.com/index/merge-builds-with-openai",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-07",
-      "score": 6,
-      "titleCn": "Merge 利用 OpenAI 技术打造产品与商业工具"
     }
   ]
 }
