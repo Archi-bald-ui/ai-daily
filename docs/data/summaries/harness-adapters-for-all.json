@@ -1,0 +1,26 @@
+{
+  "titleCn": "Harness 适配器：人人可用！",
+  "overview": "文章宣布 Harness Adapters 面向所有用户开放，旨在通过适配器将不同系统与工作流接入 Harness。其看点在于降低集成门槛、提升兼容性与复用性，让团队能够更快搭建并扩展 AI 应用。",
+  "sections": [
+    {
+      "heading": "面向所有用户开放",
+      "summary": "Harness Adapters 现已面向所有用户开放，核心方向是让更多系统与工作流能够接入 Harness，扩大生态兼容性。"
+    },
+    {
+      "heading": "降低集成门槛",
+      "summary": "通过适配器屏蔽不同接口和配置差异，开发者可以复用现有能力，减少重复集成工作，更快地搭建应用。"
+    },
+    {
+      "heading": "标准化扩展路径",
+      "summary": "适配器为后续功能扩展和组件替换提供标准化入口，有助于形成更灵活、易维护且可持续演进的技术生态。"
+    }
+  ],
+  "id": "harness-adapters-for-all",
+  "title": "Harness Adapters for All, Now!",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-07",
+  "hasFullText": false,
+  "generatedAt": "2026-12-08T18:49:46.742662+08:00"
+}
