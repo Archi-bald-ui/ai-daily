@@ -1,0 +1,26 @@
+{
+  "titleCn": "在搜索中创建和编辑图像：全新图像模型 Nano Banana 3",
+  "overview": "Google AI 宣布在搜索体验中引入 Nano Banana 3，用于创建和编辑图像。文章重点展示这款新一代图像模型的定位与能力：用户可直接通过搜索生成新图像、修改现有图片，并获得更自然、稳定且符合需求的结果。",
+  "sections": [
+    {
+      "heading": "搜索内直接创作",
+      "summary": "用户可在搜索中直接生成图像，无需切换到独立工具，让信息查找、内容探索与视觉创作形成更顺畅的连续流程。"
+    },
+    {
+      "heading": "图像编辑能力",
+      "summary": "Nano Banana 3 支持对现有图片进行编辑，帮助用户根据文字意图调整画面，在创作效率和操作便捷性方面提供新体验。"
+    },
+    {
+      "heading": "新一代模型优势",
+      "summary": "文章将 Nano Banana 3 定位为 Google 迄今最好的图像模型，重点强调其在图像生成与编辑质量上的提升及更广泛的应用潜力。"
+    }
+  ],
+  "id": "nano-banana-3-search",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-08",
+  "hasFullText": false,
+  "generatedAt": "2026-12-09T19:03:24.124155+08:00"
+}
