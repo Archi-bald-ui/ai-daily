@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-08T18:48:09.706668+08:00",
+  "lastUpdated": "2026-12-09T19:02:53.441076+08:00",
   "articles": [
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-08",
+      "score": 8,
+      "titleCn": "使用 Nano Banana 3 在搜索中创建和编辑图像，这是我们目前最好的图像模型"
+    },
+    {
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-08",
+      "score": 8,
+      "titleCn": "《纽约时报》起诉 SpaceX，指控 Grok 侵犯版权"
+    },
+    {
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "url": "https://www.qbitai.com/2026/12/516116.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-08",
+      "score": 8
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-08",
+      "score": 7,
+      "titleCn": "Millennium 拓展 OpenAI 模型与专业知识服务"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-08",
+      "score": 7,
+      "titleCn": "SPECTER3：面向科学检索和专利检索的嵌入模型"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-08",
+      "score": 7,
+      "titleCn": "Anthropic 就可能破解加密的网络安全研究向 Claude 发起质询"
+    },
+    {
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-08",
+      "score": 7,
+      "titleCn": "Canva 新推出的 AI 智能体可跨整个平台进行设计"
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-08",
+      "score": 7,
+      "titleCn": "值得信赖的医疗大语言模型：临床安全性、共情能力与谄媚性基准测试"
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-08",
+      "score": 7,
+      "titleCn": "利用 LLM 智能体分解 IC3 在硬件模型检验中的瓶颈"
+    },
+    {
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "url": "https://arxiv.org/abs/2612.11856",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-08",
+      "score": 7,
+      "titleCn": "宪制式多阶递归自我改进：随时有效的统计门控与沙箱元优化"
+    },
+    {
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-08",
+      "score": 7
+    },
+    {
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "url": "https://www.qbitai.com/2026/12/516091.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-08",
+      "score": 7
+    },
     {
       "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
@@ -2597,111 +2702,6 @@
       "date": "2026-11-09",
       "score": 6,
       "titleCn": "ChatGPT Enterprise 现已上线 AWS Marketplace"
-    },
-    {
-      "title": "Nvidia is investigating Jensen Huang’s relationship with a Chinese spy",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-08",
-      "score": 8,
-      "titleCn": "英伟达调查黄仁勋与一名中国间谍的关系"
-    },
-    {
-      "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-      "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-      "source": "Ars Technica",
-      "category": "新闻资讯",
-      "date": "2026-11-08",
-      "score": 8,
-      "titleCn": "Chainalysis称黑客窃取了其所有客户的凭证和令牌"
-    },
-    {
-      "title": "RL-ATTACK: A Generalized Black-Box Adversarial Attack on Language Models via Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2611.08711",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-08",
-      "score": 8,
-      "titleCn": "RL-ATTACK：通过强化学习对语言模型实施通用黑盒对抗攻击"
-    },
-    {
-      "title": "Guardrail Erosion in Domain Fine-Tuned Large Language Models: A Paired Audit of Knowledge-Centric Abstention in Biomedical LLMs",
-      "url": "https://arxiv.org/abs/2611.08780",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-08",
-      "score": 8,
-      "titleCn": "领域微调大型语言模型中的护栏侵蚀：生物医学大语言模型知识型拒答的配对审计"
-    },
-    {
-      "title": "浙大00后博士生再交卷！把十几种物理要素装进一个世界模型｜华为昇腾原生",
-      "url": "https://www.qbitai.com/2026/11/508236.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-08",
-      "score": 8
-    },
-    {
-      "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-08",
-      "score": 7,
-      "titleCn": "埃及英语和尼日利亚英语加入 Open ASR 排行榜"
-    },
-    {
-      "title": "Transformers Model Integration Contracts",
-      "url": "https://huggingface.co/blog/transformers-mic",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-08",
-      "score": 7,
-      "titleCn": "Transformers 模型集成契约"
-    },
-    {
-      "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-08",
-      "score": 7,
-      "titleCn": "黄仁勋致英伟达备忘录全文"
-    },
-    {
-      "title": "Aspect-wise Pairwise Tournaments for Test-Time Selection",
-      "url": "https://arxiv.org/abs/2611.08640",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-08",
-      "score": 7,
-      "titleCn": "用于测试时选择的分方面两两竞赛"
-    },
-    {
-      "title": "资本正在撤离“世界模型”",
-      "url": "https://www.qbitai.com/2026/11/508466.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-08",
-      "score": 7
-    },
-    {
-      "title": "AGENTS.MD，危险危险危险！！！",
-      "url": "https://www.qbitai.com/2026/11/508244.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-08",
-      "score": 7
-    },
-    {
-      "title": "Australian universities are creating AI-native graduates",
-      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-08",
-      "score": 6,
-      "titleCn": "澳大利亚大学正在培养 AI 原生毕业生"
     }
   ]
 }
