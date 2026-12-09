@@ -1,0 +1,26 @@
+{
+  "titleCn": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
+  "overview": "文章介绍 SPECTER3 面向科学文献与专利检索的文本嵌入能力，重点是将论文、技术描述和专利文本转换为可计算的语义向量，以支持更精准的相关性排序与检索。核心看点在于帮助研究者、专利分析人员及信息检索系统发现跨领域、语义相近的成果。",
+  "sections": [
+    {
+      "heading": "语义向量构建",
+      "summary": "文章聚焦如何利用嵌入模型表示科学与专利文本的语义信息，使检索从关键词匹配走向内容相关性，为后续排序与召回提供基础。"
+    },
+    {
+      "heading": "科学文献检索",
+      "summary": "面向论文和科研资料，模型可帮助识别主题相近的研究，帮助用户在庞大文献集合中定位更相关的成果与引用线索。"
+    },
+    {
+      "heading": "专利检索应用",
+      "summary": "在专利场景中，嵌入表示有望串联技术描述、功能与创新点，提升跨表述检索和候选专利排序的可用性。"
+    }
+  ],
+  "id": "specter3",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-08",
+  "hasFullText": false,
+  "generatedAt": "2026-12-09T19:03:42.231802+08:00"
+}
