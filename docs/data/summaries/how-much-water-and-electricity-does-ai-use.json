@@ -1,0 +1,26 @@
+{
+  "titleCn": "AI消耗多少水和电？",
+  "overview": "OpenAI探讨人工智能系统的水资源与电力消耗，梳理模型训练、推理及数据中心运营所需的能源与冷却资源，并分析使用规模增长带来的环境压力。文章的看点在于把AI的资源足迹置于更现实的技术与政策讨论中，强调提升效率、优化设施和披露实际影响的重要性。",
+  "sections": [
+    {
+      "heading": "AI的能源需求",
+      "summary": "文章关注模型训练与日常推理背后的电力消耗，涵盖服务器运行、数据中心供电及基础设施扩张等问题。"
+    },
+    {
+      "heading": "冷却与用水",
+      "summary": "除直接耗电外，AI系统还依赖设备冷却。文章可能讨论不同散热方式和数据中心运营对水资源使用的影响。"
+    },
+    {
+      "heading": "效率与环境影响",
+      "summary": "文章强调提高算力和能源利用效率、优化冷却方案，并透明披露AI资源消耗，是减少环境负担的关键。"
+    }
+  ],
+  "id": "how-much-water-and-electricity-does-ai-use",
+  "title": "How much water and electricity does AI use?",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-09",
+  "hasFullText": false,
+  "generatedAt": "2026-12-10T22:17:27.178122+08:00"
+}
