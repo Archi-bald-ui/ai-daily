@@ -1,0 +1,26 @@
+{
+  "titleCn": "OpenAI与月之暗面合作推出更早干预机制，助力预防暴力相关伤害",
+  "overview": "OpenAI宣布与月之暗面（Moonshot）合作，将在产品安全体系中引入更早的干预机制，以便在暴力相关风险进一步扩大前及时识别并采取行动。文章的看点在于，两家公司将安全防护从事后处置前移至风险演变早期，强调主动预防与减少潜在伤害。",
+  "sections": [
+    {
+      "heading": "合作方向",
+      "summary": "OpenAI与月之暗面将围绕暴力相关风险的早期识别与干预展开合作，探索把安全措施嵌入产品使用流程。"
+    },
+    {
+      "heading": "核心变化",
+      "summary": "重点不是仅在伤害发生后响应，而是在风险显现和升级阶段尽早采取干预，从而降低严重后果发生的可能性。"
+    },
+    {
+      "heading": "安全意义",
+      "summary": "这项合作体现生成式AI平台对预防型安全治理的重视，也可能为同类模型的风险控制与责任协作提供参考。"
+    }
+  ],
+  "id": "violence-interventions-in-chatgpt",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-09",
+  "hasFullText": false,
+  "generatedAt": "2026-12-10T22:17:43.494247+08:00"
+}
