@@ -1,0 +1,26 @@
+{
+  "titleCn": "QVAC TranscribePsy2：从手机到 GPU 的更准确多语言语音识别",
+  "overview": "文章介绍 QVAC TranscribePsy2 多语言语音识别模型，重点展示其在准确率、跨语言能力和部署灵活性方面的提升。内容覆盖从手机端到 GPU 环境的应用路径，探讨如何在资源受限设备与高性能计算平台之间选择合适的推理方案，为多语言语音转写提供实用参考。",
+  "sections": [
+    {
+      "heading": "多语言识别能力",
+      "summary": "TranscribePsy2 面向多语言语音转写场景，强调相较传统方案具备更好的识别准确性与语言适应性，可用于跨语言音频处理。"
+    },
+    {
+      "heading": "从手机到 GPU",
+      "summary": "文章关注模型在不同硬件环境中的部署，使开发者能够根据设备性能和实际需求，在手机端与 GPU 之间灵活选择推理方式。"
+    },
+    {
+      "heading": "准确率与效率平衡",
+      "summary": "除识别精度外，内容还涉及计算资源消耗与使用效率的权衡，为需要兼顾效果、速度和部署成本的语音应用提供参考。"
+    }
+  ],
+  "id": "transcribepsy2",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-09",
+  "hasFullText": false,
+  "generatedAt": "2026-12-10T22:17:35.290331+08:00"
+}
