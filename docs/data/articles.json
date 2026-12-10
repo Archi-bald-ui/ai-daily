@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-09T19:02:53.441076+08:00",
+  "lastUpdated": "2026-12-10T22:16:51.489051+08:00",
   "articles": [
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-09",
+      "score": 8,
+      "titleCn": "AI 消耗多少水和电？"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-09",
+      "score": 8,
+      "titleCn": "QVAC TranscribePsy2：更准确的多语言语音识别，从手机到 GPU"
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-09",
+      "score": 8,
+      "titleCn": "Google 推出面向职场工作的 Gemini AI 智能体"
+    },
+    {
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-09",
+      "score": 8,
+      "titleCn": "霍利参议员提出数据中心暂停建设法案，共和党人首次提出"
+    },
+    {
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "url": "https://www.qbitai.com/2026/12/516163.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-09",
+      "score": 8
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-09",
+      "score": 7,
+      "titleCn": "OpenAI 与 Moonshot 合作推出更早干预机制，防止暴力相关伤害"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-09",
+      "score": 7,
+      "titleCn": "OpenAI 称 ChatGPT 新增针对涉及“对他人的暴力风险”对话的干预措施"
+    },
+    {
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-09",
+      "score": 7,
+      "titleCn": "SDGYM：合成数据生成生成式关系模型的基准评测"
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-09",
+      "score": 7,
+      "titleCn": "Myla：最大化资源受限 MoE 推理在轻量硬件上的产出"
+    },
+    {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-09",
+      "score": 7,
+      "titleCn": "ELIAS：通过边云协同中的自适应推测解码实现高效 LLM 推理"
+    },
+    {
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-09",
+      "score": 7
+    },
+    {
+      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+      "url": "https://www.qbitai.com/2026/12/516185.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-09",
+      "score": 6
+    },
     {
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -2597,111 +2702,6 @@
       "category": "中文资讯",
       "date": "2026-11-10",
       "score": 7
-    },
-    {
-      "title": "Anthropic launches new Claude Fable and Mythos 5.2 models",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-09",
-      "score": 9,
-      "titleCn": "Anthropic 发布全新 Claude Fable 和 Mythos 5.2 模型"
-    },
-    {
-      "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-      "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-09",
-      "score": 8,
-      "titleCn": "amid RSI 担忧，Anthropic 发布新版 Mythos 和 Fable 模型"
-    },
-    {
-      "title": "Decision Context: Persistent Behavioral Learning for AI Agents",
-      "url": "https://arxiv.org/abs/2611.08644",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-09",
-      "score": 8,
-      "titleCn": "决策上下文：AI 智能体的持久行为学习"
-    },
-    {
-      "title": "IWIBench: Evaluating Gradient-Free Model Driven Intra-weight Injection",
-      "url": "https://arxiv.org/abs/2611.08647",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-09",
-      "score": 8,
-      "titleCn": "IWIBench：无梯度模型驱动的权重内注入评测"
-    },
-    {
-      "title": "ChainFlow: Few-Step Latent Flow Matching for Speculative Decoding",
-      "url": "https://arxiv.org/abs/2611.08669",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-09",
-      "score": 8,
-      "titleCn": "ChainFlow：用于推测解码的少步潜在流匹配"
-    },
-    {
-      "title": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
-      "url": "https://www.qbitai.com/2026/11/507843.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-09",
-      "score": 8
-    },
-    {
-      "title": "千问办公2.0发布，首个支持多人与Agent协作的Team Agent来了",
-      "url": "https://www.qbitai.com/2026/11/508694.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-09",
-      "score": 8
-    },
-    {
-      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-      "url": "https://openai.com/index/control-room",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-09",
-      "score": 7,
-      "titleCn": "Control Room：集中跟踪并停止研究基础设施中各类模型工作负载的系统"
-    },
-    {
-      "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-      "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-09",
-      "score": 7,
-      "titleCn": "您的专家有了伙伴，HOPE 助您保持协作"
-    },
-    {
-      "title": "Apple’s $50 Intelligence Usage Packs extend access to some AI features",
-      "url": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-09",
-      "score": 7,
-      "titleCn": "Apple 推出 50 美元智能用量套餐，延长部分 AI 功能的使用期限"
-    },
-    {
-      "title": "AI接管一家8万Star开源公司，写代码、派任务、查Bug全包了",
-      "url": "https://www.qbitai.com/2026/11/508607.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-09",
-      "score": 7
-    },
-    {
-      "title": "ChatGPT Enterprise now available in AWS Marketplace",
-      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-09",
-      "score": 6,
-      "titleCn": "ChatGPT Enterprise 现已上线 AWS Marketplace"
     }
   ]
 }
