@@ -1,0 +1,26 @@
+{
+  "titleCn": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+  "overview": "文章聚焦欧盟人工智能办公室有害操纵评估的开放与标准化报告，介绍如何以统一、结构化的方式公开评估目标、测试设置、结果与局限。其看点在于提升不同模型与评估实践之间的可比性和透明度，为研究者、开发者及监管者提供可复用的交流基础。",
+  "sections": [
+    {
+      "heading": "统一报告框架",
+      "summary": "以标准化结构呈现有害操纵评估的目标、方法、结果和限制，减少不同团队在报告口径与信息颗粒度上的差异。"
+    },
+    {
+      "heading": "开放评估信息",
+      "summary": "推动相关评估资料和过程信息公开，使外部研究者与开发者能够理解测试背景，并更方便地复核、比较或复现实验。"
+    },
+    {
+      "heading": "强化透明度与可比性",
+      "summary": "通过共享规范让模型安全评估更容易横向比较，也为监管机构、研究社区和模型提供方建立共同的技术沟通基础。"
+    }
+  ],
+  "id": "evaleval-eu-ai-office",
+  "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-10",
+  "hasFullText": false,
+  "generatedAt": "2026-12-11T22:54:34.008677+08:00"
+}
