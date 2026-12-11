@@ -1,0 +1,26 @@
+{
+  "titleCn": "用人工智能重建分子结构",
+  "overview": "文章聚焦如何利用人工智能重建分子结构，探讨模型从实验数据中学习原子排列与空间关系，并生成可供研究使用的三维结构。其看点在于提升结构推断的效率与准确性，为药物开发、材料科学等需要精确分子图景的领域提供新工具。",
+  "sections": [
+    {
+      "heading": "从数据到结构",
+      "summary": "文章讨论人工智能如何从实验数据中提取原子组成、连接关系与几何特征，再据此推断并生成完整的三维分子结构。"
+    },
+    {
+      "heading": "提升重建效率",
+      "summary": "重点在于借助模型的规模化学习与快速推断，缩短传统解析流程耗时，同时增强对复杂、未知或噪声数据的处理能力。"
+    },
+    {
+      "heading": "跨领域价值",
+      "summary": "更准确的分子结构可帮助研究者理解物质性质与行为，并为药物候选设计、化学反应研究和新型材料开发提供基础信息。"
+    }
+  ],
+  "id": "reconstructing-molecular-structures-with-ai",
+  "title": "Reconstructing molecular structures with AI",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-10",
+  "hasFullText": false,
+  "generatedAt": "2026-12-11T22:54:18.951483+08:00"
+}
