@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-10T22:16:51.489051+08:00",
+  "lastUpdated": "2026-12-11T22:53:50.274124+08:00",
   "articles": [
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-10",
+      "score": 8,
+      "titleCn": "用 AI 重建分子结构"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-10",
+      "score": 8,
+      "titleCn": "使用 Google Cloud TPU 训练下一代 Olmo"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-10",
+      "score": 8,
+      "titleCn": "欧盟 AI 办公室有害操纵评估的开放标准化报告"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-10",
+      "score": 8,
+      "titleCn": "Qwen-SVG：通过纯代码表征实现统一的视觉—语言—音频生成"
+    },
+    {
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-10",
+      "score": 8
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-10",
+      "score": 7,
+      "titleCn": "伊丽莎白·沃伦正磨刀霍霍，准备向 AI 行业开刀"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-10",
+      "score": 7,
+      "titleCn": "黄仁勋称，英伟达将“保留所有权”的 AI 云系统用于打击芯片走私"
+    },
+    {
+      "title": "Cryptography for normies",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-10",
+      "score": 7,
+      "titleCn": "普通人也能看懂的密码学"
+    },
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-10",
+      "score": 7,
+      "titleCn": "评估结果是否只是设计选择造成的假象？——生成式 AI 简历筛选审计研究带来的启示"
+    },
+    {
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "url": "https://arxiv.org/abs/2612.15697",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-10",
+      "score": 7,
+      "titleCn": "通过可编程潜在上下文实现架构级框架/模型协同设计"
+    },
+    {
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "url": "https://www.qbitai.com/2026/12/516244.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-10",
+      "score": 7
+    },
+    {
+      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+      "url": "https://www.qbitai.com/2026/12/516312.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-10",
+      "score": 6
+    },
     {
       "title": "How much water and electricity does AI use?",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
@@ -2597,111 +2702,6 @@
       "category": "中文资讯",
       "date": "2026-11-11",
       "score": 6
-    },
-    {
-      "title": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-10",
-      "score": 9,
-      "titleCn": "Google 发布 Gemini 4 Carbon，新增智能体“蜂群”功能"
-    },
-    {
-      "title": "Anthropic targets $1.4 trillion IPO",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030703/anthropic-ipo-1-4-trillion",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-10",
-      "score": 9,
-      "titleCn": "Anthropic 目标 IPO 估值达 1.4 万亿美元"
-    },
-    {
-      "title": "Introducing Businesses in ChatGPT",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-10",
-      "score": 8,
-      "titleCn": "ChatGPT 商业版来了"
-    },
-    {
-      "title": "Gemini Intelligence: New features, on more devices",
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-10",
-      "score": 8,
-      "titleCn": "Gemini Intelligence：全新功能，覆盖更多设备"
-    },
-    {
-      "title": "Google Cloud launches Gemini for healthcare.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-10",
-      "score": 8,
-      "titleCn": "Google Cloud 推出医疗健康版 Gemini"
-    },
-    {
-      "title": "ChatGPT is getting verified AI ‘Business Agents’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-10",
-      "score": 8,
-      "titleCn": "ChatGPT 将推出经过验证的 AI“商业智能体”"
-    },
-    {
-      "title": "从“一脑多机”到“一脑多手”，蚂蚁灵波开源LingBot-Touch触觉基础模型",
-      "url": "https://www.qbitai.com/2026/11/508996.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-10",
-      "score": 8
-    },
-    {
-      "title": "Token卷到触觉了！机器人终于有了通用手感",
-      "url": "https://www.qbitai.com/2026/11/508919.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-10",
-      "score": 8
-    },
-    {
-      "title": "Auditable Human-Agent Teams for Autonomous X-ray Experimentation",
-      "url": "https://arxiv.org/abs/2611.12933",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-10",
-      "score": 7,
-      "titleCn": "可审计的人机智能体协作团队开展自主 X 射线实验"
-    },
-    {
-      "title": "EarthRecord: From Pixels to Land Change with Multimodal Agents over Four Decades of Satellite Imagery",
-      "url": "https://arxiv.org/abs/2611.12934",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-10",
-      "score": 7,
-      "titleCn": "EarthRecord：多模态智能体利用四十年卫星影像实现从像素到土地变化的监测"
-    },
-    {
-      "title": "Train on prefill, monitor at decode: Using sparse autoencoders for topic monitoring",
-      "url": "https://arxiv.org/abs/2611.12935",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-10",
-      "score": 7,
-      "titleCn": "预填充阶段训练，解码阶段监控：利用稀疏自编码器进行主题监测"
-    },
-    {
-      "title": "Agent自演进驶入“双轨时代”！openJiuwen首发TTSE经验学习框架",
-      "url": "https://www.qbitai.com/2026/11/508998.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-10",
-      "score": 7
     }
   ]
 }
