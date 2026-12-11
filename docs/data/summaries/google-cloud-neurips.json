@@ -1,0 +1,26 @@
+{
+  "titleCn": "使用 Google Cloud TPU 训练下一代 Olmo",
+  "overview": "文章介绍 Hugging Face 如何利用 Google Cloud TPU 训练下一代 Olmo 模型，重点涵盖算力基础设施、训练流程与规模化协作。看点在于将云端 TPU 与开放模型研发结合，探索提升训练效率、扩展模型能力并推动开源 AI 生态发展的路径。",
+  "sections": [
+    {
+      "heading": "云端算力支撑",
+      "summary": "讨论 Google Cloud TPU 在模型训练中的基础设施作用，以及云端算力对大规模训练任务的支持。"
+    },
+    {
+      "heading": "下一代模型训练",
+      "summary": "梳理下一代 Olmo 的训练思路，关注模型能力扩展、训练流程优化与规模化实践。"
+    },
+    {
+      "heading": "开放生态与效率",
+      "summary": "强调 Hugging Face 与 TPU 平台协同推进开放模型研发，并为开源 AI 生态带来新的训练路径。"
+    }
+  ],
+  "id": "google-cloud-neurips",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-10",
+  "hasFullText": false,
+  "generatedAt": "2026-12-11T22:54:27.524515+08:00"
+}
