@@ -1,0 +1,26 @@
+{
+  "titleCn": "SynthID Detector 最新更新",
+  "overview": "根据标题，本文介绍 Google AI 对 SynthID Detector 的最新更新，重点面向 AI 生成内容的识别与溯源。整体看点在于持续完善检测工具，帮助用户更有效地识别带有 SynthID 标识的内容；由于未提供正文，具体功能变化尚不明确。",
+  "sections": [
+    {
+      "heading": "检测工具更新",
+      "summary": "此次更新围绕 SynthID Detector 展开，旨在强化 AI 生成内容的检测与识别能力，并提升相关标识验证流程的可用性。"
+    },
+    {
+      "heading": "具体改进待明确",
+      "summary": "文章可能涉及检测体验、适用范围或准确性方面的改进，但原文未披露细节，具体变化需以正式发布说明为准。"
+    },
+    {
+      "heading": "内容可信与溯源",
+      "summary": "SynthID 工具链可帮助平台、研究人员和普通用户识别及追溯 AI 生成内容，是提升数字内容透明度与可信度的重要基础。"
+    }
+  ],
+  "id": "new-updates-to-synthid-detector",
+  "title": "New updates to SynthID Detector",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-11",
+  "hasFullText": false,
+  "generatedAt": "2026-12-12T22:40:49.086989+08:00"
+}
