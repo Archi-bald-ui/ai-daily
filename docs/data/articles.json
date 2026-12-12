@@ -1,6 +1,102 @@
 {
-  "lastUpdated": "2026-12-11T22:53:50.274124+08:00",
+  "lastUpdated": "2026-12-12T22:40:03.672358+08:00",
   "articles": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-11",
+      "score": 10,
+      "titleCn": "GPT-6.3 Astra 正式发布"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-11",
+      "score": 9,
+      "titleCn": "OpenAI：GPT-6.3 Astra 现可原生理解视频和音频"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-11",
+      "score": 8,
+      "titleCn": "Mozilla 如何利用 GPT-6 Cyber 找出 146 个 Firefox 漏洞"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-11",
+      "score": 8,
+      "titleCn": "SynthID Detector 迎来新更新"
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-11",
+      "score": 8,
+      "titleCn": "黄仁勋如何阻止英伟达芯片外流"
+    },
+    {
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-11",
+      "score": 8
+    },
+    {
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-11",
+      "score": 8
+    },
+    {
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-11",
+      "score": 8
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-11",
+      "score": 7,
+      "titleCn": "Google 的 SynthID Detector 开始检测 C2PA 元数据"
+    },
+    {
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-11",
+      "score": 6,
+      "titleCn": "ChEBI2Logic：将自然语言转换为逻辑以进行化合物分类"
+    },
+    {
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "url": "https://arxiv.org/abs/2612.15841",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-11",
+      "score": 6,
+      "titleCn": "VeriTune：以合成数据驱动的偏好对齐提升基于大语言模型的 RTL 代码生成"
+    },
     {
       "title": "Reconstructing molecular structures with AI",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -2624,84 +2720,6 @@
       "date": "2026-11-12",
       "score": 6,
       "titleCn": "我们将让 Adobe 创意与生产力工具更贴近你的日常 Google 应用"
-    },
-    {
-      "title": "Nvidia is reportedly preparing to fire Jensen Huang",
-      "url": "https://www.theverge.com/tech/1031652/jensen-huang-rumor",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-11",
-      "score": 10,
-      "titleCn": "据报道，Nvidia 正准备解雇黄仁勋"
-    },
-    {
-      "title": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-11",
-      "score": 9,
-      "titleCn": "据报道董事会准备罢免 CEO 黄仁勋，Nvidia 股价下跌"
-    },
-    {
-      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-11",
-      "score": 8,
-      "titleCn": "Gemini 决策 API：快速、校准的多模态决策"
-    },
-    {
-      "title": "Google’s AlphaGenome 2 zooms in on the cellular roots of disease",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1031524/google-deepmind-alphagenome-2-genetic-ai-model",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-11",
-      "score": 8,
-      "titleCn": "Google AlphaGenome 2 深入探索疾病的细胞根源"
-    },
-    {
-      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "url": "https://openai.com/index/jiostar-vijay-seshadri",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-11",
-      "score": 7,
-      "titleCn": "JioStar 首席架构师谈面向 5 亿用户的 AI 探索"
-    },
-    {
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-11",
-      "score": 7,
-      "titleCn": "前沿工作：AI 对自由职业工作的影响"
-    },
-    {
-      "title": "英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天",
-      "url": "https://www.qbitai.com/2026/11/509032.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-11",
-      "score": 7
-    },
-    {
-      "title": "双11直播间爆改AI秀场，罗永浩上手TRAE，秒变AI Coding的大众嘴替",
-      "url": "https://www.qbitai.com/2026/11/509146.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-11",
-      "score": 6
-    },
-    {
-      "title": "从“卖Token”到“卖结果” | 科技有「联想」沙龙激辩Token经济三大议题",
-      "url": "https://www.qbitai.com/2026/11/509088.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-11",
-      "score": 6
     }
   ]
 }
