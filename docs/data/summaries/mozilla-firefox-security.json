@@ -1,0 +1,26 @@
+{
+  "titleCn": "Mozilla 如何利用 GPT-6 Cyber 发现 146 个 Firefox 缺陷",
+  "overview": "Mozilla 借助 OpenAI 的 GPT-6 Cyber 开展 Firefox 安全测试，并发现 146 个缺陷。文章值得关注之处，在于展示生成式 AI 参与大型开源软件缺陷排查的可能性，同时触及自动化安全分析的实际价值、验证流程及工程落地意义。",
+  "sections": [
+    {
+      "heading": "AI 参与安全测试",
+      "summary": "文章介绍 Mozilla 将 GPT-6 Cyber 引入 Firefox 的安全检查流程，探索由 AI 协助定位软件缺陷的方式，以及模型在开源项目质量保障中的作用。"
+    },
+    {
+      "heading": "发现 146 个缺陷",
+      "summary": "标题显示，这次借助 GPT-6 Cyber 共发现 146 个 Firefox 缺陷。该案例凸显了 AI 安全工具在浏览器缺陷查找与代码质量提升方面的辅助价值。"
+    },
+    {
+      "heading": "开源安全的新路径",
+      "summary": "案例也引出开放讨论：AI 能否帮助大型开源项目持续发现更多问题，以及在应用中如何兼顾结果验证、责任边界与工程落地。"
+    }
+  ],
+  "id": "mozilla-firefox-security",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-11",
+  "hasFullText": false,
+  "generatedAt": "2026-12-12T22:40:42.676456+08:00"
+}
