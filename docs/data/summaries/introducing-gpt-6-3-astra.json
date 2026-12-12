@@ -1,0 +1,26 @@
+{
+  "titleCn": "GPT‑6.3 Astra 正式发布",
+  "overview": "OpenAI 推出 GPT‑6.3 Astra，介绍这一新一代模型版本。Astra 或代表该版本的核心代号，重点可能涵盖能力升级、推理表现与应用体验优化。本文适合关注 OpenAI 模型迭代及新一代 AI 工具的读者，具体功能与评测结果仍需以后续官方信息为准。",
+  "sections": [
+    {
+      "heading": "模型新版本",
+      "summary": "文章宣布 GPT‑6.3 Astra 的到来，表明 OpenAI 正持续推进 GPT 系列迭代；Astra 很可能是新模型或版本代号。"
+    },
+    {
+      "heading": "核心看点",
+      "summary": "从标题判断，主要看点是 Astra 所代表的新一代能力升级，可能涉及推理、代码生成、智能体协作或实际使用体验。"
+    },
+    {
+      "heading": "信息边界",
+      "summary": "当前未提供正文，因此无法确认 Astra 的具体参数、基准成绩、定价、开放范围及上线时间，这些仍需等待官方披露。"
+    }
+  ],
+  "id": "introducing-gpt-6-3-astra",
+  "title": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-11",
+  "hasFullText": false,
+  "generatedAt": "2026-12-12T22:40:33.271783+08:00"
+}
