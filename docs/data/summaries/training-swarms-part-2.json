@@ -1,0 +1,26 @@
+{
+  "titleCn": "群体、单体、留言板与制品库：何时让智能体群体交流更有益？",
+  "overview": "文章探讨多智能体系统中的协作通信，比较“群体”与单体式工作流，并讨论留言板、共享制品库等机制如何促进信息与产出物交换。核心看点是判断何时值得让多个智能体沟通，权衡协同收益与额外协调成本。",
+  "sections": [
+    {
+      "heading": "从单体到群体",
+      "summary": "比较独立完成任务的单体模式与多智能体协作，分析分工并行、交叉验证和角色互补等潜在收益，以及由此带来的协调开销。"
+    },
+    {
+      "heading": "让交流成为协作机制",
+      "summary": "讨论智能体之间通信的必要性，指出有效交流可促进任务分解与信息共享，但沟通本身也可能增加延迟、噪声和决策负担。"
+    },
+    {
+      "heading": "共享产出与基础设施",
+      "summary": "介绍留言板与制品库式的共享思路，让智能体通过公共空间交换消息、文档和产物，并审视这种异步协作方式适合哪些场景。"
+    }
+  ],
+  "id": "training-swarms-part-2",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-12",
+  "hasFullText": false,
+  "generatedAt": "2026-12-13T21:11:34.541914+08:00"
+}
