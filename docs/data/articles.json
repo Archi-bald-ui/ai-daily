@@ -1,6 +1,76 @@
 {
-  "lastUpdated": "2026-12-12T22:40:03.672358+08:00",
+  "lastUpdated": "2026-12-13T21:11:12.033843+08:00",
   "articles": [
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-12",
+      "score": 7,
+      "titleCn": "群体、单体、留言板与制品库：何时让群体交流更有利？"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-12",
+      "score": 7,
+      "titleCn": "Nemotron 模型背后的开放数据"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-12",
+      "score": 7,
+      "titleCn": "Phonon TTS 现支持 15 种语言"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-12",
+      "score": 7,
+      "titleCn": "研究人员借助电子游戏挫败 AI 网络攻击"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-12",
+      "score": 7,
+      "titleCn": "前 OpenAI 和 Anthropic 安全人员呼吁立法者约束前雇主"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-12",
+      "score": 7,
+      "titleCn": "OpenAI 据报营收大幅放缓"
+    },
+    {
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-12",
+      "score": 7
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-12",
+      "score": 7
+    },
     {
       "title": "Introducing GPT‑6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -2642,84 +2712,6 @@
       "category": "中文资讯",
       "date": "2026-11-13",
       "score": 7
-    },
-    {
-      "title": "Google’s new Gemini model is better at understanding complicated questions",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-12",
-      "score": 9,
-      "titleCn": "Google 新款 Gemini 模型更擅理解复杂问题"
-    },
-    {
-      "title": "Read Nvidia’s internal emails about the ‘extraordinarily difficult period’ amid CEO shakeup",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032028/read-nvidias-internal-emails-jensen-huang",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-12",
-      "score": 9,
-      "titleCn": "一睹 CEO 变动期间 Nvidia 内部关于“极其艰难时期”的邮件"
-    },
-    {
-      "title": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
-      "url": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-12",
-      "score": 9,
-      "titleCn": "黄仁勋离任引发 Nvidia 是否仍支持开源的疑问"
-    },
-    {
-      "title": "多模态“源神”！MiniMax开源SOTA生图模型，原生4K，一张两毛",
-      "url": "https://www.qbitai.com/2026/11/509440.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-12",
-      "score": 9
-    },
-    {
-      "title": "Anthropic启动IPO路演，估值已缩水6000亿美元",
-      "url": "https://www.qbitai.com/2026/11/509381.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-12",
-      "score": 8
-    },
-    {
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-12",
-      "score": 7,
-      "titleCn": "LLMON：LLM 原生标记语言，现已用于 Granite 4.1 3B 和 8B"
-    },
-    {
-      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-      "url": "https://huggingface.co/blog/qvac/botpsy",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-12",
-      "score": 7,
-      "titleCn": "BotPsy：采用十亿参数以下智能体语言模型的端侧个人助手"
-    },
-    {
-      "title": "Anthropic玻璃翼计划被质疑！近4万个候补漏洞，只修了217条",
-      "url": "https://www.qbitai.com/2026/11/509291.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-12",
-      "score": 7
-    },
-    {
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-12",
-      "score": 6,
-      "titleCn": "我们将让 Adobe 创意与生产力工具更贴近你的日常 Google 应用"
     }
   ]
 }
