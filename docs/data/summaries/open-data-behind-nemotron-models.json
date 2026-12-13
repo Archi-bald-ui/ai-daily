@@ -1,0 +1,26 @@
+{
+  "titleCn": "Nemotron 模型背后的开放数据",
+  "overview": "Hugging Face 介绍 Nemotron 模型背后的开放数据，梳理相关数据集的内容组织、来源与使用方式，并讨论这些数据如何支撑模型训练和评估。对关注开放数据、模型透明度与复现研究的读者而言，这是一份了解 Nemotron 数据基础的入口。",
+  "sections": [
+    {
+      "heading": "开放数据概览",
+      "summary": "文章聚焦 Nemotron 模型所依赖的开放数据，介绍相关数据集的布局及主要用途，帮助读者快速理解模型能力的数据来源与研究背景。"
+    },
+    {
+      "heading": "数据的模型价值",
+      "summary": "从训练语料到评测资源，相关数据覆盖模型开发和验证环节，其组织与发布方式体现了开放共享对研究复现、效果分析和后续改进的重要价值。"
+    },
+    {
+      "heading": "研究与使用边界",
+      "summary": "开放数据为模型研究提供了更多可能性，但实际使用时仍需关注数据质量、来源、许可与适用范围，确保后续开发和评测合规。"
+    }
+  ],
+  "id": "open-data-behind-nemotron-models",
+  "title": "The Open Data Behind Nemotron Models",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-12",
+  "hasFullText": false,
+  "generatedAt": "2026-12-13T21:11:43.315776+08:00"
+}
