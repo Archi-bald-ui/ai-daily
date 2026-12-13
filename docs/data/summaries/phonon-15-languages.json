@@ -1,0 +1,22 @@
+{
+  "titleCn": "Phonon TTS 现已支持 15 种语言",
+  "overview": "文章介绍了 Phonon TTS 的多语言语音合成能力，目前可支持 15 种语言。其看点在于扩展了文本转语音工具的语言覆盖范围，为跨语言内容生成、本地化应用及多样化语音场景提供了更多选择。",
+  "sections": [
+    {
+      "heading": "应用价值",
+      "summary": "语言覆盖面的提升，有助于开发者将语音合成用于多语言界面、内容本地化及面向不同语言用户的语音交互场景。"
+    },
+    {
+      "heading": "发展重点",
+      "summary": "此次更新展示了 Phonon TTS 在多语言支持方面的进展，具体效果仍可结合各语言场景下的实际体验进行评估。"
+    }
+  ],
+  "id": "phonon-15-languages",
+  "title": "Phonon TTS now speaks 15 languages",
+  "url": "https://huggingface.co/blog/phonon-15-languages",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-12",
+  "hasFullText": false,
+  "generatedAt": "2026-12-13T21:11:50.273716+08:00"
+}
