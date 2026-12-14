@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-13T21:11:12.033843+08:00",
+  "lastUpdated": "2026-12-14T21:51:54.247831+08:00",
   "articles": [
+    {
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-13",
+      "score": 10
+    },
+    {
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-13",
+      "score": 10
+    },
+    {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-13",
+      "score": 8,
+      "titleCn": "自主形式化中的语义忠实性审计：Anthropic 使用 Lean 机械化证明费马大定理的证据"
+    },
+    {
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-13",
+      "score": 8
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-13",
+      "score": 7,
+      "titleCn": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-13",
+      "score": 7,
+      "titleCn": "OpenAI 最新公布的用水和用电数据未反映全貌"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-13",
+      "score": 7,
+      "titleCn": "研究人员发现，《俄罗斯方块》等电子游戏可妨碍 AI 发动网络攻击"
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica",
+      "category": "新闻资讯",
+      "date": "2026-12-13",
+      "score": 7,
+      "titleCn": "微软总裁称，AI 模型正使用人类无法理解的“语言”交流"
+    },
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-13",
+      "score": 7,
+      "titleCn": "LLM 作为自动化交易策略生成器"
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-13",
+      "score": 7,
+      "titleCn": "工程标准检索增强生成中答案正确性与证据来源的厘清"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-13",
+      "score": 6,
+      "titleCn": "马自达与 OpenAI 借助 Astra 重构汽车设计理念"
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-13",
+      "score": 6,
+      "titleCn": "Playground 正在扩展至全球更多国家和语言"
+    },
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
@@ -2634,84 +2739,6 @@
       "category": "中文资讯",
       "date": "2026-11-14",
       "score": 6
-    },
-    {
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-13",
-      "score": 9,
-      "titleCn": "Google 搜索迎来重大升级，接入 Gemini 4 Hydrogen"
-    },
-    {
-      "title": "What’s really at stake in the Jensen Huang saga",
-      "url": "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-13",
-      "score": 9,
-      "titleCn": "黄仁勋这场风波究竟牵动什么"
-    },
-    {
-      "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-      "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-13",
-      "score": 9,
-      "titleCn": "黄仁勋离职给 AI 融资带来巨大冲击，风投机构和创业者如是说"
-    },
-    {
-      "title": "黄仁勋辞职，英伟达33年首换帅，市值蒸发超3万亿",
-      "url": "https://www.qbitai.com/2026/11/509995.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-13",
-      "score": 9
-    },
-    {
-      "title": "Introducing ChatGPT Wallet",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-13",
-      "score": 8,
-      "titleCn": "ChatGPT Wallet 正式推出"
-    },
-    {
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-13",
-      "score": 8,
-      "titleCn": "llama.cpp v1.0.0：为本地 AI 生态奠定更坚实的基础"
-    },
-    {
-      "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-13",
-      "score": 8,
-      "titleCn": "ChatGPT Wallet 让 OpenAI 的 Dots 智能体代你购物"
-    },
-    {
-      "title": "高难盲测超越GPT-6-Astra与Opus-5！无界前沿开源Fx-Bio-1031，把RSI带进生命科学",
-      "url": "https://www.qbitai.com/2026/11/509663.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-13",
-      "score": 8
-    },
-    {
-      "title": "中国AI突破复杂肺癌诊疗！中美医疗圈集体坐不住了",
-      "url": "https://www.qbitai.com/2026/11/509796.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-13",
-      "score": 7
     }
   ]
 }
