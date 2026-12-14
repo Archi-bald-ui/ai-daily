@@ -1,0 +1,26 @@
+{
+  "titleCn": "Playground 正在向全球更多国家和地区扩展，并支持更多语言",
+  "overview": "Google AI 宣布，旗下 Playground 将扩展至全球更多国家和地区，并提供更多语言选择。此举重点在于提升不同地区用户的可访问性与使用便利性，让开发者、创作者和普通用户能以更熟悉的方式体验相关 AI 功能；具体开放范围与语言清单仍需关注后续公告。",
+  "sections": [
+    {
+      "heading": "扩大全球覆盖",
+      "summary": "Playground 的服务范围将进一步扩大，让更多国家和地区的用户有机会进入其 AI 体验与实验平台，官方尚未披露具体名单和时间表。"
+    },
+    {
+      "heading": "增加语言支持",
+      "summary": "平台将增加可使用的语言，降低语言门槛，并改善非英语用户理解、配置和操作相关工具的便利性。"
+    },
+    {
+      "heading": "推进本地化",
+      "summary": "这一调整体现 Google AI 在国际化与本地化方面的持续推进，也便于不同市场用户获得更顺畅的上手体验。"
+    }
+  ],
+  "id": "playground-expansion",
+  "title": "Playground is expanding to more countries and languages around the world.",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-13",
+  "hasFullText": false,
+  "generatedAt": "2026-12-14T21:53:11.894389+08:00"
+}
