@@ -1,0 +1,26 @@
+{
+  "titleCn": "马自达与 OpenAI 借助 Astra 重塑汽车设计",
+  "overview": "文章介绍马自达与 OpenAI 围绕 Astra 探索汽车设计新路径，聚焦人工智能如何参与造型创意、设计协作与产品开发。看点在于把生成式 AI 从单纯工具延伸至设计流程，帮助车企更快探索方案、迭代细节，并推动设计与制造环节更紧密连接。",
+  "sections": [
+    {
+      "heading": "AI 介入设计流程",
+      "summary": "Astra 被用于辅助汽车造型与设计探索，让团队能够快速形成和比较创意方向，同时保留设计师的主导作用。"
+    },
+    {
+      "heading": "从概念到落地",
+      "summary": "合作视角不只停留在视觉效果，而是讨论 AI 如何衔接设计、验证与开发环节，缩短从创意到实体产品的迭代周期。"
+    },
+    {
+      "heading": "人机协同新方式",
+      "summary": "文章呈现车企与 AI 公司共同重构工作流的可能性，兼顾创意效率、方案多样性以及工程可实施性。"
+    }
+  ],
+  "id": "mazda-openai-automotive-design-astra",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-13",
+  "hasFullText": false,
+  "generatedAt": "2026-12-14T21:53:04.462176+08:00"
+}
