@@ -1,0 +1,26 @@
+{
+  "titleCn": "将 Amazon S3 数据以 PB 级规模流式复制到 Hugging Face Buckets",
+  "overview": "文章介绍如何将 Amazon S3 中的海量数据以流式方式复制到 Hugging Face Buckets，面向 PB 级数据集的传输场景。重点涵盖架构设计、可靠性机制、并发控制及存储与网络开销优化，帮助读者了解大规模 AI 数据搬运的工程实践。",
+  "sections": [
+    {
+      "heading": "流式传输架构",
+      "summary": "围绕从 Amazon S3 到 Hugging Face Buckets 的端到端数据流，梳理对象存储读取、传输与写入之间的协作方式，避免对本地磁盘和临时存储的依赖。"
+    },
+    {
+      "heading": "可靠性与容错",
+      "summary": "关注大规模数据传输中的任务监控、失败重试和状态恢复机制，确保长时间运行的复制流程能够应对网络波动、接口错误及中断等异常情况。"
+    },
+    {
+      "heading": "性能与成本优化",
+      "summary": "从并发度、吞吐量及资源利用率等角度分析优化方向，在满足 PB 级数据搬运需求的同时，控制计算、存储和网络资源消耗。"
+    }
+  ],
+  "id": "hf-s3ream",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-13",
+  "hasFullText": false,
+  "generatedAt": "2026-12-14T21:52:34.518249+08:00"
+}
