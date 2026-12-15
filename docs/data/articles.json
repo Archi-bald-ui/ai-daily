@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-14T21:51:54.247831+08:00",
+  "lastUpdated": "2026-12-16T03:25:23.804699+08:00",
   "articles": [
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "动态怪异机器编程"
+    },
+    {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "认识 Skydive"
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "超级智能时代如何保留人类理解"
+    },
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "据报道，英伟达暂停向中国供应 AI 芯片"
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "英国 CMA 命令 WhatsApp 在封锁 Instinct 后允许其他 AI 代理接入"
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "Neuralwatt 称无需新建发电厂即可将推理容量翻倍，方法如下"
+    },
+    {
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "url": "https://arxiv.org/abs/2612.19047",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "相关性幻象：顶尖 LLM 对基准测试的依赖性崩塌"
+    },
+    {
+      "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+      "url": "https://arxiv.org/abs/2612.19281",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "SoK：LLM 越狱攻击评估存在缺陷（及修复方法）"
+    },
+    {
+      "title": "国产超节点，“旗舰”来了！",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-15",
+      "score": 8
+    },
+    {
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-15",
+      "score": 8
+    },
+    {
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-15",
+      "score": 8
+    },
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-15",
+      "score": 7,
+      "titleCn": "是文化还是数字？厘清 LLM 数学推理中的文化偏见与数值脆弱性"
+    },
     {
       "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
       "url": "https://www.qbitai.com/2026/12/516751.html",
@@ -2579,165 +2684,6 @@
       "source": "量子位",
       "category": "中文资讯",
       "date": "2026-11-16",
-      "score": 6
-    },
-    {
-      "title": "A step toward defining the Standard Model on a lattice",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-15",
-      "score": 9,
-      "titleCn": "在格点上定义标准模型迈出一步"
-    },
-    {
-      "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-15",
-      "score": 8,
-      "titleCn": "英伟达间谍丑闻后，美国国会拟收紧AI芯片出口规则"
-    },
-    {
-      "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-      "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-      "source": "Ars Technica",
-      "category": "新闻资讯",
-      "date": "2026-11-15",
-      "score": 8,
-      "titleCn": "Grok Build编程智能体泄露大量机密信息，部分涉及SpaceXSI"
-    },
-    {
-      "title": "Tracing Knowledge and Reasoning in LLM",
-      "url": "https://arxiv.org/abs/2611.17461",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-15",
-      "score": 8,
-      "titleCn": "追踪大语言模型中的知识与推理"
-    },
-    {
-      "title": "See Every Block Once: Variance-Reduced Post-Training for Masked Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2611.17754",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-15",
-      "score": 8,
-      "titleCn": "每个区块仅处理一次：掩码扩散语言模型的方差缩减后训练"
-    },
-    {
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "url": "https://openai.com/business/customer-stories/shield",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-15",
-      "score": 7,
-      "titleCn": "Shield帮助技术人员借助OpenAI交接旧版门户项目"
-    },
-    {
-      "title": "Amazon has a plan to index the world’s online shopping data",
-      "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-15",
-      "score": 7,
-      "titleCn": "亚马逊计划对全球在线购物数据建立索引"
-    },
-    {
-      "title": "When Should LLM Agents Forget? Memory Filtering Under Query-Critical Resolver Errors",
-      "url": "https://arxiv.org/abs/2611.17338",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-15",
-      "score": 7,
-      "titleCn": "大语言模型智能体何时应该遗忘？查询关键解析器错误下的记忆过滤"
-    },
-    {
-      "title": "Our new blog for science",
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-15",
-      "score": 6,
-      "titleCn": "我们的全新科学博客"
-    },
-    {
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "url": "https://huggingface.co/blog/3d-lora-finetuning",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-14",
-      "score": 8,
-      "titleCn": "3D生成模型微调终极指南"
-    },
-    {
-      "title": "Where was Nvidia’s security team?",
-      "url": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-14",
-      "score": 8,
-      "titleCn": "英伟达的安全团队在哪里？"
-    },
-    {
-      "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-      "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-14",
-      "score": 8,
-      "titleCn": "马斯克等科技业高管签署请愿书，呼吁英伟达让黄仁勋复职"
-    },
-    {
-      "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
-      "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-14",
-      "score": 8,
-      "titleCn": "亚洲各国政府回应英伟达CEO黄仁勋离任"
-    },
-    {
-      "title": "「史上最严」湿实验预测基准发布！推理拉满、算力翻5倍也白搭",
-      "url": "https://www.qbitai.com/2026/11/510232.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-14",
-      "score": 8
-    },
-    {
-      "title": "突发！DeepSeek开放全家桶API",
-      "url": "https://www.qbitai.com/2026/11/510003.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-14",
-      "score": 8
-    },
-    {
-      "title": "XYBench: Helping with the problem behind the question",
-      "url": "https://huggingface.co/blog/allenai/xybench",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-14",
-      "score": 7,
-      "titleCn": "XYBench：助力解决问题背后的问题"
-    },
-    {
-      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "url": "https://huggingface.co/blog/token-pooling",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-14",
-      "score": 7,
-      "titleCn": "面向多向量嵌入模型的词元池化感知训练"
-    },
-    {
-      "title": "英伟达上演“奥特曼2.0”，员工集体请愿：让老黄回家！",
-      "url": "https://www.qbitai.com/2026/11/510297.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-14",
       "score": 6
     }
   ]
