@@ -1,0 +1,26 @@
+{
+  "titleCn": "在超级智能时代保留人类的理解",
+  "overview": "文章探讨超级智能普及后，如何确保人类仍能理解、解释并有效使用人工智能系统。文章强调技术进步不应削弱人的判断力与参与感，关注可理解性、信任建立和人机协作之间的平衡，并讨论在复杂智能工具面前守住人类认知主动权的重要性。",
+  "sections": [
+    {
+      "heading": "理解不能缺席",
+      "summary": "文章指出，当人工智能能力快速提升时，人类对系统的理解不能被技术便利所取代，否则难以建立信任，也难以对重要决策保持判断。"
+    },
+    {
+      "heading": "人机协作的边界",
+      "summary": "内容强调超级智能的价值不仅在于自动化任务，更在于服务人的目标。合理设计交互与解释机制，有助于增强人的参与感、责任感和决策能力。"
+    },
+    {
+      "heading": "守住认知主动权",
+      "summary": "文章提醒人们关注智能工具对认知方式产生的影响，在借助超级智能提升效率的同时，保留质疑、理解和独立判断，避免形成过度依赖。"
+    }
+  ],
+  "id": "preserving-human-understanding",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-15",
+  "hasFullText": false,
+  "generatedAt": "2026-12-16T03:26:11.935075+08:00"
+}
