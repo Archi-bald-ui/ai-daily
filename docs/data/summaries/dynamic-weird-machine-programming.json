@@ -1,0 +1,26 @@
+{
+  "titleCn": "动态怪机器编程",
+  "overview": "文章聚焦“动态怪机器编程”这一新型程序设计思路，探讨如何让程序在运行过程中动态生成、修改或扩展自身执行机制。其看点在于突破静态代码预先固定的传统范式，引入可变控制流与运行时编程机制，以提升系统在复杂环境中的适应性、灵活性与创造能力。",
+  "sections": [
+    {
+      "heading": "动态生成机制",
+      "summary": "文章讨论程序在运行期间动态构造执行逻辑的可能性，使代码与指令不必完全依赖开发阶段的预先设定，从而形成更灵活的编程方式。"
+    },
+    {
+      "heading": "自我修改能力",
+      "summary": "重点关注程序对自身行为和规则的调整能力，涵盖运行时改写、状态演化等概念，区别于固定流程的传统程序设计。"
+    },
+    {
+      "heading": "复杂环境适应",
+      "summary": "动态机制可帮助系统面对不确定输入和变化条件，通过即时调整策略与行为，展现更强的适应性及潜在的通用编程价值。"
+    }
+  ],
+  "id": "dynamic-weird-machine-programming",
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-15",
+  "hasFullText": false,
+  "generatedAt": "2026-12-16T03:25:53.130978+08:00"
+}
