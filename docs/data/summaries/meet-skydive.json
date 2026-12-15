@@ -1,0 +1,26 @@
+{
+  "titleCn": "初识 Skydive",
+  "overview": "文章以“Meet Skydive”为题，正式引介 OpenAI 的 Skydive 项目。文章将围绕其产品定位、核心能力、工作方式与可能的应用场景展开，帮助读者理解这项新技术的目标、技术特色及其对 OpenAI 技术布局的意义；具体功能与性能仍需以原文说明为准。",
+  "sections": [
+    {
+      "heading": "项目定位",
+      "summary": "文章首先介绍 Skydive 的项目定位，说明它试图解决的主要问题，以及它与 OpenAI 现有产品和研究方向之间的联系。"
+    },
+    {
+      "heading": "核心能力",
+      "summary": "文章预计会展示 Skydive 的关键功能与技术亮点，包括其工作流程、能力边界，以及相较于既有方案可能具备的优势。"
+    },
+    {
+      "heading": "应用与影响",
+      "summary": "文章还将说明 Skydive 适合的使用场景、对开发者或用户的影响，以及 OpenAI 后续开放、迭代和生态合作的值得关注方向。"
+    }
+  ],
+  "id": "meet-skydive",
+  "title": "Meet Skydive",
+  "url": "https://openai.com/index/meet-skydive",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-15",
+  "hasFullText": false,
+  "generatedAt": "2026-12-16T03:26:04.736737+08:00"
+}
