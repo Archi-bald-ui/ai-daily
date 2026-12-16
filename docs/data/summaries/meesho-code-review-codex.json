@@ -1,0 +1,26 @@
+{
+  "titleCn": "Meesho 如何让 AI 处理低风险拉取请求",
+  "overview": "文章介绍 Meesho 如何将人工智能引入代码合并流程，让 AI 识别并处理风险较低的拉取请求，从而减轻工程师在日常审查与合并上的负担。重点在于低风险任务的自动化边界，以及人机协作提升开发效率的实践思路。",
+  "sections": [
+    {
+      "heading": "低风险请求自动化",
+      "summary": "Meesho 让 AI 承担低风险拉取请求的检查与处理工作，减少工程师反复审查、合并简单变更的时间消耗。"
+    },
+    {
+      "heading": "风险分级与人机协作",
+      "summary": "自动化的关键并非取代开发者，而是限定在风险较低的任务中；复杂或高风险改动仍需人工判断与把关。"
+    },
+    {
+      "heading": "提升研发效率",
+      "summary": "通过将重复性代码流程交给 AI，团队可以把更多精力投入核心研发，同时改善代码合并体验与协作效率。"
+    }
+  ],
+  "id": "meesho-code-review-codex",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-15",
+  "hasFullText": false,
+  "generatedAt": "2026-12-16T19:41:42.423929+08:00"
+}
