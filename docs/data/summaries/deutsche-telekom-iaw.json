@@ -1,0 +1,26 @@
+{
+  "titleCn": "德国电信如何将对话转化为连接",
+  "overview": "这篇 OpenAI 案例文章聚焦德国电信如何借助生成式 AI，把日常客服对话转化为更有温度、更高效的数字连接。文章可能从智能助手、客服流程和个性化体验等角度，讲述技术如何帮助企业提升沟通质量与服务效率，并为电信行业的 AI 落地提供参考。",
+  "sections": [
+    {
+      "heading": "从服务入口到智能助手",
+      "summary": "以用户提问和客服回应为切入点，介绍对话式 AI 如何承接常见咨询、引导需求分流，并让复杂问题更高效地进入后续处理流程。"
+    },
+    {
+      "heading": "让沟通更有温度",
+      "summary": "文章强调技术并非取代人工，而是辅助客服理解语境、提供个性化表达与即时建议，使企业对话从单纯解决问题延伸到建立信任和长期关系。"
+    },
+    {
+      "heading": "电信场景的落地价值",
+      "summary": "从效率、体验与业务连接三个层面梳理德国电信的实践看点，展示生成式 AI 如何嵌入客户服务流程，并为其他通信企业的智能化转型提供思路。"
+    }
+  ],
+  "id": "deutsche-telekom-iaw",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-15",
+  "hasFullText": false,
+  "generatedAt": "2026-12-16T19:41:35.469442+08:00"
+}
