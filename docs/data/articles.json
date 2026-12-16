@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T03:25:23.804699+08:00",
+  "lastUpdated": "2026-12-16T19:40:47.282799+08:00",
   "articles": [
     {
       "title": "Dynamic Weird Machine Programming",
@@ -98,6 +98,42 @@
       "score": 8
     },
     {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "Diffusers.js：在浏览器中本地生成图像、视频和音乐"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "Nvidia 最新挑战 Jev，发布其首个开放权重决策模型"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "一种新型网络攻击正瞄准编程智能体"
+    },
+    {
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "url": "https://arxiv.org/abs/2612.22997",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-15",
+      "score": 8,
+      "titleCn": "依赖思维链并不能保证可监控性"
+    },
+    {
       "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
       "url": "https://arxiv.org/abs/2612.19048",
       "source": "arXiv cs.AI",
@@ -105,6 +141,67 @@
       "date": "2026-12-15",
       "score": 7,
       "titleCn": "是文化还是数字？厘清 LLM 数学推理中的文化偏见与数值脆弱性"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-15",
+      "score": 7,
+      "titleCn": "Deutsche Telekom 如何将对话转化为连接"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-15",
+      "score": 7,
+      "titleCn": "Meesho 如何让 AI 自动处理低风险 Pull Request"
+    },
+    {
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-15",
+      "score": 7,
+      "titleCn": "Gemini 的 computer use 功能现已在 Mac 上免费提供"
+    },
+    {
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-15",
+      "score": 7,
+      "titleCn": "证据约束的 LLM 驱动多智能体框架：支持可审计机械设计与闭环设计—分析验证"
+    },
+    {
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "url": "https://arxiv.org/abs/2612.22969",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-15",
+      "score": 7,
+      "titleCn": "SkillRefiner：从历史智能体轨迹中进行离线技能优化"
+    },
+    {
+      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "url": "https://www.qbitai.com/2026/12/517336.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-15",
+      "score": 7
+    },
+    {
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-15",
+      "score": 6
     },
     {
       "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
