@@ -1,0 +1,26 @@
+{
+  "titleCn": "用 Gemini Titanium 推进前沿网络防御",
+  "overview": "Google AI 介绍 Gemini Titanium 在前沿网络防御领域的探索，聚焦如何借助先进人工智能能力支持复杂网络环境中的威胁识别、安全分析与防御响应。文章强调 AI 技术在强化网络防护、推动攻防能力演进方面的潜在价值。",
+  "sections": [
+    {
+      "heading": "面向前沿威胁",
+      "summary": "Gemini Titanium 聚焦高复杂度、高对抗性的网络威胁场景，旨在提升安全系统发现隐蔽风险与理解攻击行为的能力。"
+    },
+    {
+      "heading": "智能辅助防御",
+      "summary": "文章探讨人工智能在安全分析、威胁研判和防御响应中的辅助作用，帮助安全人员更高效地处理海量安全信息。"
+    },
+    {
+      "heading": "推动攻防演进",
+      "summary": "Google AI 展示前沿模型与网络安全结合的方向，展望持续迭代的 AI 能力如何增强网络韧性并支持防御创新。"
+    }
+  ],
+  "id": "gemini-titanium-frontier-cyber-defense",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-16",
+  "hasFullText": false,
+  "generatedAt": "2026-12-17T13:39:44.502802+08:00"
+}
