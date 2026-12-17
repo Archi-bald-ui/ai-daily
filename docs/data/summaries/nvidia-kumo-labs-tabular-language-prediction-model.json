@@ -1,0 +1,26 @@
+{
+  "titleCn": "NVIDIA Kumo-Labs 表格语言预测模型将表格上下文学习引入大语言模型",
+  "overview": "NVIDIA Kumo-Labs 推出面向表格数据的语言预测模型，探索如何让大语言模型通过上下文示例学习表格中的模式与映射关系。其看点在于将表格型上下文学习纳入语言模型训练与推理框架，为结构化数据预测、少样本迁移及表格智能任务提供新的技术路径。",
+  "sections": [
+    {
+      "heading": "表格数据与语言模型结合",
+      "summary": "模型将表格样本转化为适合语言模型处理的序列，使模型能够从输入中的字段、取值和示例中识别数据规律。"
+    },
+    {
+      "heading": "上下文学习能力探索",
+      "summary": "重点考察模型能否通过少量表格示例快速适应新任务，而无需针对每个数据集进行大规模参数微调。"
+    },
+    {
+      "heading": "结构化预测新路径",
+      "summary": "该方向有望提升表格数据建模与预测的灵活性，为数据分析和表格智能应用提供统一的基础模型方案。"
+    }
+  ],
+  "id": "nvidia-kumo-labs-tabular-language-prediction-model",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-16",
+  "hasFullText": false,
+  "generatedAt": "2026-12-17T13:39:53.038108+08:00"
+}
