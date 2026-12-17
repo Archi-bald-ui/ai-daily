@@ -1,0 +1,26 @@
+{
+  "titleCn": "构建稳健且适配领域的表格基础模型",
+  "overview": "本文探讨如何构建适用于表格数据的稳健基础模型，重点关注模型在复杂数据结构、任务差异和领域变化下的泛化能力。文章可能介绍预训练与领域适配、特征处理、迁移微调及评估方法，帮助读者理解如何提升表格模型在实际业务中的可靠性与适用性。",
+  "sections": [
+    {
+      "heading": "表格基础模型构建",
+      "summary": "梳理表格基础模型的核心流程，包括数据预处理、表征学习与预训练，并分析结构化数据中的异质性、缺失值和复杂特征关系带来的建模挑战。"
+    },
+    {
+      "heading": "领域适配与泛化",
+      "summary": "讨论通过领域数据微调、任务对齐和稳健训练，让基础模型适应特定行业场景，同时缓解分布变化带来的性能下降问题。"
+    },
+    {
+      "heading": "评估与实际应用",
+      "summary": "介绍面向不同表格任务和部署环境的评估思路，关注模型稳定性、迁移能力与可解释性，为业务选型和落地提供参考。"
+    }
+  ],
+  "id": "rad-tfm",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-16",
+  "hasFullText": false,
+  "generatedAt": "2026-12-17T13:39:59.737250+08:00"
+}
