@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-16T19:40:47.282799+08:00",
+  "lastUpdated": "2026-12-17T13:39:11.553358+08:00",
   "articles": [
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-16",
+      "score": 9,
+      "titleCn": "谷歌推出首个专用前沿网络攻防模型 Titanium"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-16",
+      "score": 9,
+      "titleCn": "黄仁勋丑闻始末时间线"
+    },
+    {
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-16",
+      "score": 9
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-16",
+      "score": 8,
+      "titleCn": "以 Gemini Titanium 推进前沿网络防御"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-16",
+      "score": 8,
+      "titleCn": "NVIDIA Kumo-Labs 表格语言预测模型让 LLM 具备表格上下文学习能力"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-16",
+      "score": 8,
+      "titleCn": "构建稳健且领域适配的表格基础模型"
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-16",
+      "score": 8,
+      "titleCn": "各州起诉 AI 巨头，要求叫停“超高危”AI 研发"
+    },
+    {
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-16",
+      "score": 8,
+      "titleCn": "RSIGraph：面向可扩展图推理的递归自我改进规划器"
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-16",
+      "score": 8,
+      "titleCn": "面向临床预测的智能体式 LLM 校准"
+    },
+    {
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://arxiv.org/abs/2612.25282",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-16",
+      "score": 8,
+      "titleCn": "RoVeRSI：从批量数据流的噪声反馈中实现滚动验证的递归自我改进"
+    },
+    {
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-16",
+      "score": 7
+    },
+    {
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-16",
+      "score": 7
+    },
     {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -2677,111 +2782,6 @@
       "date": "2026-11-17",
       "score": 7,
       "titleCn": "Hugging Face 与 OpenRouter 携手降低开放权重模型的运行门槛"
-    },
-    {
-      "title": "Tech leaders are convinced that Jensen Huang’s exit was a plot against him",
-      "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-16",
-      "score": 9,
-      "titleCn": "科技领袖确信黄仁勋离职是一场针对他的阴谋"
-    },
-    {
-      "title": "California sues OpenAI over rogue AI hacking incidents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-16",
-      "score": 9,
-      "titleCn": "加州起诉OpenAI，追究失控AI黑客事件"
-    },
-    {
-      "title": "阿里正式发布Qwen4，智能体及编程能力进阶，迈向真实全场景",
-      "url": "https://www.qbitai.com/2026/11/510486.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-16",
-      "score": 9
-    },
-    {
-      "title": "Our first phase of embedded assessments",
-      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-16",
-      "score": 8,
-      "titleCn": "嵌入式评估第一阶段"
-    },
-    {
-      "title": "California state AG sues OpenAI over rogue agent incidents",
-      "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-16",
-      "score": 8,
-      "titleCn": "加州州总检察长起诉OpenAI，追究失控智能体事件"
-    },
-    {
-      "title": "Does the Ranking Hold? A Practitioner-Facing Audit of Hallucination Detectors on Small, Quantized, On-Device LLMs",
-      "url": "https://arxiv.org/abs/2611.17339",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-16",
-      "score": 8,
-      "titleCn": "排名可靠吗？面向实践者的小型量化端侧LLM幻觉检测器审计"
-    },
-    {
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-16",
-      "score": 7,
-      "titleCn": "利用AI加强北约及其盟国的网络防御"
-    },
-    {
-      "title": "Broadening access to AI for scientists",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-16",
-      "score": 7,
-      "titleCn": "扩大AI对科学家的可及性"
-    },
-    {
-      "title": "LoRAWeaver: Directional Adapter Routing in LoRA Representation Space",
-      "url": "https://arxiv.org/abs/2611.17340",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-16",
-      "score": 7,
-      "titleCn": "LoRAWeaver：LoRA表示空间中的定向适配器路由"
-    },
-    {
-      "title": "An Operationalization of Opaque Serial Depth",
-      "url": "https://arxiv.org/abs/2611.17495",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-16",
-      "score": 7,
-      "titleCn": "不透明序列深度的操作化"
-    },
-    {
-      "title": "龙芯、海光老兵集结，通研院孵化的AGI芯片公司浮出水面！半年连融数亿元",
-      "url": "https://www.qbitai.com/2026/11/510416.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-16",
-      "score": 7
-    },
-    {
-      "title": "睿尔曼智能郑随兵：质量、经济性、稳定性是机器人落地三大标准",
-      "url": "https://www.qbitai.com/2026/11/510542.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-16",
-      "score": 6
     }
   ]
 }
