@@ -1,0 +1,26 @@
+{
+  "titleCn": "GPT-Live-1.2：支持全双工视频",
+  "overview": "OpenAI 推出 GPT-Live-1.2，主打全双工视频交互：模型可在接收用户画面与语音的同时持续输出语音回应，减少传统轮流对话的等待感。更新重点是将实时感知、对话生成与视频体验进一步结合，探索更自然、连续的多模态助手形态。",
+  "sections": [
+    {
+      "heading": "全双工视频能力",
+      "summary": "全双工视频是此次更新的核心，模型可在理解用户语音和画面信息的同时持续生成回应，交互不再完全依赖用户说完后再轮流应答。"
+    },
+    {
+      "heading": "实时多模态交互",
+      "summary": "该版本强调低延迟、连续式交流，让视频输入、语音理解和回答衔接成更流畅的过程，适合需要实时陪伴、讲解或协作的场景。"
+    },
+    {
+      "heading": "体验与应用方向",
+      "summary": "文章预计将展示全双工视频的交互方式与效果，并讨论模型在实时视频助手中的潜力，为后续产品化和体验设计提供方向。"
+    }
+  ],
+  "id": "introducing-gpt-live-1-2",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-18",
+  "hasFullText": false,
+  "generatedAt": "2026-12-19T12:56:48.285936+08:00"
+}
