@@ -1,0 +1,26 @@
+{
+  "titleCn": "Qodo 审查代码速度提升 1.5 倍，Token 用量减少 50%",
+  "overview": "文章介绍 Qodo 在代码审查场景中的效率表现：通过优化审查流程，代码审查速度达到原来的 1.5 倍，同时 Token 数量减少 50%。核心看点在于，该结果展示了 AI 辅助编程工具在提升交付效率与控制模型使用成本之间的平衡，也为团队评估代码审查自动化收益提供了参考。",
+  "sections": [
+    {
+      "heading": "审查效率提升",
+      "summary": "Qodo 将代码审查速度提升至原来的 1.5 倍，说明 AI 辅助审查有助于加快代码检查与问题定位流程。"
+    },
+    {
+      "heading": "Token 成本优化",
+      "summary": "在审查速度提升的同时，Token 用量减少 50%，体现工具在提高效率之外，也兼顾模型资源消耗与使用成本。"
+    },
+    {
+      "heading": "团队选型参考",
+      "summary": "该案例为团队比较 AI 代码审查工具提供了量化视角，可重点关注速度、Token 消耗与实际协作收益之间的综合关系。"
+    }
+  ],
+  "id": "qodo",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-18",
+  "hasFullText": false,
+  "generatedAt": "2026-12-19T12:57:04.207355+08:00"
+}
