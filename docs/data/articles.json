@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-17T13:39:11.553358+08:00",
+  "lastUpdated": "2026-12-19T12:56:24.558953+08:00",
   "articles": [
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-18",
+      "score": 9,
+      "titleCn": "GPT-Live-1.2 发布，支持全双工视频"
+    },
+    {
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-18",
+      "score": 9
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-18",
+      "score": 8,
+      "titleCn": "保持人工监督：衡量人类对智能体主导的 AI 研究的监督程度"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-18",
+      "score": 8,
+      "titleCn": "Qodo 审查代码速度达原来的 1.5 倍，Token 用量减少 50%"
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-18",
+      "score": 8,
+      "titleCn": "Anthropic 希望科学家验证 Claude 发现的数千项生物学“成果”"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-18",
+      "score": 8,
+      "titleCn": "OpenAI 为 ChatGPT 新增实时视频聊天"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-18",
+      "score": 8,
+      "titleCn": "Thinking Machines 推出实时 AI 模型限量预览版"
+    },
+    {
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-18",
+      "score": 8
+    },
+    {
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-18",
+      "score": 8
+    },
+    {
+      "title": "Reliable Activation Steering under Sampling",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-18",
+      "score": 7,
+      "titleCn": "采样条件下可靠的激活引导"
+    },
+    {
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-18",
+      "score": 7,
+      "titleCn": "Agent Arena：用于 AI 评估的大规模随机对照试验"
+    },
+    {
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "url": "https://arxiv.org/abs/2612.27322",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "date": "2026-12-18",
+      "score": 7,
+      "titleCn": "MinervaE：以两种枢轴语言训练开源多语言 MoE"
+    },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
@@ -2572,216 +2677,6 @@
       "category": "中文资讯",
       "date": "2026-11-19",
       "score": 6
-    },
-    {
-      "title": "Remember the frontier AI pause? Chip companies don’t either",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-18",
-      "score": 9,
-      "titleCn": "还记得前沿 AI 暂停吗？芯片公司也没当回事"
-    },
-    {
-      "title": "Anthropic prices IPO at $83 a share, above projected range",
-      "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-18",
-      "score": 9,
-      "titleCn": "Anthropic 将 IPO 定价为每股 83 美元，高于预计区间"
-    },
-    {
-      "title": "Research acceleration: The jagged frontier",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-18",
-      "score": 8,
-      "titleCn": "研究加速：参差不齐的前沿"
-    },
-    {
-      "title": "Managing frontier AI risk: From training to deployment",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-18",
-      "score": 8,
-      "titleCn": "管理前沿 AI 风险：从训练到部署"
-    },
-    {
-      "title": "Put Gemini to work for you",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-18",
-      "score": 8,
-      "titleCn": "让 Gemini 为你所用"
-    },
-    {
-      "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: ‘It’s time to start running’",
-      "url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-18",
-      "score": 8,
-      "titleCn": "帕尔默·拉基警告：AI 驱动的网络攻击正快于防御，“是时候开始跑了”"
-    },
-    {
-      "title": "Training Language Models for Introspective Oversight",
-      "url": "https://arxiv.org/abs/2611.23365",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-18",
-      "score": 8,
-      "titleCn": "训练语言模型进行内省式监督"
-    },
-    {
-      "title": "范式下场做基模了！国产算力全链路训练，双模型同步亮相",
-      "url": "https://www.qbitai.com/2026/11/511071.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-18",
-      "score": 8
-    },
-    {
-      "title": "思维链一作Jason Wei离职！怎么去Meta待一年都跑路",
-      "url": "https://www.qbitai.com/2026/11/510811.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-18",
-      "score": 8
-    },
-    {
-      "title": "Human-AI Mutualism Is Unstable under Capability Asymmetry",
-      "url": "https://arxiv.org/abs/2611.23322",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-18",
-      "score": 7,
-      "titleCn": "能力不对称下，人机互利关系并不稳定"
-    },
-    {
-      "title": "Can LLMs Understand What They Predict? Evaluating Latent Causal Structure Inference in Financial Markets",
-      "url": "https://arxiv.org/abs/2611.23533",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-18",
-      "score": 7,
-      "titleCn": "LLM 能理解自身预测吗？评估金融市场中的潜在因果结构推断"
-    },
-    {
-      "title": "全球首个医疗健康AI独立评测与分析平台InclusionMed正式上线",
-      "url": "https://www.qbitai.com/2026/11/510916.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-18",
-      "score": 7
-    },
-    {
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-17",
-      "score": 9,
-      "titleCn": "GPT-6.2 Astra 与 Sol 正式发布"
-    },
-    {
-      "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-      "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-17",
-      "score": 9,
-      "titleCn": "Anthropic 上市后，Amazon 与 Google 将合计持有近 30% 股份"
-    },
-    {
-      "title": "SEC reportedly investigating Nvidia amid Huang exit",
-      "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-17",
-      "score": 9,
-      "titleCn": "黄仁勋离任之际，据报 SEC 正调查 Nvidia"
-    },
-    {
-      "title": "黄仁勋不再沉默：我愿重掌英伟达！董事会：不考虑",
-      "url": "https://www.qbitai.com/2026/11/510726.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-17",
-      "score": 9
-    },
-    {
-      "title": "GPT-6.2 Astra和Sol王炸双发！3D又危了",
-      "url": "https://www.qbitai.com/2026/11/510707.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-17",
-      "score": 9
-    },
-    {
-      "title": "Nvidia’s Q3 earnings hit the mark, without mentioning the whole Jensen Huang thing",
-      "url": "https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-17",
-      "score": 8,
-      "titleCn": "Nvidia 第三季度财报符合预期，却对黄仁勋事件只字未提"
-    },
-    {
-      "title": "Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorability",
-      "url": "https://arxiv.org/abs/2611.21799",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-17",
-      "score": 8,
-      "titleCn": "思维链可控性会降低思维链的可监控性"
-    },
-    {
-      "title": "Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research",
-      "url": "https://arxiv.org/abs/2611.21832",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-17",
-      "score": 8,
-      "titleCn": "审计人员难以发现 AI 安全研究全程记录中的蓄意破坏"
-    },
-    {
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "url": "https://arxiv.org/abs/2611.21885",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-17",
-      "score": 8,
-      "titleCn": "语言模型能够重写自身权重"
-    },
-    {
-      "title": "英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿",
-      "url": "https://www.qbitai.com/2026/11/510821.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-17",
-      "score": 8
-    },
-    {
-      "title": "Introducing ChatGPT for Sales",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-17",
-      "score": 7,
-      "titleCn": "ChatGPT for Sales 正式发布"
-    },
-    {
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "url": "https://huggingface.co/blog/openrouter",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-17",
-      "score": 7,
-      "titleCn": "Hugging Face 与 OpenRouter 携手降低开放权重模型的运行门槛"
     }
   ]
 }
