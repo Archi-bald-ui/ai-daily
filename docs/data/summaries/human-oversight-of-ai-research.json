@@ -1,0 +1,26 @@
+{
+  "titleCn": "保持参与其中：衡量人类对智能体代理主导的AI研究的监督",
+  "overview": "文章关注由AI智能体参与或主导的科研活动，探讨如何衡量人类在整个研究流程中的监督程度。核心问题包括人类是否真正掌握关键决策、能否及时介入并纠正智能体的行为，以及现有评估方法能否有效刻画这种“人在回路”状态。对关注AI研究可靠性与责任治理的读者，本文提供了重要的测量视角。",
+  "sections": [
+    {
+      "heading": "研究对象",
+      "summary": "文章以智能体参与的AI研究为对象，讨论人类监督的必要性，强调不能只看模型能力，还要考察人是否掌握目标设定、过程审查和最终决策。"
+    },
+    {
+      "heading": "监督衡量",
+      "summary": "文章尝试梳理评估人类监督程度的思路，关注监督是否持续、是否覆盖关键环节，以及人类能否在智能体偏离目标时及时发现并采取行动。"
+    },
+    {
+      "heading": "治理意义",
+      "summary": "通过衡量人类监督，文章指出评估智能体科研不能仅依赖任务结果，还应追踪人机互动过程，以提升AI研究的安全性、透明性与责任边界。"
+    }
+  ],
+  "id": "human-oversight-of-ai-research",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-18",
+  "hasFullText": false,
+  "generatedAt": "2026-12-19T12:56:56.223319+08:00"
+}
