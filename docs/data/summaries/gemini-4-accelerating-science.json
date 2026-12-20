@@ -1,0 +1,26 @@
+{
+  "titleCn": "Gemini 4 如何帮助科学家加速研究",
+  "overview": "Google AI 介绍 Gemini 4 在科学研究中的应用，重点展示其如何辅助文献梳理、假设生成、数据分析与跨学科知识整合，帮助研究人员更快获取和处理信息、推进实验与探索。本文值得关注的是，AI 正从通用问答工具走向科研工作流伙伴。",
+  "sections": [
+    {
+      "heading": "科研知识整合",
+      "summary": "文章聚焦 Gemini 4 在科研场景中的辅助作用，尤其是整合多源资料、梳理复杂概念，让研究人员更快建立问题背景并形成可探索的方向。"
+    },
+    {
+      "heading": "加速分析与推理",
+      "summary": "通过自然语言交互，模型可协助处理信息、比较方案并提出候选思路，从而减少重复性检索与分析工作，把研究重点转向关键判断。"
+    },
+    {
+      "heading": "人机协同研究",
+      "summary": "看点在于 AI 被定位为科研流程中的协作工具，而非替代科学家；其价值体现在拓展信息视野、加快迭代，并支持跨学科问题探索。"
+    }
+  ],
+  "id": "gemini-4-accelerating-science",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-19",
+  "hasFullText": false,
+  "generatedAt": "2026-12-20T12:46:08.941987+08:00"
+}
