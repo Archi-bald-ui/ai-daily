@@ -1,0 +1,26 @@
+{
+  "titleCn": "借助 Etched 实现从更优模型到更快速推理",
+  "overview": "文章聚焦 Etched 面向 AI 推理的技术路径，探讨如何通过专为模型运行优化的硬件与系统，将模型能力的提升转化为更低延迟、更高吞吐的推理服务。其看点在于连接模型研究与实际部署，缩短模型效果和落地效率之间的差距。",
+  "sections": [
+    {
+      "heading": "专用推理加速",
+      "summary": "Etched 的核心方向是针对 AI 模型尤其是 Transformer 负载进行专门优化，以提升推理速度、降低延迟，并改善计算资源利用率。"
+    },
+    {
+      "heading": "连接模型与部署",
+      "summary": "文章强调更强模型只有高效、稳定地投入实际服务，才能真正形成价值。专用推理技术可帮助缩短从模型能力到规模化应用的转化路径。"
+    },
+    {
+      "heading": "开放模型服务",
+      "summary": "随着开放权重模型不断进步，推理需求也更加多样。Etched 所代表的高效方案有望降低服务成本，让更多开发者能够便捷部署和调用先进模型。"
+    }
+  ],
+  "id": "faster-inference-with-etched",
+  "title": "From better models to faster inference with Etched",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-19",
+  "hasFullText": false,
+  "generatedAt": "2026-12-20T12:46:19.041569+08:00"
+}
