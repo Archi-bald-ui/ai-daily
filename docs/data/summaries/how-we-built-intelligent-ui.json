@@ -1,0 +1,26 @@
+{
+  "titleCn": "我们如何构建 ChatGPT 中的智能 UI",
+  "overview": "文章介绍 OpenAI 如何构建 ChatGPT 中的 Intelligent UI，重点讨论将模型能力、对话交互与界面设计结合，打造更智能、更自然且能理解用户意图的使用体验。文章值得关注的是，它把重点从单一模型能力延伸到产品形态与交互系统，并分享相关设计思路与实现方向。",
+  "sections": [
+    {
+      "heading": "从模型能力到交互体验",
+      "summary": "文章围绕 Intelligent UI 展开，说明如何把 ChatGPT 的理解、推理与生成能力转化为可用的界面功能，而不只是停留在聊天窗口内。"
+    },
+    {
+      "heading": "自然对话与任务协作",
+      "summary": "重点可能涉及多轮交流、上下文理解和反馈机制，帮助用户通过自然语言推进复杂任务，并让系统在不同场景中保持连贯与实用。"
+    },
+    {
+      "heading": "设计与工程实现",
+      "summary": "内容预计还会讨论产品设计、系统架构与交互细节如何协同，并分享构建这种智能界面时面临的关键取舍与未来演进方向。"
+    }
+  ],
+  "id": "how-we-built-intelligent-ui",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-19",
+  "hasFullText": false,
+  "generatedAt": "2026-12-20T12:46:02.301173+08:00"
+}
