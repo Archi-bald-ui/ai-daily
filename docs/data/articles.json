@@ -1,6 +1,84 @@
 {
-  "lastUpdated": "2026-12-20T12:45:30.879368+08:00",
+  "lastUpdated": "2026-12-21T13:17:49.506343+08:00",
   "articles": [
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-20",
+      "score": 9,
+      "titleCn": "OpenAI声称又解决了一个享有盛誉的千禧年数学大奖难题"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-20",
+      "score": 9,
+      "titleCn": "美国参议院通过新的芯片出口管制措施"
+    },
+    {
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-20",
+      "score": 8
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-20",
+      "score": 7,
+      "titleCn": "Google 2026年度回顾：智能体时代的研究突破"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-20",
+      "score": 7,
+      "titleCn": "推出面向生物医学的 EmbeddingGemma"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-20",
+      "score": 7,
+      "titleCn": "Google Flow推出更得力的创意智能体"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-20",
+      "score": 7,
+      "titleCn": "美国联邦航空管理局举报人称，AI部署让空中交通管制员“感到困惑和沮丧”"
+    },
+    {
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-20",
+      "score": 7
+    },
+    {
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-20",
+      "score": 7
+    },
     {
       "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
       "url": "https://www.qbitai.com/2026/12/517989.html",
@@ -2579,76 +2657,6 @@
       "source": "量子位",
       "category": "中文资讯",
       "date": "2026-11-21",
-      "score": 7
-    },
-    {
-      "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-20",
-      "score": 9,
-      "titleCn": "Anthropic 7位创始人套现近20亿美元，创IPO纪录"
-    },
-    {
-      "title": "Combatting adversarial distillation",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-20",
-      "score": 8,
-      "titleCn": "打击对抗性蒸馏"
-    },
-    {
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-20",
-      "score": 8,
-      "titleCn": "Hebbia借助GPT-6 Astra提升金融研究能力"
-    },
-    {
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-20",
-      "score": 8,
-      "titleCn": "DaisyRose-27B：拓展后训练效率边界"
-    },
-    {
-      "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
-      "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-20",
-      "score": 8,
-      "titleCn": "英伟达黄仁勋丑闻余波持续发酵"
-    },
-    {
-      "title": "Apple may be developing its own AI agent that runs your Mac",
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-20",
-      "score": 8,
-      "titleCn": "苹果或在开发可运行Mac的专属AI智能体"
-    },
-    {
-      "title": "昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来",
-      "url": "https://www.qbitai.com/2026/11/511610.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-20",
-      "score": 8
-    },
-    {
-      "title": "SenseNova U1 Pro获Design Arena双榜中国第一、全球第六",
-      "url": "https://www.qbitai.com/2026/11/511179.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-20",
       "score": 7
     }
   ]
