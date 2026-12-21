@@ -1,0 +1,26 @@
+{
+  "titleCn": "Google Flow 中更有帮助的创意智能体",
+  "overview": "文章介绍 Google Flow 中创意智能体的改进方向，聚焦其对视频创作与叙事流程的辅助能力。看点在于，智能体将更深入理解创作目标、整理创意思路并协助持续完善作品，帮助创作者更高效地完成从构思到成片的流程。",
+  "sections": [
+    {
+      "heading": "更贴合创作目标",
+      "summary": "智能体将围绕用户的需求和作品方向提供协助，使建议更贴近具体创作情境，减少创作者自行梳理思路的时间。"
+    },
+    {
+      "heading": "串联创意与制作",
+      "summary": "通过协助规划内容结构、梳理叙事路径并完善创意，智能体有望连接构思、编排与制作环节，让创作过程更加连贯。"
+    },
+    {
+      "heading": "支持持续打磨",
+      "summary": "创意智能体可作为长期协作伙伴，在作品迭代过程中持续提供反馈与优化思路，帮助用户逐步提升成片质量。"
+    }
+  ],
+  "id": "google-flow-agent-preview",
+  "title": "A more helpful creative agent in Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-20",
+  "hasFullText": false,
+  "generatedAt": "2026-12-21T13:18:33.095718+08:00"
+}
