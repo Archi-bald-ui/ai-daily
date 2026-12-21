@@ -1,0 +1,26 @@
+{
+  "titleCn": "推出面向生物医学领域的 EmbeddingGemma",
+  "overview": "Google AI 推出面向生物医学领域的 EmbeddingGemma，聚焦将医学文献、术语与生物医学文本转化为语义向量。其看点在于针对专业语料优化嵌入能力，可用于语义检索、内容相似度计算及检索增强生成等任务，帮助医疗与生命科学场景更准确地理解和匹配信息。",
+  "sections": [
+    {
+      "heading": "专业领域适配",
+      "summary": "EmbeddingGemma 专为生物医学语境设计，旨在捕获医学术语、实体关系和专业表述的语义特征，弥补通用嵌入模型在专业文本上的适配不足。"
+    },
+    {
+      "heading": "语义检索应用",
+      "summary": "模型可将医学文献和生物医学知识转换为可比较的向量表示，支撑关键词之外的语义搜索、相似内容匹配和知识库检索。"
+    },
+    {
+      "heading": "医疗 AI 潜力",
+      "summary": "借助 Gemma 技术生态，EmbeddingGemma 有望进一步服务文献综述、科研信息发现及检索增强生成等工作流，推动医疗 AI 应用落地。"
+    }
+  ],
+  "id": "embeddinggemma-biomed",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-20",
+  "hasFullText": false,
+  "generatedAt": "2026-12-21T13:18:25.107008+08:00"
+}
