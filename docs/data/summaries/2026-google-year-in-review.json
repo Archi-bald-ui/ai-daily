@@ -1,0 +1,26 @@
+{
+  "titleCn": "谷歌2026年度回顾：智能体时代的研究突破",
+  "overview": "这篇年度回顾聚焦谷歌在智能体时代的研究进展，梳理面向复杂任务执行、推理与协作的新技术成果，并展示这些基础研究如何推动AI从辅助回答走向更主动、可靠的自主行动。其看点在于连接学术突破与实际应用，呈现下一阶段AI演进的技术路线。",
+  "sections": [
+    {
+      "heading": "智能体研究进展",
+      "summary": "文章汇总谷歌在自主规划、任务执行与多步推理方面的研究成果，展示AI系统如何应对更复杂、开放式的现实需求。"
+    },
+    {
+      "heading": "多模态与协作能力",
+      "summary": "重点关注智能体对多模态信息的理解运用，以及与外部工具、环境和其他智能体协同工作的能力提升。"
+    },
+    {
+      "heading": "从研究到应用",
+      "summary": "文章将基础研究与产品化方向相连接，探讨如何把实验室突破转化为安全、可靠且真正可用的智能体服务。"
+    }
+  ],
+  "id": "2026-google-year-in-review",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-20",
+  "hasFullText": false,
+  "generatedAt": "2026-12-21T13:18:16.335990+08:00"
+}
