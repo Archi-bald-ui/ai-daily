@@ -1,0 +1,26 @@
+{
+  "titleCn": "借助 DFlash2 草稿模型，让 LFM3 在笔记本和手机上的速度提升最高达 4.5 倍",
+  "overview": "Hugging Face 介绍 DFlash2 草稿模型如何加速 LFM3 推理，重点面向笔记本电脑和手机等端侧场景。其核心思路是利用候选草稿减少主模型逐词解码的计算开销，同时兼顾速度、内存与设备资源限制，并探讨集成方式及性能提升潜力。",
+  "sections": [
+    {
+      "heading": "草稿辅助推理",
+      "summary": "DFlash2 先生成候选草稿，再由 LFM3 高效验证并完成输出，从而减少逐词解码开销，适合资源受限的端侧设备。"
+    },
+    {
+      "heading": "端侧性能提升",
+      "summary": "文章关注笔记本与手机上的实际运行表现，标题指出 LFM3 最高可获得 4.5 倍加速；具体幅度会随硬件与配置变化。"
+    },
+    {
+      "heading": "部署与配置",
+      "summary": "内容围绕 DFlash2 的集成思路、模型准备和推理调用展开，并提示用户根据设备算力、内存及响应需求选择配置。"
+    }
+  ],
+  "id": "lfm3-dflash2",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-21",
+  "hasFullText": false,
+  "generatedAt": "2026-12-22T14:34:59.943105+08:00"
+}
