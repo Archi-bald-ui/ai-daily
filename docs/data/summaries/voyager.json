@@ -1,0 +1,26 @@
+{
+  "titleCn": "推出 OpenAI Voyager",
+  "overview": "文章介绍 OpenAI Voyager，一种面向《Minecraft》的自主智能体研究项目。它以大语言模型为核心，通过自动设定目标、持续学习并积累可复用技能，尝试在开放世界中自主探索、收集资源和建造。重点在于探索大模型驱动的具身智能，以及让代理在较少人工干预下形成长期解决问题的能力。",
+  "sections": [
+    {
+      "heading": "智能体进入开放世界",
+      "summary": "项目将大语言模型与《Minecraft》环境结合，使代理能够理解目标、规划行动，并根据环境反馈不断调整行为，探索开放式游戏世界中的复杂任务。"
+    },
+    {
+      "heading": "持续学习与技能积累",
+      "summary": "通过自动课程与技能库机制，代理可以逐步掌握新能力并重复利用已有技能，减少从头学习的难度，展示了持续探索与知识积累的可行性。"
+    },
+    {
+      "heading": "具身智能的潜力",
+      "summary": "研究重点还包括让代理在较少人工干预下完成长期任务，评估大模型在具身决策、错误恢复和自主创造方面的潜力。"
+    }
+  ],
+  "id": "voyager",
+  "title": "Introducing OpenAI Voyager",
+  "url": "https://openai.com/index/voyager",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-21",
+  "hasFullText": false,
+  "generatedAt": "2026-12-22T14:34:40.360385+08:00"
+}
