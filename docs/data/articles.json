@@ -1,6 +1,84 @@
 {
-  "lastUpdated": "2026-12-21T13:17:49.506343+08:00",
+  "lastUpdated": "2026-12-22T14:34:06.780889+08:00",
   "articles": [
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-21",
+      "score": 9,
+      "titleCn": "Anthropic推出新模型，但对AI研究施加颇具争议的限制"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-21",
+      "score": 9,
+      "titleCn": "Anthropic发布全新Sonnet和Opus模型，增强3D能力"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-21",
+      "score": 8,
+      "titleCn": "OpenAI Voyager正式发布"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-21",
+      "score": 8,
+      "titleCn": "Daybreak推出GPT‑6.2 Cyber及网络安全关键模型"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-21",
+      "score": 8,
+      "titleCn": "DFlash2草稿模型助力笔记本和手机上的LFM3提速最高4.5倍"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-21",
+      "score": 8,
+      "titleCn": "英伟达丑闻促使美国国会加强芯片出口管制"
+    },
+    {
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "url": "https://www.qbitai.com/2026/12/518752.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-21",
+      "score": 7
+    },
+    {
+      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
+      "url": "https://www.qbitai.com/2026/12/518687.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-21",
+      "score": 7
+    },
+    {
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "url": "https://www.qbitai.com/2026/12/518584.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-21",
+      "score": 7
+    },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -2579,84 +2657,6 @@
       "source": "量子位",
       "category": "中文资讯",
       "date": "2026-11-22",
-      "score": 7
-    },
-    {
-      "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-21",
-      "score": 9,
-      "titleCn": "Anthropic数学家声称已用Claude解决著名的千禧年难题"
-    },
-    {
-      "title": "黎曼猜想被证明？！Claude加持，34岁数学家放出Lean证明",
-      "url": "https://www.qbitai.com/2026/11/511727.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-21",
-      "score": 9
-    },
-    {
-      "title": "Can Anthropic afford to put safety first?",
-      "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-21",
-      "score": 8,
-      "titleCn": "Anthropic有能力将安全放在首位吗？"
-    },
-    {
-      "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-21",
-      "score": 8,
-      "titleCn": "Signal阻止Gemini和Siri AI读取你的屏幕"
-    },
-    {
-      "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
-      "url": "https://www.qbitai.com/2026/11/511779.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-21",
-      "score": 8
-    },
-    {
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-21",
-      "score": 7,
-      "titleCn": "AI能帮助科学家发现有前景的候选药物吗？"
-    },
-    {
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-21",
-      "score": 7,
-      "titleCn": "Gemini API推出工具检索功能"
-    },
-    {
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-21",
-      "score": 7,
-      "titleCn": "推出框架适配器：让模型适配所用框架，提升性能并降低成本"
-    },
-    {
-      "title": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-      "url": "https://www.qbitai.com/2026/11/511570.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-21",
       "score": 7
     }
   ]
