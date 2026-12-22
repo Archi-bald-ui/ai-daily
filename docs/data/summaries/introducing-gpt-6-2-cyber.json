@@ -1,0 +1,26 @@
+{
+  "titleCn": "Daybreak 中推出 GPT‑6.2 Cyber 与网络关键模型",
+  "overview": "OpenAI介绍GPT‑6.2 Cyber及面向网络关键场景的模型，并将其整合进Daybreak。文章重点展示这两类模型在网络安全与关键任务中的定位，为安全研究、防御分析及高可靠性应用提供更专业的能力选择。",
+  "sections": [
+    {
+      "heading": "两类专用模型",
+      "summary": "文章介绍GPT‑6.2 Cyber及网络关键模型，分别面向网络安全任务和强调可靠性、关键性的网络应用。"
+    },
+    {
+      "heading": "整合Daybreak平台",
+      "summary": "Daybreak成为此次发布的承载平台，相关模型将进入其模型体系，为安全研究与防御场景提供更贴合需求的选择。"
+    },
+    {
+      "heading": "专业化与关键性",
+      "summary": "看点在于将通用模型细分为网络专用与网络关键层级，突出专业适配，同时兼顾关键任务对稳健性的更高要求。"
+    }
+  ],
+  "id": "introducing-gpt-6-2-cyber",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-21",
+  "hasFullText": false,
+  "generatedAt": "2026-12-22T14:34:50.760821+08:00"
+}
