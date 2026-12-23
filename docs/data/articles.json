@@ -1,6 +1,84 @@
 {
-  "lastUpdated": "2026-12-22T14:34:06.780889+08:00",
+  "lastUpdated": "2026-12-23T13:49:20.345918+08:00",
   "articles": [
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-22",
+      "score": 9,
+      "titleCn": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 更智能"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-22",
+      "score": 8,
+      "titleCn": "OpenAI 安全案例方法最新进展"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-22",
+      "score": 8,
+      "titleCn": "Qwen4 框架适配器最佳方案：单个 LoRA 适配器实现各推理级别的高效智能体编程"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-22",
+      "score": 8,
+      "titleCn": "Google 承认 AI 搜索正导致越来越少的人访问网站"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-22",
+      "score": 8,
+      "titleCn": "Cognition 将 AI 编程智能体 Devin 带到 iPhone 和 iPad"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-22",
+      "score": 8,
+      "titleCn": "OpenAI 放宽其模型对网络安全专业人士的使用限制"
+    },
+    {
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-22",
+      "score": 8
+    },
+    {
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-22",
+      "score": 7
+    },
+    {
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "url": "https://www.qbitai.com/2026/12/518871.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-22",
+      "score": 7
+    },
     {
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
@@ -2552,111 +2630,6 @@
       "source": "量子位",
       "category": "中文资讯",
       "date": "2026-11-23",
-      "score": 7
-    },
-    {
-      "title": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-      "url": "https://www.qbitai.com/2026/11/511870.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-22",
-      "score": 9
-    },
-    {
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-22",
-      "score": 8,
-      "titleCn": "Perplexity 与智能"
-    },
-    {
-      "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-      "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-22",
-      "score": 8,
-      "titleCn": "特朗普威胁对将 AI 数据中心迁出美国的企业征收“高额税款”"
-    },
-    {
-      "title": "A tale of two Nvidias",
-      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-22",
-      "score": 8,
-      "titleCn": "英伟达的两副面孔"
-    },
-    {
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "source": "Ars Technica",
-      "category": "新闻资讯",
-      "date": "2026-11-22",
-      "score": 8,
-      "titleCn": "研究人员向 AI 供应链植入 200 万个“金丝雀”，一场隐私灾难浮出水面"
-    },
-    {
-      "title": "MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution",
-      "url": "https://arxiv.org/abs/2611.26806",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-22",
-      "score": 8,
-      "titleCn": "MedicalRSI：通过临床模型与智能体框架协同进化实现医学递归自我改进"
-    },
-    {
-      "title": "Search From the Start: Search-Native Pretraining for Language Models",
-      "url": "https://arxiv.org/abs/2611.26809",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-22",
-      "score": 8,
-      "titleCn": "从搜索开始：面向语言模型的搜索原生预训练"
-    },
-    {
-      "title": "反超Gemini之后，Karpo新作再开源，浏览器Agent速效双赢",
-      "url": "https://www.qbitai.com/2026/11/511791.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-22",
-      "score": 8
-    },
-    {
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-22",
-      "score": 7,
-      "titleCn": "Inkling 2 Mini 登场：为本地部署带来尖端性能"
-    },
-    {
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-22",
-      "score": 7,
-      "titleCn": "为什么微调任务耗时远超 FLOPs 所预测的时间"
-    },
-    {
-      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-      "url": "https://arxiv.org/abs/2611.26722",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-22",
-      "score": 7,
-      "titleCn": "TOUMAII：450 万对工具调用偏好数据集及其来源无关生成器"
-    },
-    {
-      "title": "Nature：糖尿病大鼠成功恢复正常血糖！用电刺激迷走神经控糖",
-      "url": "https://www.qbitai.com/2026/11/511904.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-22",
       "score": 7
     }
   ]
