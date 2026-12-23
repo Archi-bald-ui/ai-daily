@@ -1,0 +1,26 @@
+{
+  "titleCn": "最佳 Qwen4 Harness 适配器：用单个 LoRA 适配器实现不同推理层级的高效智能体编程",
+  "overview": "文章探讨如何为 Qwen4 构建统一的智能体编程适配方案，通过单个 LoRA 适配器适配不同推理层级。其看点在于减少多套适配器带来的部署与维护负担，并兼顾推理效率和智能体代码任务表现。",
+  "sections": [
+    {
+      "heading": "统一适配方案",
+      "summary": "以单个 LoRA 适配器连接 Qwen4 与智能体编程框架，避免为不同推理层级分别配置和维护适配器。"
+    },
+    {
+      "heading": "多层级推理支持",
+      "summary": "方案面向多种推理强度，在同一适配器下协调模型思考深度与编程任务执行需求，提升使用灵活性。"
+    },
+    {
+      "heading": "高效智能体编程",
+      "summary": "重点关注代理式代码生成的效率与实用性，为需要调用工具、执行多步任务的 Qwen4 应用提供轻量化思路。"
+    }
+  ],
+  "id": "qwen4-harness-adapters",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-22",
+  "hasFullText": false,
+  "generatedAt": "2026-12-23T13:50:08.633320+08:00"
+}
