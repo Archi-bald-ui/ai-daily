@@ -1,0 +1,26 @@
+{
+  "titleCn": "OpenAI安全案例方法最新进展",
+  "overview": "OpenAI介绍其安全案例（safety cases）方法的最新进展，重点可能包括如何以结构化证据、测试评估和安全保障措施论证模型风险可控，以及如何根据新发现持续更新案例。这一思路强调透明度、可验证性与部署决策之间的联系。",
+  "sections": [
+    {
+      "heading": "结构化安全论证",
+      "summary": "文章可能说明安全案例如何将目标、风险、评估结果与缓解措施对应起来，形成可审查、可验证的系统性论证。"
+    },
+    {
+      "heading": "持续评估与更新",
+      "summary": "面对模型能力、工具使用和部署环境变化，OpenAI可能介绍定期复审、补充测试与动态修订安全案例的机制。"
+    },
+    {
+      "heading": "强化治理透明度",
+      "summary": "最新方法或许更强调公开关键依据、明确适用边界，并让内部安全评估与外部问责机制形成可追踪闭环。"
+    }
+  ],
+  "id": "openai-safety-cases-update",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-22",
+  "hasFullText": false,
+  "generatedAt": "2026-12-23T13:50:00.632663+08:00"
+}
