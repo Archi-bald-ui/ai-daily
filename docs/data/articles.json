@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-23T13:49:20.345918+08:00",
+  "lastUpdated": "2026-12-24T13:53:58.042052+08:00",
   "articles": [
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-23",
+      "score": 9,
+      "titleCn": "Claude如今拒绝处理大量数学问题"
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-23",
+      "score": 8,
+      "titleCn": "让世界动起来"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-23",
+      "score": 8,
+      "titleCn": "GPT-Ada助力物理学家破解数十年前悬而未决的难题"
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-23",
+      "score": 8,
+      "titleCn": "数学家要求OpenAI拿出证据"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-23",
+      "score": 8,
+      "titleCn": "萨姆·奥尔特曼提议成立新的联邦机构，称AI安全“需要联邦政府关注”"
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-23",
+      "score": 8,
+      "titleCn": "生产工程基准（PEB）：在真实生产系统中评估AI智能体"
+    },
+    {
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-23",
+      "score": 8
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "category": "技术博客",
+      "date": "2026-12-23",
+      "score": 7,
+      "titleCn": "为另一台机器写的十四行诗"
+    },
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-23",
+      "score": 7,
+      "titleCn": "AI模型为何不诚实？"
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-23",
+      "score": 7,
+      "titleCn": "叙事供应链：梳理LLM训练、蒸馏与部署交接环节的行为安全证据范围"
+    },
+    {
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-23",
+      "score": 7
+    },
+    {
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-23",
+      "score": 7
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -2526,111 +2631,6 @@
       "date": "2026-11-24",
       "score": 7,
       "titleCn": "MOZAIC：用于判别真伪的音视频深度伪造基准"
-    },
-    {
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-23",
-      "score": 8,
-      "titleCn": "更贴合你的个性化谷歌搜索"
-    },
-    {
-      "title": "Claude AI can review pull requests and ship fixes on its own now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-23",
-      "score": 8,
-      "titleCn": "Claude AI 现在可自行审查 PR 并推送修复"
-    },
-    {
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-23",
-      "score": 8,
-      "titleCn": "Anthropic 推出 Claude Ship，让 AI 智能体审查、修复并批准代码变更"
-    },
-    {
-      "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-23",
-      "score": 8,
-      "titleCn": "亚马逊斥资 75 亿美元收购 Decart 的 AI 优化技术，为销售 Trainium 芯片铺路"
-    },
-    {
-      "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
-      "url": "https://arxiv.org/abs/2611.28244",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-23",
-      "score": 8,
-      "titleCn": "揭秘 Autoresearch Harness：上下文与技能如何塑造自我进化智能体"
-    },
-    {
-      "title": "文心 5.5 Flash Preview正式开源，采用 Apache 2.0 协议",
-      "url": "https://www.qbitai.com/2026/11/512354.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-23",
-      "score": 8
-    },
-    {
-      "title": "蚂蚁OceanBase发布湖库一体AI数据平台OceanLake，核心引擎向全球开源",
-      "url": "https://www.qbitai.com/2026/11/512330.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-23",
-      "score": 8
-    },
-    {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-23",
-      "score": 7,
-      "titleCn": "OpenAI 与思科推出 Shirudo"
-    },
-    {
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-23",
-      "score": 7,
-      "titleCn": "RoboTrack：面向真实世界机器人操作的点跟踪"
-    },
-    {
-      "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
-      "url": "https://arxiv.org/abs/2611.28197",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-23",
-      "score": 7,
-      "titleCn": "从点云到工程模型：建筑环境中智能体三维重建的基准评测"
-    },
-    {
-      "title": "FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling",
-      "url": "https://arxiv.org/abs/2611.28239",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-23",
-      "score": 7,
-      "titleCn": "FinEvo：面向长时程金融建模的递归式自我改进"
-    },
-    {
-      "title": "业界首提“端侧超节点”，让端侧AI组队计算：AI效率暴涨270%，不用换芯片或模型",
-      "url": "https://www.qbitai.com/2026/11/512362.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-23",
-      "score": 7
     }
   ]
 }
