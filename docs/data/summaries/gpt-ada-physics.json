@@ -1,0 +1,26 @@
+{
+  "titleCn": "GPT-Ada帮助物理学家推进解决数十年的难题",
+  "overview": "OpenAI介绍GPT-Ada如何应用于物理研究，帮助研究者处理长期存在的复杂问题并推进分析流程。文章的看点在于展示生成式AI不仅能用于问答，也可作为科研助手，协助梳理思路、探索假设与攻克难题；其实际效果与适用边界仍需结合具体研究案例判断。",
+  "sections": [
+    {
+      "heading": "AI助力物理研究",
+      "summary": "GPT-Ada被定位为物理学家的人工智能助手，可参与问题分析、思路梳理和研究讨论，帮助研究人员更高效地推进长期未解课题。"
+    },
+    {
+      "heading": "推进复杂问题求解",
+      "summary": "文章聚焦GPT-Ada在解决复杂物理问题中的实际作用，展示AI如何协助研究者从已有知识出发探索假设、寻找突破口。"
+    },
+    {
+      "heading": "科研价值与边界",
+      "summary": "生成式AI进入科研流程具有显著潜力，但其可靠性、适用场景及对研究者独立判断的影响，仍需通过更多案例加以验证。"
+    }
+  ],
+  "id": "gpt-ada-physics",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-23",
+  "hasFullText": false,
+  "generatedAt": "2026-12-24T13:54:38.916231+08:00"
+}
