@@ -1,0 +1,26 @@
+{
+  "titleCn": "为另一台机器而作的十四行诗",
+  "overview": "文章以“另一台机器的十四行诗”为题，暗示 OpenAI 正尝试让新一代模型适配不同的计算平台与使用场景。文章可能聚焦系统能力提升、软硬件协同及部署价值，并以诗性命名强化“下一代人工智能”的象征意味；具体技术细节仍需结合正文确认。",
+  "sections": [
+    {
+      "heading": "标题的诗性隐喻",
+      "summary": "“Sonnet”既可指十四行诗，也容易让人联想到模型系列；标题借“另一台机器”指向新的运行环境或平台升级。"
+    },
+    {
+      "heading": "模型与系统协同",
+      "summary": "文章预计重点讨论模型如何适应不同硬件、工具链和任务环境，体现从单纯生成内容走向系统级执行与部署的转变。"
+    },
+    {
+      "heading": "部署的实际价值",
+      "summary": "看点在于新一代方案能否在速度、成本、可靠性或使用门槛之间取得改善，为开发者与企业采用提供更清晰的方向。"
+    }
+  ],
+  "id": "surprising-agent-behavior-in-eim1",
+  "title": "A Sonnet for Another Machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "source": "OpenAI",
+  "category": "技术博客",
+  "date": "2026-12-23",
+  "hasFullText": false,
+  "generatedAt": "2026-12-24T13:55:25.074673+08:00"
+}
