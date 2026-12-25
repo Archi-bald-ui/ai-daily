@@ -1,0 +1,26 @@
+{
+  "titleCn": "为 vLLM 中的 Molmo 3 添加分割和无需文本的指向能力",
+  "overview": "文章介绍如何将分割（segmentation）与无需文本的指向（text-free pointing）能力引入 vLLM 中的 Molmo 3，使模型能够更细致地理解图像、定位目标并生成区域级结果。内容聚焦功能扩展与推理部署衔接，展示多模态模型在视觉任务和工具化应用中的潜力。",
+  "sections": [
+    {
+      "heading": "图像分割支持",
+      "summary": "说明为 Molmo 3 增加图像分割支持的目标与实现思路，让模型能够识别并分离目标区域，服务于更精确的视觉理解与分析。"
+    },
+    {
+      "heading": "无需文本指向",
+      "summary": "介绍无需文本提示的指向能力及其使用方式，使模型可直接根据图像完成目标定位，降低提示词设计门槛。"
+    },
+    {
+      "heading": "vLLM 集成价值",
+      "summary": "重点讨论这些能力接入 vLLM 的集成路径与实际意义，兼顾模型推理效率和视觉应用的可扩展性。"
+    }
+  ],
+  "id": "molmo3-vllm",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-24",
+  "hasFullText": false,
+  "generatedAt": "2026-12-25T13:46:41.273555+08:00"
+}
