@@ -1,0 +1,26 @@
+{
+  "titleCn": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上智能控制 Microduck",
+  "overview": "文章探讨如何把自然语言提示转化为机器人的实际动作，以 Microduck 为对象，结合 Isaac Sim 仿真与 Jetson Orin Nano 端侧计算，探索从任务理解、动作规划到仿真验证和硬件执行的智能体控制流程。看点在于贯通数字孪生、边缘推理与实体机器人，展示具身智能由“会说”走向“能做”的完整思路。",
+  "sections": [
+    {
+      "heading": "从提示到动作",
+      "summary": "介绍以自然语言指令驱动 Microduck 的智能体框架，说明如何理解任务、拆解目标并生成可执行的控制行为。"
+    },
+    {
+      "heading": "仿真到实机",
+      "summary": "结合 Isaac Sim 进行虚拟环境中的感知、规划与动作验证，再将控制逻辑迁移到 Jetson Orin Nano 运行的实体平台。"
+    },
+    {
+      "heading": "端侧智能落地",
+      "summary": "突出 Jetson Orin Nano 在本地推理与实时控制中的作用，呈现仿真、边缘计算和机器人执行协同落地的方案。"
+    }
+  ],
+  "id": "from-prompt-to-action-agentic-control-of-microduck",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-24",
+  "hasFullText": false,
+  "generatedAt": "2026-12-25T13:46:30.894139+08:00"
+}
