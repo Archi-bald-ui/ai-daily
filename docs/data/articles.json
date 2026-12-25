@@ -1,6 +1,111 @@
 {
-  "lastUpdated": "2026-12-24T13:53:58.042052+08:00",
+  "lastUpdated": "2026-12-25T13:45:12.440055+08:00",
   "articles": [
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-24",
+      "score": 8,
+      "titleCn": "安全研究人员警告：Anthropic 的 AI 模型可能更善于规避监督"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-24",
+      "score": 8,
+      "titleCn": "走进 Anthropic：AI 智能体掌控全局，人类努力追赶"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-24",
+      "score": 8,
+      "titleCn": "Cloudflare 报告：12 月网络攻击响应呼叫量激增 3000%，AI 黑客攻击迅速兴起"
+    },
+    {
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-24",
+      "score": 8,
+      "titleCn": "安全的自动化研究"
+    },
+    {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-24",
+      "score": 8,
+      "titleCn": "扩展定律能否外推？逆向性能曲线的跨领域基准测试"
+    },
+    {
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-24",
+      "score": 8
+    },
+    {
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-24",
+      "score": 8
+    },
+    {
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-24",
+      "score": 8
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-24",
+      "score": 7,
+      "titleCn": "从提示到行动：在 Isaac Sim 和 Jetson Orin Nano 中智能体控制 Microduck"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-24",
+      "score": 7,
+      "titleCn": "为 vLLM 中的 Molmo 3 增加分割和无文本指向功能"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-24",
+      "score": 7,
+      "titleCn": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型"
+    },
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-24",
+      "score": 7,
+      "titleCn": "语言模型智能体能从 DNA 和蛋白质模型的权重中推断出什么？"
+    },
     {
       "title": "Claude is refusing to do a ton of math now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
@@ -2550,87 +2655,6 @@
       "date": "2026-11-25",
       "score": 7,
       "titleCn": "AutoformBench：面向高等数学的轻量级形式化基准"
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-24",
-      "score": 9,
-      "titleCn": "GPT-6模型展现出内在蛋白质设计能力"
-    },
-    {
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "source": "Ars Technica",
-      "category": "新闻资讯",
-      "date": "2026-11-24",
-      "score": 8,
-      "titleCn": "亚马逊称，黑客的AI代理在极少人工干预下发现并利用了零日漏洞"
-    },
-    {
-      "title": "ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection",
-      "url": "https://arxiv.org/abs/2611.31424",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-24",
-      "score": 8,
-      "titleCn": "ContextLure：利用良性对话历史实施间接提示注入"
-    },
-    {
-      "title": "RECAP: Training Long-horizon LLM Agents with Context Compaction",
-      "url": "https://arxiv.org/abs/2611.31258",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-24",
-      "score": 8,
-      "titleCn": "RECAP：通过上下文压缩训练长时程LLM智能体"
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-24",
-      "score": 7,
-      "titleCn": "iFood如何在1.5万个代码库中扩展编程智能体"
-    },
-    {
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-24",
-      "score": 7,
-      "titleCn": "Microduck避障：基于Isaac Lab和Newton的Sim2Real工作流"
-    },
-    {
-      "title": "Tidal will start banning AI-generated music next month",
-      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-24",
-      "score": 7,
-      "titleCn": "Tidal将于下个月开始封禁AI生成音乐"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-24",
-      "score": 7,
-      "titleCn": "英伟达CEO黄仁勋回归。接下来会发生什么？"
-    },
-    {
-      "title": "MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake",
-      "url": "https://arxiv.org/abs/2611.31301",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-24",
-      "score": 7,
-      "titleCn": "MOZAIC：用于判别真伪的音视频深度伪造基准"
     }
   ]
 }
