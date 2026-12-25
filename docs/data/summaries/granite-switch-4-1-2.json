@@ -1,0 +1,26 @@
+{
+  "titleCn": "Granite Switch 4.1.2：利用 Granite Switch 增强前沿模型",
+  "overview": "文章介绍 Granite Switch 4.1.2 版本，聚焦如何借助 Granite Switch 为前沿大模型提供增强能力。内容预计涵盖该工具的核心定位、集成思路与典型使用流程，并讨论其在模型能力扩展和实际应用中的价值，为希望评估或采用该方案的开发者提供概览。",
+  "sections": [
+    {
+      "heading": "版本定位",
+      "summary": "本节概括 4.1.2 版本的更新定位，说明 Granite Switch 与前沿模型结合的目标，强调其作为能力增强工具的角色。"
+    },
+    {
+      "heading": "集成路径",
+      "summary": "文章梳理将 Granite Switch 接入现有模型与工作流的基本思路，帮助开发者理解组件边界、调用方式和组合方法。"
+    },
+    {
+      "heading": "应用价值",
+      "summary": "内容关注增强方案对模型使用体验与应用构建的实际意义，为技术选型、概念验证及后续评估提供参考。"
+    }
+  ],
+  "id": "granite-switch-4-1-2",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-24",
+  "hasFullText": false,
+  "generatedAt": "2026-12-25T13:46:49.635701+08:00"
+}
