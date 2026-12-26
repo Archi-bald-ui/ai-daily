@@ -1,0 +1,26 @@
+{
+  "titleCn": "SmolSwarm：通过自我蒸馏学习协作",
+  "overview": "Hugging Face 推出的 SmolSwarm 探索如何让一组小型智能体通过自我蒸馏学会协作。模型利用自身生成与反馈信号改进理解和协调能力，重点在于以较低成本实现多智能体间的信息交流、任务配合与集体表现提升。",
+  "sections": [
+    {
+      "heading": "自我蒸馏训练",
+      "summary": "模型从自身生成的结果或反馈中提取学习信号，在缺乏人工标注的情况下迭代改进，减少对外部监督数据的依赖。"
+    },
+    {
+      "heading": "多智能体协作",
+      "summary": "多个轻量级智能体在互动中学习分工、沟通与配合，探索将个体推理能力转化为团队协作能力的有效方式。"
+    },
+    {
+      "heading": "轻量协作框架",
+      "summary": "该研究聚焦小模型组成的群体如何高效协同，为构建成本更低、部署更灵活的多智能体系统提供了新思路。"
+    }
+  ],
+  "id": "smolswarm",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-25",
+  "hasFullText": false,
+  "generatedAt": "2026-12-26T13:40:25.408561+08:00"
+}
