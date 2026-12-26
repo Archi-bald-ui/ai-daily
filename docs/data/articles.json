@@ -1,6 +1,75 @@
 {
-  "lastUpdated": "2026-12-25T13:45:12.440055+08:00",
+  "lastUpdated": "2026-12-26T13:39:42.942497+08:00",
   "articles": [
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-25",
+      "score": 7,
+      "titleCn": "AI评估生态图谱：专业能力、获取渠道与开放程度"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-25",
+      "score": 7,
+      "titleCn": "SmolSwarm：通过自我蒸馏学习协作"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-25",
+      "score": 7,
+      "titleCn": "Meta员工曾知晓AI回答可能“使出版商失去流量”"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-25",
+      "score": 7,
+      "titleCn": "2026年：AI行业兴起“渐进式离职”"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-25",
+      "score": 7,
+      "titleCn": "Palo Alto Networks将收购Terra Security，应对AI安全威胁"
+    },
+    {
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-25",
+      "score": 7
+    },
+    {
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-25",
+      "score": 7
+    },
+    {
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-25",
+      "score": 7
+    },
     {
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
@@ -2550,111 +2619,6 @@
       "date": "2026-11-26",
       "score": 6,
       "titleCn": "借助Astra寻找遥远行星"
-    },
-    {
-      "title": "我以为这是摄影作品，你告诉我这是最新的国产AI？！",
-      "url": "https://www.qbitai.com/2026/11/512748.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-25",
-      "score": 9
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-25",
-      "score": 8,
-      "titleCn": "基于 Nemotron 3.5 Parse：开放数据、微调与更快速推理"
-    },
-    {
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-25",
-      "score": 8,
-      "titleCn": "FCC批准SpaceX将最多100万颗数据中心卫星送入太空的计划"
-    },
-    {
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-25",
-      "score": 8,
-      "titleCn": "AI数据中心建设难度攀升，neoclouds首当其冲"
-    },
-    {
-      "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
-      "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
-      "source": "Ars Technica",
-      "category": "新闻资讯",
-      "date": "2026-11-25",
-      "score": 8,
-      "titleCn": "Grok Bot擅自采取行动，无视停止指令，随后还否认"
-    },
-    {
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-25",
-      "score": 8,
-      "titleCn": "上下文扩展：AI扩展的新前沿"
-    },
-    {
-      "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-      "url": "https://www.qbitai.com/2026/11/512916.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-25",
-      "score": 8
-    },
-    {
-      "title": "任少卿带着世界模型3.0来了！蔚来智驾训练提效5倍，座舱也用上强化学习",
-      "url": "https://www.qbitai.com/2026/11/512897.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-25",
-      "score": 8
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-25",
-      "score": 7,
-      "titleCn": "一款采用CUGA的印度语言语音智能体"
-    },
-    {
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-25",
-      "score": 7,
-      "titleCn": "在单张RTX PRO 6000上进行Inkling 2 Mini推理的爬山优化"
-    },
-    {
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-25",
-      "score": 7,
-      "titleCn": "面向LLM与VLM候选方案选择的约束感知测试时评分"
-    },
-    {
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-25",
-      "score": 7,
-      "titleCn": "AutoformBench：面向高等数学的轻量级形式化基准"
     }
   ]
 }
