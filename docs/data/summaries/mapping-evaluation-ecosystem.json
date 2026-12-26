@@ -1,0 +1,26 @@
+{
+  "titleCn": "AI评估生态图谱：专业能力、访问条件与开放性",
+  "overview": "文章从专业能力、资源获取与开放性三个维度梳理AI评估生态，关注评估者需要哪些知识、能够使用哪些模型与工具，以及评估流程和结果在多大程度上可供复现与共享。看点在于以生态视角连接评估质量、参与门槛与透明度，帮助理解AI评测中的分工、协作及潜在瓶颈。",
+  "sections": [
+    {
+      "heading": "专业能力",
+      "summary": "AI评估不仅依赖通用工具，也需要领域知识、任务设计和判断经验。不同参与者的专业分工，会影响评测结果的准确性与可信度。"
+    },
+    {
+      "heading": "访问条件",
+      "summary": "模型的可用范围、工具成本、算力和使用权限决定谁能参与评估。资源差异可能扩大能力差距，并影响评测覆盖的广度与代表性。"
+    },
+    {
+      "heading": "开放程度",
+      "summary": "开放性涉及方法、代码、数据和结果的可获得与可复现程度。开放有助于协作及交叉验证，也需兼顾透明度、安全与隐私。"
+    }
+  ],
+  "id": "mapping-evaluation-ecosystem",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-25",
+  "hasFullText": false,
+  "generatedAt": "2026-12-26T13:40:18.159079+08:00"
+}
