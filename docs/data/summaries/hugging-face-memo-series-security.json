@@ -1,0 +1,26 @@
+{
+  "titleCn": "Hugging Face 备忘录系列",
+  "overview": "这是 Hugging Face 发布的系列备忘录，聚焦人工智能与机器学习领域的前沿动态、技术观点和实践经验。文章旨在通过短篇专题分享，帮助开发者与研究者快速把握行业趋势，并了解开源模型与工具生态的发展方向。",
+  "sections": [
+    {
+      "heading": "前沿技术动态",
+      "summary": "梳理人工智能与机器学习领域值得关注的新模型、新工具和研究进展，呈现技术演进趋势及其潜在影响。"
+    },
+    {
+      "heading": "开源生态观察",
+      "summary": "聚焦 Hugging Face 社区及开源 AI 生态的重要变化，讨论模型、框架与开发者工具之间的协同关系。"
+    },
+    {
+      "heading": "实践方法分享",
+      "summary": "总结模型开发、评估与部署中的实践经验，提供面向开发者和研究者的思路参考与问题探索方向。"
+    }
+  ],
+  "id": "hugging-face-memo-series-security",
+  "title": "Hugging Face Memo Series",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-26",
+  "hasFullText": false,
+  "generatedAt": "2026-12-27T13:30:06.984355+08:00"
+}
