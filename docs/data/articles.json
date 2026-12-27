@@ -1,6 +1,66 @@
 {
-  "lastUpdated": "2026-12-26T13:39:42.942497+08:00",
+  "lastUpdated": "2026-12-27T13:29:39.402671+08:00",
   "articles": [
+    {
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-26",
+      "score": 8
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-26",
+      "score": 7,
+      "titleCn": "据称，朝鲜利用AI和社会工程实施加密货币窃取攻击"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-26",
+      "score": 7,
+      "titleCn": "研究发现：用户提出质疑时，AI聊天机器人会放弃安全的医疗建议"
+    },
+    {
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-26",
+      "score": 7
+    },
+    {
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-26",
+      "score": 7
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-26",
+      "score": 6,
+      "titleCn": "Hugging Face Memo系列"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-26",
+      "score": 6,
+      "titleCn": "OpenAI恢复测试曾写诗并举办婚礼的模型"
+    },
     {
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -2514,111 +2574,6 @@
       "category": "中文资讯",
       "date": "2026-11-27",
       "score": 6
-    },
-    {
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-26",
-      "score": 8,
-      "titleCn": "42名州总检察长试图阻止Character.AI出售用户聊天记录"
-    },
-    {
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-26",
-      "score": 8
-    },
-    {
-      "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-      "url": "https://www.qbitai.com/2026/11/513211.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-26",
-      "score": 8
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-26",
-      "score": 7,
-      "titleCn": "蜂群、群集与团伙：如何构建、训练和评估多智能体系统"
-    },
-    {
-      "title": "How to build and maintain an agentic evaluation",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-26",
-      "score": 7,
-      "titleCn": "如何构建并维护智能体评估体系"
-    },
-    {
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-26",
-      "score": 7,
-      "titleCn": "据报道，亚马逊正洽谈取消对Muse AI购物的屏蔽"
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-26",
-      "score": 7,
-      "titleCn": "英伟达暂缓向东南亚出货芯片"
-    },
-    {
-      "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "url": "https://arxiv.org/abs/2611.33263",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-26",
-      "score": 7,
-      "titleCn": "什么、谁、何时：通过简短推理进行心理健康安全的结构化危害评估"
-    },
-    {
-      "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-      "url": "https://arxiv.org/abs/2611.33304",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-26",
-      "score": 7,
-      "titleCn": "雅可比空间中的柏拉图表示假说：语言与视觉模型在旋转意义下近似一致"
-    },
-    {
-      "title": "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory",
-      "url": "https://arxiv.org/abs/2611.33174",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-26",
-      "score": 7,
-      "titleCn": "MGMem：一种高效、确定性且支持溯源的长时程智能体记忆框架"
-    },
-    {
-      "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-      "url": "https://www.qbitai.com/2026/11/513163.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-26",
-      "score": 7
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-26",
-      "score": 6,
-      "titleCn": "借助Astra寻找遥远行星"
     }
   ]
 }
