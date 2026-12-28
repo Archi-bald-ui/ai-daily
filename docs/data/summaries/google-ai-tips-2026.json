@@ -1,0 +1,26 @@
+{
+  "titleCn": "2026年最有帮助的70个提示词与技巧",
+  "overview": "文章汇总了 Google AI 团队精选的实用提示词与使用技巧，聚焦如何更有效地向 AI 提问、完成任务并提升工作流效率。内容适合希望掌握实用方法、快速改善使用体验的读者，具体条目与示例应以原文为准。",
+  "sections": [
+    {
+      "heading": "提示词写作",
+      "summary": "围绕如何清晰描述目标、补充背景和约束来改进提示词，帮助读者减少模糊提问，获得更贴合需求的结果。"
+    },
+    {
+      "heading": "任务与工作流",
+      "summary": "介绍把 AI 融入写作、总结、分析等日常任务的使用思路，并关注效率、输出质量与可执行性。"
+    },
+    {
+      "heading": "高效使用技巧",
+      "summary": "汇总提升对话效果、复用指令和排查输出问题的方法，便于根据具体场景选择合适的提示与技巧。"
+    }
+  ],
+  "id": "google-ai-tips-2026",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "source": "Google AI",
+  "category": "技术博客",
+  "date": "2026-12-27",
+  "hasFullText": false,
+  "generatedAt": "2026-12-28T14:00:11.216570+08:00"
+}
