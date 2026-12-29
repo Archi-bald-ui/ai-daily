@@ -1,6 +1,57 @@
 {
-  "lastUpdated": "2026-12-28T13:59:36.925741+08:00",
+  "lastUpdated": "2026-12-29T14:56:16.134714+08:00",
   "articles": [
+    {
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "url": "https://www.qbitai.com/2026/12/519877.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-28",
+      "score": 9
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-28",
+      "score": 8,
+      "titleCn": "特朗普拒绝签署更严格的AI出口管制法案，但将任由其生效"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-28",
+      "score": 7,
+      "titleCn": "猜词游戏能让AI保持受控吗？"
+    },
+    {
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-28",
+      "score": 7
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-28",
+      "score": 6,
+      "titleCn": "AI让我们对书面世界的信任崩塌的一年"
+    },
+    {
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-28",
+      "score": 6
+    },
     {
       "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
       "url": "https://www.qbitai.com/2026/12/519778.html",
@@ -2486,84 +2537,6 @@
       "date": "2026-11-29",
       "score": 6,
       "titleCn": "Sakana AI首席执行官称，其自主研发模型的意义不止于日本国家安全"
-    },
-    {
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "url": "https://www.qbitai.com/2026/11/513555.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-28",
-      "score": 9
-    },
-    {
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-28",
-      "score": 9
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-28",
-      "score": 8,
-      "titleCn": "OpenAI提起反诉，指控Apple“非法施压供应商”"
-    },
-    {
-      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-      "url": "https://www.qbitai.com/2026/11/513642.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-28",
-      "score": 8
-    },
-    {
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-28",
-      "score": 7,
-      "titleCn": "Gemini应用现已支持内存更小的Android设备"
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-28",
-      "score": 7,
-      "titleCn": "推出面向AMD Ryzen与Radeon的llama.cpp基准测试仪表板"
-    },
-    {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-28",
-      "score": 7,
-      "titleCn": "OpenAI称，随着Chat与Work合并，重度ChatGPT用户可能更早触及使用上限"
-    },
-    {
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-28",
-      "score": 6,
-      "titleCn": "Richpanel帮助企业30天内自动化50%的客户支持"
-    },
-    {
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-28",
-      "score": 6,
-      "titleCn": "Google定制AI视频流的专利描绘了娱乐业的 bleak 前景"
     }
   ]
 }
