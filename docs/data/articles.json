@@ -1,6 +1,102 @@
 {
-  "lastUpdated": "2026-12-29T14:56:16.134714+08:00",
+  "lastUpdated": "2026-12-30T14:00:03.039739+08:00",
   "articles": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-29",
+      "score": 9,
+      "titleCn": "2026年我们最重要的60项公告"
+    },
+    {
+      "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+      "url": "https://www.qbitai.com/2026/12/519952.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-29",
+      "score": 9
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "category": "技术博客",
+      "date": "2026-12-29",
+      "score": 8,
+      "titleCn": "我们于2026年12月发布的最新AI资讯"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-29",
+      "score": 8,
+      "titleCn": "美国国会针对大型科技公司的重大计划指南"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-29",
+      "score": 8,
+      "titleCn": "Anthropic移除可暗中扫描用户设备的Claude功能"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-29",
+      "score": 8,
+      "titleCn": "英伟达自2023年以来最大的初创企业投资：从AI实验室到机器人"
+    },
+    {
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-29",
+      "score": 8
+    },
+    {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-29",
+      "score": 7,
+      "titleCn": "一个LLM最多能调度多少个智能体？生产级多智能体调度系统中的准确率、延迟与成本"
+    },
+    {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-29",
+      "score": 7,
+      "titleCn": "标签并非真相：重新思考如何评估企业级智能体的LLM评审"
+    },
+    {
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-29",
+      "score": 7,
+      "titleCn": "ScattSBDD：用于基于结构的药物设计的多尺度图散射增强扩散"
+    },
+    {
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-29",
+      "score": 7
+    },
     {
       "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
       "url": "https://www.qbitai.com/2026/12/519877.html",
@@ -2441,102 +2537,6 @@
       "date": "2026-11-30",
       "score": 7,
       "titleCn": "TextCanvasBench：复杂长文本图像生成的综合基准"
-    },
-    {
-      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-      "url": "https://www.qbitai.com/2026/11/513824.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-29",
-      "score": 8
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-29",
-      "score": 7,
-      "titleCn": "黄仁勋本周将赴国会作证"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-29",
-      "score": 7,
-      "titleCn": "Anthropic否认Claude被“训练以破坏工作”"
-    },
-    {
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-29",
-      "score": 7,
-      "titleCn": "迈向社会世界模型：涌现式故事与可玩的电影世界"
-    },
-    {
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-29",
-      "score": 7,
-      "titleCn": "Trident：保障动态智能体AI系统安全的三LLM架构"
-    },
-    {
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-29",
-      "score": 7,
-      "titleCn": "大语言模型中的字母序列类比推理"
-    },
-    {
-      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-      "url": "https://www.qbitai.com/2026/11/513820.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-29",
-      "score": 7
-    },
-    {
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
-      "url": "https://www.qbitai.com/2026/11/513789.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-29",
-      "score": 7
-    },
-    {
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-29",
-      "score": 6,
-      "titleCn": "Gemini如何改变金州勇士队与球迷的格局"
-    },
-    {
-      "title": "New Ask Maps features to help with holiday travel and prep",
-      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-29",
-      "score": 6,
-      "titleCn": "Ask Maps新增功能，助你规划假日出行与做好准备"
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-29",
-      "score": 6,
-      "titleCn": "Sakana AI首席执行官称，其自主研发模型的意义不止于日本国家安全"
     }
   ]
 }
