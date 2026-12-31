@@ -1,6 +1,84 @@
 {
-  "lastUpdated": "2026-12-30T14:00:03.039739+08:00",
+  "lastUpdated": "2026-12-31T14:01:02.044939+08:00",
   "articles": [
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-30",
+      "score": 8,
+      "titleCn": "谷歌 Gemini AI 代码泄露事件正由 FBI 调查"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-30",
+      "score": 8,
+      "titleCn": "Meta 一直对外描绘 AI 的光明前景，但私下里，其首席 AI 官员却给出了另一幅图景"
+    },
+    {
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-30",
+      "score": 8
+    },
+    {
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-30",
+      "score": 8
+    },
+    {
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-30",
+      "score": 8
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-30",
+      "score": 7,
+      "titleCn": "英伟达资助催生 AI 公司潮，如今却可能弃之不顾"
+    },
+    {
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-30",
+      "score": 7,
+      "titleCn": "基准测试、技能与工作流：面向材料模拟的智能体 AI"
+    },
+    {
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-30",
+      "score": 7,
+      "titleCn": "可执行指南图谱提升大语言模型在急性髓系白血病中的决策能力"
+    },
+    {
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-30",
+      "score": 7,
+      "titleCn": "Looped-RSI：当整合整体大于各部分之和时"
+    },
     {
       "title": "60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -2432,111 +2510,6 @@
       "date": "2026-12-02",
       "score": 7,
       "titleCn": "从内部证据到行为承诺：具身技能选择"
-    },
-    {
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "url": "https://www.qbitai.com/2026/12/514193.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-30",
-      "score": 9
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-11-30",
-      "score": 8,
-      "titleCn": "Granite Docling V2：用于端到端文档转换的紧凑型视觉语言模型"
-    },
-    {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-11-30",
-      "score": 8,
-      "titleCn": "OpenAI反诉苹果，指控其窃取商业机密"
-    },
-    {
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-30",
-      "score": 8,
-      "titleCn": "黄仁勋为中国芯片战略辩护，否认违反国家安全规定"
-    },
-    {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "TechCrunch AI",
-      "category": "新闻资讯",
-      "date": "2026-11-30",
-      "score": 8,
-      "titleCn": "AI驱动的化学新发现开启“外星科学”大门"
-    },
-    {
-      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
-      "url": "https://arxiv.org/abs/2611.38108",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-30",
-      "score": 8,
-      "titleCn": "StateForge：通过状态变化监督合成可验证的长程工具使用智能体数据"
-    },
-    {
-      "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
-      "url": "https://arxiv.org/abs/2611.38050",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-11-30",
-      "score": 8,
-      "titleCn": "NL2Repo-Pro：逐项评测多语言生产级库开发能力"
-    },
-    {
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "url": "https://www.qbitai.com/2026/12/514239.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-30",
-      "score": 8
-    },
-    {
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "url": "https://www.qbitai.com/2026/12/514133.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-11-30",
-      "score": 8
-    },
-    {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-11-30",
-      "score": 7,
-      "titleCn": "人类必须掌控未来"
-    },
-    {
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google AI",
-      "category": "技术博客",
-      "date": "2026-11-30",
-      "score": 7,
-      "titleCn": "我们正在为“搜索服务历史记录”推出新的模型训练控制功能"
-    },
-    {
-      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-      "url": "https://arxiv.org/abs/2611.38066",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-11-30",
-      "score": 7,
-      "titleCn": "TextCanvasBench：复杂长文本图像生成的综合基准"
     }
   ]
 }
