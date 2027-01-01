@@ -1,6 +1,93 @@
 {
-  "lastUpdated": "2026-12-31T14:01:02.044939+08:00",
+  "lastUpdated": "2027-01-01T14:35:34.378165+08:00",
   "articles": [
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "HuggingFace",
+      "category": "技术博客",
+      "date": "2026-12-31",
+      "score": 7,
+      "titleCn": "智能体资源发现 1.0 与 Banyan：连接智能体与全球开放数据"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2026-12-31",
+      "score": 7,
+      "titleCn": "Claude 办公套件：迈向“职场内容注水化”的合理一步"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-31",
+      "score": 7,
+      "titleCn": "AI 开始提出连专家都觉得很古怪的数学"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "category": "新闻资讯",
+      "date": "2026-12-31",
+      "score": 7,
+      "titleCn": "小鹏 CEO：人形机器人可能比汽车更赚钱"
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-31",
+      "score": 7,
+      "titleCn": "SLMCoach：上下文自适应 LM 头缓存与跨轮次复用，实现高效小语言模型推理"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-31",
+      "score": 7,
+      "titleCn": "语言模型内省式自我报告的可靠性"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2026-12-31",
+      "score": 7,
+      "titleCn": "Assayer：激进编译、保守发布，打造边缘设备上的工具调用型 LLM 智能体"
+    },
+    {
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-31",
+      "score": 7
+    },
+    {
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "url": "https://www.qbitai.com/2026/12/520306.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-31",
+      "score": 7
+    },
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2026-12-31",
+      "score": 6
+    },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
