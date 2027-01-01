@@ -1,0 +1,26 @@
+{
+  "titleCn": "Agentic 资源发现 1.0 与 Banyan：让智能体连接全球开放数据",
+  "overview": "这篇来自 Hugging Face 的技术文章介绍 Agentic Resource Discovery 1.0 与 Banyan，聚焦如何让智能体自主发现并连接全球开放数据。文章看点在于通过资源发现机制打通数据入口，让代理能够按任务寻找、理解并利用外部资源，从而拓展数据访问与自动化协作能力。",
+  "sections": [
+    {
+      "heading": "智能体资源发现",
+      "summary": "Agentic Resource Discovery 1.0 聚焦让智能体主动发现、理解和选择可用资源，核心看点是将资源检索能力嵌入代理工作流。"
+    },
+    {
+      "heading": "连接开放数据",
+      "summary": "Banyan 被定位为连接智能体与全球开放数据的桥梁，重点在于统一发现与访问路径，降低跨数据源协作的门槛。"
+    },
+    {
+      "heading": "互操作与扩展",
+      "summary": "整体方向强调开放、可互操作和面向任务的资源发现，为智能体获取外部上下文、调用数据并完成复杂任务提供基础支撑。"
+    }
+  ],
+  "id": "agentic-resource-discovery",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "source": "HuggingFace",
+  "category": "技术博客",
+  "date": "2026-12-31",
+  "hasFullText": false,
+  "generatedAt": "2027-01-01T14:36:22.838435+08:00"
+}
