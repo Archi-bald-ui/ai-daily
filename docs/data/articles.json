@@ -1,6 +1,84 @@
 {
-  "lastUpdated": "2027-01-01T14:35:34.378165+08:00",
+  "lastUpdated": "2027-01-02T13:52:56.149877+08:00",
   "articles": [
+    {
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2027-01-01",
+      "score": 9
+    },
+    {
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2027-01-01",
+      "score": 8
+    },
+    {
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "url": "https://www.qbitai.com/2027/01/520603.html",
+      "source": "量子位",
+      "category": "中文资讯",
+      "date": "2027-01-01",
+      "score": 8
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2027-01-01",
+      "score": 7,
+      "titleCn": "Anthropic称其“非故意”将聊天和位置数据发送给第三方"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2027-01-01",
+      "score": 7,
+      "titleCn": "2027年科技新规一览"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "category": "新闻资讯",
+      "date": "2027-01-01",
+      "score": 7,
+      "titleCn": "2026年最重磅的权力博弈"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2027-01-01",
+      "score": 7,
+      "titleCn": "智能体原生合规数据库：《欧盟人工智能法案》、DORA和GDPR下AI智能体的可验证记录、擦除与监督"
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2027-01-01",
+      "score": 7,
+      "titleCn": "Akili：有限语言模型记忆下的先前暴露识别"
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "date": "2027-01-01",
+      "score": 6,
+      "titleCn": "科学研究方案对评估真菌电模式的大型语言模型智能体的影响因模型而异"
+    },
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
@@ -2492,111 +2570,6 @@
       "category": "中文资讯",
       "date": "2026-12-03",
       "score": 7
-    },
-    {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-12-02",
-      "score": 9
-    },
-    {
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-12-02",
-      "score": 9
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-12-02",
-      "score": 8,
-      "titleCn": "OpenAI 与 AWS 在 re:Invent 大会上扩大合作"
-    },
-    {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "HuggingFace",
-      "category": "技术博客",
-      "date": "2026-12-02",
-      "score": 8,
-      "titleCn": "MolmoWeb 2 发布：以强化学习推动开放式视觉网页智能体发展"
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-12-02",
-      "score": 8,
-      "titleCn": "Google 称新版 Gemini 4 语音模型速度更快，还能抢先开口"
-    },
-    {
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-12-02",
-      "score": 8,
-      "titleCn": "OpenAI 刚刚将 Dots 的价格每月下调 80 美元"
-    },
-    {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "source": "The Verge AI",
-      "category": "新闻资讯",
-      "date": "2026-12-02",
-      "score": 8,
-      "titleCn": "据报道，Google 计划以 AI 从根本上重塑 Search"
-    },
-    {
-      "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.00081",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-12-02",
-      "score": 8,
-      "titleCn": "何时推测，何时学习：面向在线自演化推测解码的工作负载感知控制"
-    },
-    {
-      "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
-      "url": "https://arxiv.org/abs/2612.00254",
-      "source": "arXiv cs.CL",
-      "category": "论文",
-      "date": "2026-12-02",
-      "score": 8,
-      "titleCn": "LLM 防御机制评估报告了什么？对越狱与提示注入防御论文的审查"
-    },
-    {
-      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-      "url": "https://www.qbitai.com/2026/12/514312.html",
-      "source": "量子位",
-      "category": "中文资讯",
-      "date": "2026-12-02",
-      "score": 8
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "category": "技术博客",
-      "date": "2026-12-02",
-      "score": 7,
-      "titleCn": "对前沿智能的需求"
-    },
-    {
-      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
-      "url": "https://arxiv.org/abs/2612.00018",
-      "source": "arXiv cs.AI",
-      "category": "论文",
-      "date": "2026-12-02",
-      "score": 7,
-      "titleCn": "从内部证据到行为承诺：具身技能选择"
     }
   ]
 }
